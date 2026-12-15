@@ -1,0 +1,206 @@
+{
+  "disease": "cln8",
+  "extract": "EVERYCURE_2026-11-09_matrix-scores_CLN8_MONDO-0010830.csv",
+  "n_scored": 1748,
+  "n_scored_with_human_gene": 1172,
+  "expected_median_if_random": 874.5,
+  "n_pathway_genes": 29,
+  "n_drug_informed_rows": 3,
+  "n_evidence_rows": 9,
+  "n_evidence_drugs": 7,
+  "everycure_labeled_drugs": [],
+  "views": {
+    "tested_drugs": {
+      "n": 4,
+      "median_rank": 1111.0,
+      "best_rank": 4,
+      "in_top_100": 1,
+      "in_top_10pct": 1,
+      "in_bottom_half": 2
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 3,
+      "median_rank": 1513,
+      "best_rank": 4,
+      "in_top_100": 1,
+      "in_top_10pct": 1,
+      "in_bottom_half": 2
+    },
+    "tested_drugs_patient_level": {
+      "n": 0
+    },
+    "view_a_all": {
+      "n": 44,
+      "median_rank": 794.0,
+      "best_rank": 4,
+      "in_top_100": 3,
+      "in_top_10pct": 3,
+      "in_bottom_half": 18
+    },
+    "view_b_no_drug_informed": {
+      "n": 6,
+      "median_rank": 1095.0,
+      "best_rank": 192,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 3
+    },
+    "view_c_disease_evidence": {
+      "n": 6,
+      "median_rank": 1095.0,
+      "best_rank": 192,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 3
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 44,
+      "median_rank": 794.0,
+      "best_rank": 4,
+      "in_top_100": 3,
+      "in_top_10pct": 3,
+      "in_bottom_half": 18
+    }
+  },
+  "own_gene_drugs": [
+    "Adalimumab (1326)",
+    "Certolizumab pegol (1453)",
+    "Dextromethorphan (192)",
+    "Etanercept (864)",
+    "Golimumab (1559)",
+    "Infliximab (733)"
+  ],
+  "positive_control_drug_informed_genes": {
+    "IGF1R": [
+      "Mecasermin (1592)",
+      "Teprotumumab (1300)"
+    ],
+    "ADRB2": [
+      "Albuterol (992)",
+      "Arformoterol (1438)",
+      "Carteolol (816)",
+      "Carvedilol (546)",
+      "Celiprolol (1108)",
+      "Clenbuterol (1513)",
+      "Dobutamine (1134)",
+      "Droxidopa (1285)",
+      "Ephedrine (541)",
+      "Epinephrine (736)",
+      "Esmolol (654)",
+      "Formoterol (1380)",
+      "Hydroxyamphetamine (664)",
+      "Indacaterol (1319)",
+      "Isoprenaline (772)",
+      "Isoxsuprine (1361)",
+      "Labetalol (610)",
+      "Levalbuterol (845)",
+      "Levobunolol (455)",
+      "Nadolol (950)",
+      "Nebivolol (850)",
+      "Norepinephrine (675)",
+      "Olodaterol (1531)",
+      "Pindolol (312)",
+      "Propafenone (279)",
+      "Propranolol (90)",
+      "Salmeterol (1092)",
+      "Sotalol (396)",
+      "Terbutaline (693)",
+      "Timolol (430)",
+      "Vilanterol (1258)"
+    ],
+    "MAOB": [
+      "Isocarboxazid (516)",
+      "Phenelzine (201)",
+      "Rasagiline (97)",
+      "Safinamide (638)",
+      "Selegiline (4)"
+    ]
+  },
+  "pathway_genes_with_no_scored_drug": [
+    "ATF6",
+    "CERS1",
+    "CLN3",
+    "CLN5",
+    "CLN6",
+    "CLN8",
+    "CTSD",
+    "DDIT3",
+    "GALNS",
+    "GRIA1",
+    "GRIA2",
+    "GRIA3",
+    "HSPA5",
+    "PLA2G15",
+    "PLD3",
+    "PLD4",
+    "PPP2CA",
+    "PPP2CB",
+    "PPT1",
+    "SET",
+    "SLC1A2",
+    "TNFRSF1A",
+    "TPP1",
+    "UGT8"
+  ],
+  "only_via_drug_informed": 38,
+  "top_tested": [
+    "Selegiline (4)",
+    "Levocarnitine (709)",
+    "Clenbuterol (1513)",
+    "Mecasermin (1592)"
+  ],
+  "top_view_b_untested": [
+    "Dextromethorphan (192; GRIN2A)",
+    "Infliximab (733; TNF)",
+    "Etanercept (864; TNF)",
+    "Adalimumab (1326; TNF)",
+    "Certolizumab pegol (1453; TNF)",
+    "Golimumab (1559; TNF)"
+  ],
+  "evidence_names_not_in_scores": [
+    "flupirtine",
+    "retigabine",
+    "vitamine"
+  ],
+  "tests": {
+    "tested_drugs": {
+      "n": 4,
+      "median": 1111.0,
+      "p_better_or_equal": 0.7522,
+      "p_worse_or_equal": 0.2483
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 3,
+      "median": 1513,
+      "p_better_or_equal": 0.9523,
+      "p_worse_or_equal": 0.0482
+    },
+    "tested_drugs_patient_level": {
+      "n": 0
+    },
+    "view_a_all": {
+      "n": 44,
+      "median": 794.0,
+      "p_better_or_equal": 0.2658,
+      "p_worse_or_equal": 0.73535
+    },
+    "view_b_no_drug_informed": {
+      "n": 6,
+      "median": 1095.0,
+      "p_better_or_equal": 0.76885,
+      "p_worse_or_equal": 0.23205
+    },
+    "view_c_disease_evidence": {
+      "n": 6,
+      "median": 1095.0,
+      "p_better_or_equal": 0.76565,
+      "p_worse_or_equal": 0.2352
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 44,
+      "median": 794.0,
+      "p_better_or_equal": 0.2638,
+      "p_worse_or_equal": 0.73725
+    }
+  }
+}

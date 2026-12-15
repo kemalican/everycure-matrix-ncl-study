@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Downloads the scripts fetch for themselves (see datasets/README.md)
+datasets/kegg/
+datasets/opentargets/
+datasets/everycure/*kg-edges*
+analysis/**/data/chembl/
+analysis/**/data/everycure_drug_list.json
+analysis/**/data/kegg_gene_sets.csv
+reproduce/everycure-cache/

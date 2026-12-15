@@ -1,0 +1,10 @@
+indications_list_row,ec_id,drug_name,drug_id_in_scores,disease_id,disease_name,marked_on_indications_list,status_in_scores_file
+412,EC:00172,Bendamustine,CHEBI:135515,MONDO:0100280,Waldenstrom macroglobulinemia,on-label,known negative
+1343,EC:00601,Epinephrine,CHEBI:28918,MONDO:0004979,asthma,on-label,known negative
+2387,EC:00933,Liothyronine,CHEBI:18258,MONDO:0004425,hyperthyroidism,on-label,known negative
+2191,EC:00959,Lubiprostone,UNII:7662KG2R6K,MONDO:0005052,irritable bowel syndrome,on-label,known negative
+2327,EC:01027,Methscopolamine,CHEBI:135361,MONDO:0004247,Peptic Ulcer Disease,on-label,known negative
+2463,EC:01109,Natalizumab,UNII:3JB47N2Q2P,MONDO:0005314,relapsing-remitting multiple sclerosis,on-label,known negative
+75,EC:00041,Alemtuzumab,UNII:3A189DH42V,MONDO:0015909,aplastic anemia,off-label,known negative
+1765,EC:00785,Hydrochlorothiazide,CHEBI:5778,MONDO:0957318,"nephrolithiasis, calcium oxalate",off-label,known negative
+2146,EC:00938,Lithium,CHEBI:6504,MONDO:0002009,major depressive disorder,off-label,known negative

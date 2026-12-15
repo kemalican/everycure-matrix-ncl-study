@@ -1,0 +1,26 @@
+indications_list_row,ec_id,drug_name,disease_id,disease_name,status_in_scores_file,rank
+4034,EC:01738,Vestronidase alfa,MONDO:0009662,mucopolysaccharidosis type 7,"ranked, not a training example",1447
+321,EC:00136,Avalglucosidase alfa,MONDO:0009290,glycogen storage disease II,"ranked, not a training example",1433
+3090,EC:00316,Recombinant human cerliponase alfa,MONDO:0008769,neuronal ceroid lipofuscinosis 2,"ranked, not a training example",1335
+875,EC:00347,Cipaglucosidase alfa,MONDO:0018485,"glycogen storage disease due to acid maltase deficiency, late-onset","ranked, not a training example",959
+2023,EC:00884,Laronidase,MONDO:0011758,Hurler syndrome,"ranked, not a training example",947
+3995,EC:01730,Velmanase alfa,MONDO:0009561,alpha-mannosidosis,"ranked, not a training example",934
+2025,EC:00884,Laronidase,MONDO:0011760,Scheie syndrome,"ranked, not a training example",932
+2080,EC:00905,Levacetylleucine,MONDO:0018982,Niemann-Pick disease type C,"ranked, not a training example",915
+3992,EC:01729,Velaglucerase alfa,MONDO:0018150,Gaucher disease,"ranked, not a training example",894
+216,EC:00107,Arimoclomol,MONDO:0018982,Niemann-Pick disease type C,"ranked, not a training example",811
+812,EC:00322,Chenodeoxycholic acid,MONDO:0008948,cerebrotendinous xanthomatosis,"ranked, not a training example",715
+2024,EC:00884,Laronidase,MONDO:0011759,Hurler-Scheie syndrome,"ranked, not a training example",651
+3533,EC:01558,Taliglucerase alfa,MONDO:0018150,Gaucher disease,"ranked, not a training example",574
+1851,EC:00818,Imiglucerase,MONDO:0018150,Gaucher disease,"ranked, not a training example",516
+3295,EC:01465,Sebelipase alfa,MONDO:0800449,lysosomal acid lipase deficiency,"ranked, not a training example",472
+1034,EC:00417,Cysteamine,MONDO:0009064,ocular cystinosis,"ranked, not a training example",372
+70,EC:00033,Agalsidase beta,MONDO:0010526,Fabry disease,"ranked, not a training example",358
+2381,EC:01055,Miglustat,MONDO:0009290,glycogen storage disease II,"ranked, not a training example",264
+2379,EC:01055,Miglustat,MONDO:0009265,Gaucher disease type I,"ranked, not a training example",58
+1287,EC:00572,Eliglustat,MONDO:0018150,Gaucher disease,known positive,
+3535,EC:01558,Taliglucerase alfa,MONDO:0009265,Gaucher disease type I,known positive,
+1832,EC:00811,Idursulfase,MONDO:0010674,Hunter Syndrome,known positive,
+1289,EC:00574,Elosulfase alfa,MONDO:0009659,mucopolysaccharidosis type 4A,known positive,
+1634,EC:00735,Galsulfase,MONDO:0009661,mucopolysaccharidosis type 6,known positive,
+1033,EC:00417,Cysteamine,MONDO:0100151,nephropathic cystinosis,known positive,

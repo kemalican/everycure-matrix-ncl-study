@@ -1,0 +1,18 @@
+drug_id,disease_id,disease_name,is_a_gaucher_term,proposed
+CHEBI:40009,MONDO:0009265,Gaucher disease type i,True,remove
+CHEBI:40009,MONDO:0009266,Gaucher disease type ii,True,remove
+CHEBI:40009,MONDO:0009267,Gaucher disease type iii,True,remove
+CHEBI:40009,MONDO:0011945,Gaucher disease perinatal lethal,True,remove
+CHEBI:40009,MONDO:0012517,Gaucher disease due to saposin c deficiency,True,remove
+CHEBI:40009,MONDO:0018150,Gaucher disease,True,remove
+CHEBI:40009,DOID:12739,obsolete bronchial tuberculosis,False,no change
+CHEBI:40009,DOID:2005,obsolete tracheal tuberculosis,False,no change
+CHEBI:40009,DOID:280,obsolete ear tuberculosis,False,no change
+CHEBI:40009,DOID:587,obsolete tuberculous lung cavity,False,no change
+CHEBI:40009,MONDO:0000369,Abdominal tuberculosis,False,no change
+CHEBI:40009,MONDO:0000813,Cardiac tuberculosis,False,no change
+CHEBI:40009,MONDO:0005861,Multidrug-resistant tuberculosis,False,no change
+CHEBI:40009,MONDO:0006052,Pulmonary tuberculosis,False,no change
+CHEBI:40009,MONDO:0018076,Tuberculosis,False,no change
+CHEBI:40009,UMLS:C0275962,Chronic tuberculosis,False,no change
+CHEBI:40009,UMLS:C0577708,Urinary tract infection caused by Escherichia coli,False,no change

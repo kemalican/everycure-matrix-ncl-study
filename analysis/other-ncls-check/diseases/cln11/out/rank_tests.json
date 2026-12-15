@@ -1,0 +1,50 @@
+{
+ "seed": 20261126,
+ "reps": 20000,
+ "N": 1748,
+ "extract": "EVERYCURE_2026-11-09_matrix-scores_CLN11_MONDO-0013866.csv",
+ "tests": {
+  "tested_drugs": {
+   "n": 15,
+   "median": 724,
+   "p_better_or_equal": 0.2438,
+   "p_worse_or_equal": 0.7578
+  },
+  "tested_drugs_on_pathway_gene": {
+   "n": 5,
+   "median": 458,
+   "p_better_or_equal": 0.11775,
+   "p_worse_or_equal": 0.88275
+  },
+  "tested_drugs_patient_level": {
+   "n": 2,
+   "median": 376.5,
+   "p_better_or_equal": 0.092,
+   "p_worse_or_equal": 0.9083
+  },
+  "view_a_all": {
+   "n": 34,
+   "median": 736.0,
+   "p_better_or_equal": 0.1711,
+   "p_worse_or_equal": 0.82965
+  },
+  "view_b_no_drug_informed": {
+   "n": 4,
+   "median": 1097.0,
+   "p_better_or_equal": 0.7382,
+   "p_worse_or_equal": 0.26215
+  },
+  "view_c_disease_evidence": {
+   "n": 2,
+   "median": 1097.0,
+   "p_better_or_equal": 0.72055,
+   "p_worse_or_equal": 0.27975
+  },
+  "view_a_excl_corticosteroids": {
+   "n": 34,
+   "median": 736.0,
+   "p_better_or_equal": 0.17335,
+   "p_worse_or_equal": 0.82745
+  }
+ }
+}

@@ -1,0 +1,93 @@
+id,name,category,xref
+NCBIGene:1201,CLN3,biolink:Gene,HGNC:2074
+MONDO:0008767,CLN3 disease (neuronal ceroid lipofuscinosis 3),biolink:Disease,
+NCBIGene:23659,PLA2G15,biolink:Gene,HGNC:17163
+NCBIGene:196463,PLBD2,biolink:Gene,HGNC:27283
+NCBIGene:1203,CLN5,biolink:Gene,HGNC:2076
+NCBIGene:3482,IGF2R (cation-independent mannose-6-phosphate receptor),biolink:Gene,HGNC:5467
+NCBIGene:27131,SNX5,biolink:Gene,HGNC:14969
+NCBIGene:58533,SNX6,biolink:Gene,HGNC:14970
+NCBIGene:9341,VAMP3,biolink:Gene,HGNC:12644
+NCBIGene:6845,VAMP7,biolink:Gene,HGNC:11486
+NCBIGene:55361,PI4K2A,biolink:Gene,HGNC:30031
+NCBIGene:23557,SNAPIN,biolink:Gene,HGNC:17145
+NCBIGene:84062,DTNBP1 (dysbindin),biolink:Gene,HGNC:17328
+NCBIGene:54785,BORCS6 (lyspersin),biolink:Gene,HGNC:25939
+NCBIGene:55851,PSENEN,biolink:Gene,HGNC:30100
+NCBIGene:7879,RAB7A,biolink:Gene,HGNC:9788
+NCBIGene:7942,TFEB,biolink:Gene,HGNC:11753
+NCBIGene:1514,CTSL (cathepsin L),biolink:Gene,HGNC:2537
+NCBIGene:25,ABL1 (c-Abl),biolink:Gene,HGNC:76
+NCBIGene:10413,YAP1,biolink:Gene,HGNC:16262
+GO:0001407,glycerophosphodiester transmembrane transport,biolink:BiologicalProcess,
+GO:0005254,chloride channel activity,biolink:MolecularActivity,
+GO:1902476,chloride transmembrane transport,biolink:BiologicalProcess,
+GO:0030644,intracellular chloride ion homeostasis,biolink:BiologicalProcess,
+GO:0042147,"retrograde transport, endosome to Golgi",biolink:BiologicalProcess,
+GO:0006622,protein targeting to lysosome,biolink:BiologicalProcess,
+GO:2001312,lysobisphosphatidic acid biosynthetic process,biolink:BiologicalProcess,
+CHEBI:55491,glycerol 1-phosphodiester (glycerophosphodiesters),biolink:SmallMolecule,
+CHEBI:5457,glycerophosphoglycerol,biolink:SmallMolecule,
+CHEBI:36315,glycerophosphoinositol,biolink:ChemicalEntity,
+CHEBI:60815,lysobisphosphatidic acid (BMP),biolink:ChemicalEntity,
+CHEBI:18313,globotriaosylceramide (Gb3),biolink:SmallMolecule,
+CHEBI:16113,cholesterol,biolink:SmallMolecule,
+CHEBI:71981,beta-D-glucosylsphingosine,biolink:SmallMolecule,
+HP:0001688,Sinus bradycardia,biolink:PhenotypicFeature,
+HP:0001712,Left ventricular hypertrophy,biolink:PhenotypicFeature,
+HP:0031546,Cardiac conduction abnormality,biolink:PhenotypicFeature,
+HP:0010872,T-wave inversion,biolink:PhenotypicFeature,
+HP:0002015,Dysphagia,biolink:PhenotypicFeature,
+HP:0011951,Aspiration pneumonia,biolink:PhenotypicFeature,
+HP:0005964,Intermittent hypothermia,biolink:PhenotypicFeature,
+CHEBI:50381,miglustat,biolink:Drug,CHEMBL1029
+CHEBI:5296,gemfibrozil,biolink:Drug,CHEMBL457
+CHEBI:5001,fenofibrate,biolink:Drug,CHEMBL672
+CHEBI:47612,bezafibrate,biolink:Drug,CHEMBL264374
+CHEBI:8764,mycophenolate mofetil,biolink:Drug,CHEMBL1456
+CHEBI:63115,fingolimod,biolink:Drug,CHEMBL314854
+CHEBI:68540,teriflunomide,biolink:Drug,CHEMBL973
+CHEBI:8378,prednisolone,biolink:Drug,CHEMBL131
+CHEBI:50694,minocycline,biolink:Drug,CHEMBL1434
+CHEBI:47657,roflumilast,biolink:Drug,CHEMBL193240
+CHEBI:5855,ibuprofen,biolink:Drug,CHEMBL521
+CHEBI:6367,lamotrigine,biolink:Drug,CHEMBL741
+CHEBI:41774,tamoxifen,biolink:Drug,CHEMBL83
+CHEBI:94646,flupirtine,biolink:Drug,CHEMBL255044
+CHEBI:68584,ezogabine (retigabine),biolink:Drug,CHEMBL41355
+CHEBI:77733,verapamil,biolink:Drug,CHEMBL6966
+CHEBI:180905,nicardipine,biolink:Drug,CHEMBL1484
+CHEBI:93369,fluspirilene,biolink:Drug,CHEMBL46516
+CHEBI:2668,amlodipine,biolink:Drug,CHEMBL1491
+CHEBI:7565,nifedipine,biolink:Drug,CHEMBL193
+CHEBI:7575,nimodipine,biolink:Drug,CHEMBL1428
+CHEBI:135652,flunarizine,biolink:Drug,CHEMBL30008
+CHEBI:101278,diltiazem,biolink:Drug,CHEMBL23
+CHEBI:40303,lovastatin,biolink:Drug,CHEMBL503
+CHEBI:9150,simvastatin,biolink:Drug,CHEMBL1064
+CHEBI:38562,fluvastatin,biolink:Drug,CHEMBL2220442
+CHEBI:3207,budesonide,biolink:Drug,CHEMBL1370
+CHEBI:6784,mestranol,biolink:Drug,CHEMBL1201151
+CHEBI:3752,clomifene (clomiphene),biolink:Drug,CHEMBL2355051
+CHEBI:6532,loperamide,biolink:Drug,CHEMBL841
+CHEBI:6504,lithium carbonate,biolink:Drug,CHEMBL1200826
+CHEBI:64312,memantine,biolink:Drug,CHEMBL807
+CHEBI:28939,acetylcysteine,biolink:Drug,CHEMBL600
+UNII:MM6384NG73,carbenoxolone,biolink:Drug,CHEBI:41462
+CHEBI:3638,chloroquine,biolink:Drug,CHEMBL76
+CHEBI:18145,vitamin E (alpha-tocopherol; Every Cure node name covi-ox),biolink:Drug,
+CHEBI:48843,disodium selenite,biolink:SmallMolecule,
+CHEBI:9635,toremifene,biolink:Drug,CHEMBL1655
+CHEBI:48538,apomorphine,biolink:Drug,CHEMBL53
+CHEBI:6076,itraconazole,biolink:Drug,CHEMBL64391
+CHEBI:47519,ketoconazole,biolink:Drug,CHEMBL157101
+CHEBI:31236,aripiprazole,biolink:Drug,CHEMBL1112
+PUBCHEM.COMPOUND:238053,benztropine,biolink:Drug,CHEMBL1201203
+CHEBI:145499,donepezil,biolink:Drug,CHEMBL502
+CHEBI:73275,ospemifene,biolink:Drug,CHEMBL2105395
+CHEBI:45783,imatinib,biolink:Drug,CHEMBL941
+CHEBI:9168,sirolimus,biolink:Drug,CHEMBL413
+NCBIGene:9559,VPS26A,biolink:Gene,HGNC:12711
+NCBIGene:10146,G3BP1,biolink:Gene,HGNC:30292
+HP:0000529,Progressive visual loss,biolink:PhenotypicFeature,
+GO:0072089,stem cell proliferation,biolink:BiologicalProcess,

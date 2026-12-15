@@ -1,0 +1,20 @@
+id,dataset,record,disease_name,links,primary_knowledge_source,proposed
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0008083 (and the reverse link),"Ceroid lipofuscinosis, neuronal, 4 (kufs type)",2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0008767 (and the reverse link),Neuronal ceroid lipofuscinosis 3,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0008768 (and the reverse link),"Ceroid lipofuscinosis, neuronal, 6b (kufs type)",2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0008769 (and the reverse link),Neuronal ceroid lipofuscinosis 2,2,infores:primekg,keep: the approved use (CLN2 disease)
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0008956 (and the reverse link),obsolete congenital neuronal ceroid lipofuscinosis,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0009744 (and the reverse link),Neuronal ceroid lipofuscinosis 1,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0009745 (and the reverse link),Neuronal ceroid lipofuscinosis 5,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0010830 (and the reverse link),Neuronal ceroid lipofuscinosis 8,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0011144 (and the reverse link),"Ceroid lipofuscinosis, neuronal, 6a",2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0012188 (and the reverse link),Neuronal ceroid lipofuscinosis 9,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0012414 (and the reverse link),Neuronal ceroid lipofuscinosis 10,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0012588 (and the reverse link),Neuronal ceroid lipofuscinosis 7,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0013866 (and the reverse link),Neuronal ceroid lipofuscinosis 11,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0014147 (and the reverse link),Neuronal ceroid lipofuscinosis 13,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0015674 (and the reverse link),Late infantile neuronal ceroid lipofuscinosis,2,infores:primekg,"judgment call: the FDA label names the disease 'late infantile neuronal ceroid lipofuscinosis type 2 (CLN2)', but in the graph this term also groups other NCLs"
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0016295 (and the reverse link),Neuronal ceroid lipofuscinosis,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0019260 (and the reverse link),Adult neuronal ceroid lipofuscinosis,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0019261 (and the reverse link),Infantile neuronal ceroid lipofuscinosis,2,infores:primekg,remove: not an approved or established use
+C1,kg-edges,UMLS:C4475875 biolink:treats MONDO:0019262 (and the reverse link),Batten disease,2,infores:primekg,remove: not an approved or established use

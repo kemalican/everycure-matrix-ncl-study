@@ -1,0 +1,168 @@
+{
+ "facts_checked": 238,
+ "held": 53,
+ "recall": 0.2227,
+ "by_kind": {
+  "disease_gene": {
+   "facts": 13,
+   "held": 13,
+   "source_pmid_known": 12,
+   "source_cited_on_an_edge": 8,
+   "recall": 1.0
+  },
+  "pathway_gene": {
+   "facts": 223,
+   "held": 40,
+   "source_pmid_known": 212,
+   "source_cited_on_an_edge": 15,
+   "recall": 0.1794
+  },
+  "key_finding": {
+   "facts": 2,
+   "held": 0,
+   "source_pmid_known": 2,
+   "source_cited_on_an_edge": 0,
+   "not_checkable": 2,
+   "recall": 0.0
+  }
+ },
+ "by_disease": {
+  "CLN1": {
+   "facts": 45,
+   "held": 8,
+   "recall": 0.1778
+  },
+  "CLN10": {
+   "facts": 20,
+   "held": 3,
+   "recall": 0.15
+  },
+  "CLN11": {
+   "facts": 22,
+   "held": 2,
+   "recall": 0.0909
+  },
+  "CLN12": {
+   "facts": 17,
+   "held": 1,
+   "recall": 0.0588
+  },
+  "CLN13": {
+   "facts": 2,
+   "held": 1,
+   "recall": 0.5
+  },
+  "CLN14": {
+   "facts": 13,
+   "held": 2,
+   "recall": 0.1538
+  },
+  "CLN2": {
+   "facts": 9,
+   "held": 4,
+   "recall": 0.4444
+  },
+  "CLN3": {
+   "facts": 26,
+   "held": 6,
+   "recall": 0.2308
+  },
+  "CLN4": {
+   "facts": 10,
+   "held": 2,
+   "recall": 0.2
+  },
+  "CLN5": {
+   "facts": 19,
+   "held": 8,
+   "recall": 0.4211
+  },
+  "CLN6": {
+   "facts": 15,
+   "held": 6,
+   "recall": 0.4
+  },
+  "CLN7": {
+   "facts": 17,
+   "held": 4,
+   "recall": 0.2353
+  },
+  "CLN8": {
+   "facts": 21,
+   "held": 6,
+   "recall": 0.2857
+  }
+ },
+ "by_source_year": {
+  "to 2009": {
+   "source_cited_on_an_edge": 6,
+   "facts": 35,
+   "held": 15,
+   "recall": 0.4286
+  },
+  "2010-2017": {
+   "source_cited_on_an_edge": 11,
+   "facts": 65,
+   "held": 14,
+   "recall": 0.2154
+  },
+  "2018-2021": {
+   "source_cited_on_an_edge": 5,
+   "facts": 55,
+   "held": 15,
+   "recall": 0.2727
+  },
+  "2022 on": {
+   "source_cited_on_an_edge": 1,
+   "facts": 71,
+   "held": 8,
+   "recall": 0.1127
+  },
+  "year unknown": {
+   "facts": 12,
+   "held": 1,
+   "recall": 0.0833
+  }
+ },
+ "method_notes": "edge presence only; predicates not judged; key findings by heuristic name match",
+ "extracts_read": [
+  "EVERYCURE_2026-11-09_kg-edges_CLN1_MONDO-0009744.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN2_MONDO-0008769.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN3_MONDO-0008767.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN4_MONDO-0008083.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN5_MONDO-0009745.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN6_MONDO-0011144.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN7_MONDO-0012588.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN8_MONDO-0010830.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN10_MONDO-0012414.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN11_MONDO-0013866.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN12_MONDO-0017809.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN13_MONDO-0014147.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN14_MONDO-0012721.json",
+  "EVERYCURE_2026-11-09_kg-edges_CLN3-gene_NCBIGene-1201.json"
+ ],
+ "edges_read": 7801,
+ "lacking_year_profile": {
+  "to 2009": {
+   "facts": 35,
+   "lacking": 20
+  },
+  "2010-2017": {
+   "facts": 65,
+   "lacking": 51
+  },
+  "2018-2021": {
+   "facts": 55,
+   "lacking": 40
+  },
+  "2022 on": {
+   "facts": 71,
+   "lacking": 63
+  },
+  "year unknown": {
+   "facts": 12,
+   "lacking": 11
+  }
+ },
+ "cln3_pathway_genes_linked_to_cln3_gene_node": 7
+}

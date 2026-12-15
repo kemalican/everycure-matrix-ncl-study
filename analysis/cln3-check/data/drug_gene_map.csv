@@ -1,0 +1,1936 @@
+ec_id,name,chembl_id,match,genes,broad_target_genes,non_human_targets,mechanisms
+EC:00001,Abacavir,CHEMBL1380,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:00002,Abaloparatide,CHEMBL3301581,name,PTH1R,,,Parathyroid hormone receptor agonist
+EC:00003,Abatacept,CHEMBL1201823,name,CD80;CD86,,,T-lymphocyte activation antigen CD80 inhibitor | T-lymphocyte activation antigen CD86 inhibitor
+EC:00004,Abemaciclib,CHEMBL3301610,name,CDK4;CDK6,,,Cyclin-dependent kinase 4 inhibitor | Cyclin-dependent kinase 6 inhibitor
+EC:00005,Abiraterone,CHEMBL254328,name,AR;CYP17A1;SRD5A1;SRD5A2;SRD5A3,,,Androgen Receptor antagonist | Cytochrome P450 17A1 inhibitor | Steroid 5-alpha-reductase inhibitor
+EC:00006,Abrocitinib,CHEMBL3655081,name,JAK1,,,Tyrosine-protein kinase JAK1 inhibitor
+EC:00007,Acalabrutinib,CHEMBL3707348,name,BTK,,,Tyrosine-protein kinase BTK inhibitor
+EC:00008,Acamprosate,CHEMBL1201293,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ;GRIN1;GRIN2A;GRIN2B;GRIN2C;GRIN2D;GRIN3A;GRIN3B,,GABA-A receptor; anion channel positive modulator | Glutamate [NMDA] receptor antagonist
+EC:00009,Acarbose,CHEMBL404271,name,AMY2A;MGAM,,,Maltase-glucoamylase inhibitor | Pancreatic alpha-amylase inhibitor
+EC:00010,Acebutolol,CHEMBL642,name,ADRB1,,,Beta-1 adrenergic receptor antagonist
+EC:00011,Aceclofenac,CHEMBL93645,name,PTGS2,,,Cyclooxygenase-2 inhibitor
+EC:00012,Acenocoumarol,CHEMBL397420,name,VKORC1,,,Vitamin k epoxide reductase complex subunit 1 isoform 1 inhibitor
+EC:00013,Acetaminophen,CHEMBL112,name,FAAH;PTGS1;PTGS2;TRPV1,,,Anandamide amidohydrolase inhibitor | Cyclooxygenase inhibitor | Vanilloid receptor opener
+EC:00014,Acetazolamide,CHEMBL20,name,CA1;CA12;CA2;CA4,,,Carbonic anhydrase I inhibitor | Carbonic anhydrase II inhibitor | Carbonic anhydrase IV inhibitor | Carbonic anhydrase XII inhibitor
+EC:00015,Acetylcysteine,CHEMBL600,name,,,,Glutathione precursor | Mycolytic
+EC:00016,Acipimox,CHEMBL345714,name,,,,Unknown
+EC:00017,Acitretin,CHEMBL1131,name,RARA;RARB;RARG;RXRA;RXRB;RXRG,,,Retinoid receptor agonist
+EC:00018,Aclidinium,CHEMBL1194325,name,CHRM3,,,Muscarinic acetylcholine receptor M3 antagonist
+EC:00019,Acoltremon,CHEMBL2441929,chembl_search,,,,
+EC:00020,Acoramidis,CHEMBL3940890,name,TTR,,,Transthyretin stabiliser
+EC:00021,Acrivastine,CHEMBL1224,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00022,Acyclovir,CHEMBL184,name,,,DNA polymerase catalytic subunit,Human herpesvirus 1 DNA polymerase inhibitor
+EC:00023,Adagrasib,CHEMBL4594350,name,KRAS,,,GTPase KRas inhibitor
+EC:00024,Adalimumab,CHEMBL1201580,name,TNF,,,TNF-alpha inhibitor
+EC:00025,Adapalene,CHEMBL1265,name,RARA;RARB;RARG,,,Retinoic acid receptor agonist
+EC:00026,Adefovir,CHEMBL484,name,,,DNA polymerase/reverse transcriptase,DNA polymerase/reverse transcriptase inhibitor
+EC:00027,Adenosine,CHEMBL477,name,ADORA1;ADORA2A;ADORA2B;ADORA3,,,Adenosine receptor agonist
+EC:00028,Aducanumab,CHEMBL3039540,name,APP,,,Amyloid-beta A4 protein binding agent
+EC:00029,Afamelanotide,CHEMBL441738,name,MC1R,,,Melanocortin receptor 1 agonist
+EC:00030,Afamitresgene autoleucel,CHEMBL4802254,name,MAGEA4,,,Melanoma-associated antigen 4 binding agent
+EC:00031,Afatinib,CHEMBL1173655,name,EGFR;ERBB2;ERBB4,,,Epidermal growth factor receptor erbB1 inhibitor | Receptor protein-tyrosine kinase erbB-2 inhibitor | Receptor protein-tyrosine kinase erbB-4 inhibitor
+EC:00032,Aflibercept,CHEMBL1742982,name,PGF;VEGFA,,,Placenta growth factor inhibitor | Vascular endothelial growth factor A inhibitor
+EC:00033,Agalsidase alfa,CHEMBL2108214,name,,,,Globotriosylceramide hydrolytic enzyme
+EC:00034,Agomelatine,CHEMBL10878,name,HTR2C;MTNR1A;MTNR1B,,,Melatonin receptor agonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:00035,Albendazole,CHEMBL1483,name,,,Tubulin,Tubulin inhibitor
+EC:00036,Albuterol,CHEMBL714,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:00037,Alcaftadine,CHEMBL1201747,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00038,Alclometasone,CHEMBL1200989,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00039,Aldesleukin,CHEMBL1201438,name,IL2RA;IL2RB;IL2RG,,,Interleukin-2 receptor agonist
+EC:00040,Alectinib,CHEMBL1738797,name,ALK;EML4;RET,,,ALK tyrosine kinase receptor inhibitor | EML4-ALK inhibitor | Tyrosine-protein kinase receptor RET inhibitor
+EC:00041,Alemtuzumab,CHEMBL1201587,name,CD52,,,CAMPATH-1 antigen inhibitor
+EC:00042,Alendronic acid,CHEMBL870,name,FDPS,,,Farnesyl diphosphate synthase inhibitor
+EC:00043,Alfentanil,CHEMBL634,name,OPRM1,,,Mu opioid receptor agonist
+EC:00044,Alfuzosin,CHEMBL709,name,ADRA1A;ADRA1B;ADRA1D,,,Adrenergic receptor alpha-1 agonist
+EC:00045,Alglucosidase alfa,CHEMBL1201824,name,,,,Starch hydrolytic enzyme
+EC:00046,Alirocumab,CHEMBL2109540,name,PCSK9,,,Subtilisin/kexin type 9 inhibitor
+EC:00047,Aliskiren,CHEMBL1639,name,REN,,,Renin inhibitor
+EC:00048,Alitretinoin,CHEMBL705,name,RARA;RARB;RARG;RXRA;RXRB;RXRG,,,Retinoid receptor agonist
+EC:00049,Allopurinol,CHEMBL1467,name,XDH,,,Xanthine dehydrogenase inhibitor
+EC:00050,Almotriptan,CHEMBL1505,name,HTR1B;HTR1D;HTR1F,,,Serotonin 1b (5-HT1b) receptor agonist | Serotonin 1d (5-HT1d) receptor agonist | Serotonin 1f (5-HT1f) receptor agonist
+EC:00051,Alogliptin,CHEMBL376359,name,DPP4,,,Dipeptidyl peptidase IV inhibitor
+EC:00052,Alosetron,CHEMBL1110,name,HTR3A,,,Serotonin 3a (5-HT3a) receptor antagonist
+EC:00053,Alpelisib,CHEMBL2396661,name,PIK3CA,,,PI3-kinase p110-alpha subunit inhibitor
+EC:00054,Alpha-1-proteinase inhibitor,CHEMBL4297879,name,ELANE,,,Leukocyte elastase inhibitor
+EC:00055,Alprazolam,CHEMBL661,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00056,Alprostadil,CHEMBL495,name,PTGER1;PTGER2,,,Prostanoid EP1 receptor agonist | Prostanoid EP2 receptor agonist
+EC:00057,Alteplase,CHEMBL1201593,name,PLAT,,,Tissue-type plasminogen activator exogenous protein
+EC:00058,Aluminium hydroxide,CHEMBL1200706,name,,,,Antacid
+EC:00059,Alvimopan,CHEMBL270190,name,OPRM1,,,Mu opioid receptor antagonist
+EC:00060,Amantadine,CHEMBL660,name,,GRIN1;GRIN2A;GRIN2B;GRIN2C;GRIN2D;GRIN3A;GRIN3B,Matrix protein 2,Glutamate [NMDA] receptor antagonist | Matrix protein 2 inhibitor
+EC:00061,Ambrisentan,CHEMBL1111,name,EDNRA;EDNRB,,,"Endothelin receptor, ET-A/ET-B antagonist"
+EC:00062,Amcinonide,CHEMBL1200732,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00063,Amifampridine,CHEMBL354077,name,KCNA1;KCNA10;KCNA2;KCNA3;KCNA4;KCNA5;KCNA6;KCNA7;KCNB1;KCNB2;KCNC1;KCNC2;KCNC3;KCNC4;KCND1;KCND2;KCND3;KCNF1;KCNG1;KCNG2;KCNG3;KCNG4;KCNH1;KCNH2;KCNH3;KCNH4;KCNH5;KCNH6;KCNH7;KCNH8;KCNQ1;KCNQ2;KCNQ3;KCNQ4;KCNQ5;KCNS1;KCNS2;KCNS3;KCNV1;KCNV2,,,Voltage-gated potassium channel blocker
+EC:00064,Amifostine,CHEMBL1006,name,,,,Reactive metabolite scavenging agent
+EC:00065,Amikacin,CHEMBL177,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00066,Amiloride,CHEMBL945,name,SCNN1A;SCNN1B;SCNN1G,,,"Amiloride-sensitive sodium channel, ENaC blocker"
+EC:00067,Aminobenzoate potassium,CHEMBL542,chembl_search,,,,
+EC:00068,Aminocaproic acid,CHEMBL1046,name,PLAT;PLG,,,Plasminogen inhibitor | Tissue-type plasminogen activator inhibitor
+EC:00069,Aminolevulinic acid,CHEMBL601,name,,,,DNA inhibitor
+EC:00070,Aminophylline,CHEMBL190,name,ADORA1;ADORA2A;ADORA2B;ADORA3;PDE3A;PDE3B;PDE4A;PDE4B;PDE4C;PDE4D,,,Adenosine receptor antagonist | Phosphodiesterase 3 inhibitor | Phosphodiesterase 4 inhibitor
+EC:00071,Aminosalicylic acid,CHEMBL1169,name,,,Dihydrofolate reductase,Dihydrofolate reductase inhibitor
+EC:00072,Amiodarone,CHEMBL633,name,KCNH2,,,HERG blocker
+EC:00073,Amisulpride,CHEMBL243712,name,DRD2;DRD3;HTR1A;HTR1B;HTR1D;HTR1E;HTR1F;HTR2A;HTR2B;HTR2C;HTR3A;HTR3B;HTR3C;HTR3D;HTR3E;HTR4;HTR5A;HTR6;HTR7,,,Dopamine receptors; D2 & D3 antagonist | Serotonin (5-HT) receptor antagonist
+EC:00074,Amitriptyline,CHEMBL629,name,SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin transporter inhibitor
+EC:00075,Amivantamab,CHEMBL4297774,name,EGFR;MET,,,Epidermal growth factor receptor erbB1 inhibitor | Hepatocyte growth factor receptor inhibitor
+EC:00076,Amlodipine,CHEMBL1491,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:00077,Ammonium lactate,CHEMBL1200747,name,,,,Unknown
+EC:00078,Amobarbital,CHEMBL267894,name,,,,Unknown
+EC:00079,Amorolfine,CHEMBL489411,name,,,,
+EC:00080,Amoxapine,CHEMBL1113,name,DRD1;DRD2;DRD3;DRD4;DRD5;SLC6A2;SLC6A4,,,Dopamine receptor antagonist | Norepinephrine transporter inhibitor | Serotonin transporter inhibitor
+EC:00081,Amoxicillin,CHEMBL1082,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00082,Amphetamine,CHEMBL405,name,SLC6A2;SLC6A3,,,Dopamine transporter releasing agent | Norepinephrine transporter releasing agent
+EC:00083,Amphotericin b,CHEMBL267345,name,,,Ergosterol,Ergosterol sequestering agent
+EC:00084,Ampicillin,CHEMBL174,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00085,Amsacrine,CHEMBL43,name,TOP2A;TOP2B,,,DNA topoisomerase II inhibitor
+EC:00086,Anagrelide,CHEMBL760,name,PDE3A;PDE3B,,,Phosphodiesterase 3 inhibitor
+EC:00087,Anakinra,CHEMBL1201570,name,IL1R1,,,Interleukin-1 receptor antagonist
+EC:00088,Anastrozole,CHEMBL1399,name,CYP19A1,,,Cytochrome P450 19A1 inhibitor
+EC:00089,Angiotensin ii,CHEMBL408403,name,AGTR1,,,Type-1 angiotensin II receptor agonist
+EC:00090,Anidulafungin,CHEMBL264241,name,,,"1,3-beta-glucan synthase","1,3-beta-glucan synthase inhibitor"
+EC:00091,Anifrolumab,CHEMBL2364653,name,IFNAR1,,,Interferon-alpha/beta receptor alpha chain antagonist
+EC:00092,Ansuvimab,CHEMBL4594388,name,,,Envelope glycoprotein,Envelope glycoprotein binding agent
+EC:00093,Anthralin,CHEMBL46469,name,,,,Unknown
+EC:00094,Rho(d) immune globulin,CHEMBL2108759,chembl_search,,,,
+EC:00095,Antithrombin alfa,CHEMBL1201554,name,F10;F2,,,Coagulation factor X inhibitor | Thrombin inhibitor
+EC:00096,Apadamtase alfa,CHEMBL4594607,name,ADAMTS13,,,A disintegrin and metalloproteinase with thrombospondin motifs 13 exogenous protein
+EC:00097,Apalutamide,CHEMBL3183409,name,AR,,,Androgen Receptor antagonist
+EC:00098,Apixaban,CHEMBL231779,name,F10,,,Coagulation factor X inhibitor
+EC:00099,Apomorphine,CHEMBL53,name,DRD2;DRD3;DRD4,,,D2-like dopamine receptor agonist
+EC:00100,Apraclonidine,CHEMBL647,name,ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha-2 agonist
+EC:00101,Apremilast,CHEMBL514800,name,PDE4A;PDE4B;PDE4C;PDE4D,,,Phosphodiesterase 4 inhibitor
+EC:00102,Aprepitant,CHEMBL1471,name,TACR1,,,Neurokinin 1 receptor antagonist
+EC:00103,Aprocitentan,CHEMBL2165326,name,EDNRA;EDNRB,,,"Endothelin receptor, ET-A/ET-B antagonist"
+EC:00104,Arformoterol,CHEMBL1363,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:00105,Argatroban,CHEMBL1166,name,F2,,,Thrombin inhibitor
+EC:00106,Arginine,CHEMBL1200381,synonym,,,,
+EC:00107,Arimoclomol,CHEMBL2107726,name,,,,Unknown
+EC:00108,Aripiprazole,CHEMBL1112,name,DRD2;HTR1A;HTR2A,,,Dopamine D2 receptor partial agonist | Serotonin 1a (5-HT1a) receptor partial agonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:00109,Armodafinil,CHEMBL1201192,name,SLC6A3,,,Dopamine transporter inhibitor
+EC:00110,Arsenic trioxide,CHEMBL5483015,name,TXNRD1,,,Thioredoxin reductase 1 inhibitor
+EC:00111,Artemether,CHEMBL566534,name,,,Ferriprotoporphyrin IX,Ferriprotoporphyrin IX inhibitor
+EC:00112,Artesunate,CHEMBL361497,name,,,,Unknown
+EC:00113,Articaine,CHEMBL1093,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00114,Asciminib,CHEMBL4208229,name,ABL1;BCR,,,Bcr/Abl fusion protein inhibitor | Tyrosine-protein kinase ABL inhibitor
+EC:00115,Ascorbic acid,CHEMBL196,name,,,,Supplement
+EC:00116,Asenapine,CHEMBL3187365,name,DRD2;HTR2A,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Unknown
+EC:00117,Asfotase alfa,CHEMBL2108311,name,,,Pyrophosphate,Pyrophosphate hydrolytic enzyme
+EC:00118,Asparaginase,CHEMBL2108989,name,,,,Asparagine hydrolytic enzyme
+EC:00119,Aspirin,CHEMBL25,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00120,Ataluren,CHEMBL256997,name,FAU;RPL10;RPL10A;RPL11;RPL12;RPL13;RPL13A;RPL14;RPL15;RPL17;RPL18;RPL18A;RPL19;RPL21;RPL22;RPL23;RPL23A;RPL24;RPL26;RPL27;RPL27A;RPL28;RPL29;RPL3;RPL30;RPL31;RPL32;RPL34;RPL35;RPL35A;RPL36;RPL36A;RPL37;RPL37A;RPL38;RPL39;RPL4;RPL41;RPL5;RPL6;RPL7;RPL7A;RPL8;RPL9;RPL9P7;RPL9P8;RPL9P9;RPLP0;RPLP1;RPS10;RPS11;RPS12;RPS13;RPS14;RPS15;RPS15A;RPS16;RPS17;RPS18;RPS19;RPS2;RPS20;RPS21;RPS23;RPS24;RPS25;RPS26;RPS27;RPS27A;RPS28;RPS29;RPS3;RPS3A;RPS4X;RPS4Y1;RPS5;RPS6;RPS7;RPS8;RPS9;RPSA,,,80S Ribosome modulator
+EC:00121,Atazanavir,CHEMBL1163,name,,,Human immunodeficiency virus type 1 protease,Human immunodeficiency virus type 1 protease inhibitor
+EC:00122,Atenolol,CHEMBL24,name,ADRB1,,,Beta-1 adrenergic receptor antagonist
+EC:00123,Atezolizumab,CHEMBL3707227,name,CD274,,,Programmed cell death 1 ligand 1 inhibitor
+EC:00124,Atidarsagene autotemcel,CHEMBL4802262,name,,,,ARSA exogenous gene
+EC:00125,Atogepant,CHEMBL3991065,name,CALCRL,,,Calcitonin gene-related peptide type 1 receptor antagonist
+EC:00126,Atomoxetine,CHEMBL641,name,SLC6A2,,,Norepinephrine transporter inhibitor
+EC:00127,Atorvastatin,CHEMBL1487,name,HMGCR,,,HMG-CoA reductase inhibitor
+EC:00128,Atosiban,CHEMBL382301,name,OXTR,,,Oxytocin receptor antagonist
+EC:00129,Atovaquone,CHEMBL1450,name,,,Cytochrome b,Cytochrome b inhibitor
+EC:00130,Atracurium,CHEMBL1360,name,,CHRNA1;CHRNB1;CHRND;CHRNE;CHRNG,,Muscle-type nicotinic acetylcholine receptor antagonist
+EC:00131,Atrasentan,CHEMBL9194,name,EDNRA,,,Endothelin receptor ET-A antagonist
+EC:00132,Atropine,CHEMBL517712,name,CHRM1;CHRM2;CHRM3,,,Muscarinic acetylcholine receptor M1 antagonist | Muscarinic acetylcholine receptor M2 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:00133,Auranofin,CHEMBL1366,name,,,,Unknown
+EC:00134,Avacincaptad pegol,CHEMBL6068573,chembl_search,,,,
+EC:00135,Avacopan,CHEMBL3989871,name,C5AR1,,,C5a anaphylatoxin chemotactic receptor antagonist
+EC:00136,Avalglucosidase alfa,CHEMBL4594320,name,,,,Glycogen hydrolytic enzyme
+EC:00137,Avanafil,CHEMBL1963681,name,PDE5A,,,Phosphodiesterase 5A inhibitor
+EC:00138,Avapritinib,CHEMBL4204794,name,KIT;PDGFRA,,,Platelet-derived growth factor receptor alpha inhibitor | Stem cell growth factor receptor inhibitor
+EC:00139,Avatrombopag,CHEMBL2103883,name,MPL,,,Thrombopoietin receptor agonist
+EC:00140,Avelumab,CHEMBL3833373,name,CD274,,,Programmed cell death 1 ligand 1 other
+EC:00141,Avibactam,CHEMBL1689063,name,,,Beta-lactamase TEM,Bacterial beta-lactamase TEM inhibitor
+EC:00142,Avutometinib,CHEMBL3264002,name,MAP2K1;MAP2K2,,,Dual specificity mitogen-activated protein kinase kinase 1 inhibitor | Dual specificity mitogen-activated protein kinase kinase 2 inhibitor
+EC:00143,Axatilimab,CHEMBL4594608,name,CSF1R,,,Macrophage colony stimulating factor receptor inhibitor
+EC:00144,Axicabtagene ciloleucel,CHEMBL3989989,name,CD19,,,B-lymphocyte antigen CD19 binding agent
+EC:00145,Axitinib,CHEMBL1289926,name,FLT1;FLT4;KDR,,,Vascular endothelial growth factor receptor inhibitor
+EC:00146,Azacitidine,CHEMBL1489,name,DNMT1;DNMT3A,,,DNA (cytosine-5)-methyltransferase 1 inhibitor | DNA (cytosine-5)-methyltransferase 3A inhibitor | DNA inhibitor | RNA inhibitor
+EC:00147,Azathioprine,CHEMBL1542,name,PPAT,,,Amidophosphoribosyltransferase inhibitor | DNA inhibitor
+EC:00148,Azelaic acid,CHEMBL1238,name,,,,Unknown
+EC:00149,Azelastine,CHEMBL639,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00150,Azilsartan,CHEMBL57242,name,AGTR1,,,Type-1 angiotensin II receptor antagonist
+EC:00151,Azithromycin,CHEMBL529,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00152,Aztreonam,CHEMBL158,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00153,Bacitracin,CHEMBL1200558,name,,,C55-isoprenyl pyrophosphate,C55-isoprenyl pyrophosphate inhibitor
+EC:00154,Baclofen,CHEMBL701,name,GABBR1;GABBR2,,,GABA-B receptor agonist
+EC:00155,Baloxavir,CHEMBL4297215,name,,,Polymerase acidic protein,Polymerase acidic protein inhibitor
+EC:00156,Balsalazide,CHEMBL1201346,name,ALOX5;PPARG;PTGS1;PTGS2,,,Arachidonate 5-lipoxygenase inhibitor | Cyclooxygenase inhibitor | Peroxisome proliferator-activated receptor gamma agonist
+EC:00157,Baricitinib,CHEMBL2105759,name,JAK1;JAK2,,,Tyrosine-protein kinase JAK1 inhibitor | Tyrosine-protein kinase JAK2 inhibitor
+EC:00158,Basiliximab,CHEMBL1201439,name,IL2RA;IL2RB;IL2RG,,,Interleukin-2 receptor inhibitor
+EC:00159,Bazedoxifene,CHEMBL46740,name,ESR1;ESR2,,,Estrogen receptor modulator
+EC:00160,Becaplermin,CHEMBL1201556,name,PDGFRA;PDGFRB,,,Platelet-derived growth factor receptor agonist
+EC:00161,Beclomethasone,CHEMBL1200500,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00162,Bedaquiline,CHEMBL376488,name,,,ATP synthase,ATP synthase inhibitor
+EC:00163,Belantamab mafodotin,CHEMBL4298209,name,TNFRSF17,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor | Tumor necrosis factor receptor superfamily member 17 binding agent
+EC:00164,Belatacept,CHEMBL1742990,name,CD80;CD86,,,T-lymphocyte activation antigen CD80 inhibitor | T-lymphocyte activation antigen CD86 inhibitor
+EC:00165,Belimumab,CHEMBL1789843,name,TNFSF13B,,,Tumor necrosis factor ligand superfamily member 13B inhibitor
+EC:00166,Belinostat,CHEMBL408513,name,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC4;HDAC5;HDAC6;HDAC7;HDAC8;HDAC9,,,Histone deacetylase inhibitor
+EC:00167,Belumosudil,CHEMBL2005186,name,ROCK1;ROCK2,,,Rho-associated protein kinase 2 inhibitor | Rho-associated protein kinase inhibitor
+EC:00168,Belzutifan,CHEMBL4585668,name,EPAS1,,,Endothelial PAS domain-containing protein 1 inhibitor
+EC:00169,Bemiparin,CHEMBL3707365,name,F10,,,Coagulation factor X inhibitor
+EC:00170,Bempedoic acid,CHEMBL3545313,name,ACLY,,,ATP-citrate synthase inhibitor
+EC:00171,Benazepril,CHEMBL838,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:00172,Bendamustine,CHEMBL487253,name,,,,DNA inhibitor
+EC:00173,Bendroflumethiazide,CHEMBL1684,name,SLC12A3,,,Thiazide-sensitive sodium-chloride cotransporter inhibitor
+EC:00174,Benperidol,CHEMBL297302,name,DRD2,,,Dopamine D2 receptor antagonist
+EC:00175,Benralizumab,CHEMBL1742991,name,IL5RA,,,Interleukin-5 receptor subunit alpha inhibitor
+EC:00176,Benserazide,CHEMBL1096979,name,DDC,,,DOPA decarboxylase inhibitor
+EC:00177,Benzgalantamine,CHEMBL5095056,name,ACHE,,,Acetylcholinesterase inhibitor
+EC:00178,Benzhydrocodone,CHEMBL3137321,name,OPRD1;OPRK1;OPRM1,,,Opioid receptors; mu/kappa/delta agonist
+EC:00179,Benznidazole,CHEMBL110,name,,,,Unknown
+EC:00180,Benzocaine,CHEMBL278172,name,,,,Unknown
+EC:00181,Benzonatate,CHEMBL1374379,name,,,,Slowly adapting pulmonary stretch receptor inhibitor
+EC:00182,Benzphetamine,CHEMBL3545985,name,SLC18A2;SLC6A2,,,Norepinephrine transporter releasing agent | Synaptic vesicular amine transporter inhibitor
+EC:00183,Benztropine,CHEMBL1201203,name,CHRM1,,,Muscarinic acetylcholine receptor M1 antagonist
+EC:00184,Benzydamine,CHEMBL12610,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00185,Benzylpenicillin,CHEMBL29,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00186,Bepotastine,CHEMBL1201758,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00187,Beractant,CHEMBL1201624,name,,,,Surfactant agent
+EC:00188,Berdazimer,,none,,,,
+EC:00189,Beremagene geperpavec,CHEMBL4594328,name,COL7A1,,,Collagen alpha-1(VII) chain exogenous gene
+EC:00190,Berotralstat,CHEMBL5189739,name,KLKB1,,,Plasma kallikrein inhibitor
+EC:00191,Besifloxacin,CHEMBL1201760,name,,,Bacterial DNA gyrase;Topoisomerase IV,Bacterial DNA gyrase inhibitor | Topoisomerase IV inhibitor
+EC:00192,Betahistine,CHEMBL24441,name,HRH1;HRH3,,,Histamine H1 receptor agonist | Histamine H3 receptor antagonist
+EC:00193,Betaine,CHEMBL95889,name,BHMT;BHMT2,,,Betaine-homocysteine S-methyltransferase substrate
+EC:00194,Betamethasone,CHEMBL632,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00195,Betaxolol,CHEMBL423,name,ADRB1,,,Beta-1 adrenergic receptor antagonist
+EC:00196,Bethanechol,CHEMBL1482,name,CHRM2;CHRM3,,,Muscarinic acetylcholine receptor M2 agonist | Muscarinic acetylcholine receptor M3 agonist
+EC:00197,Betibeglogene autotemcel,CHEMBL4594311,name,HBB,,,Hemoglobin beta chain exogenous gene
+EC:00198,Bevacizumab,CHEMBL1201583,name,VEGFA,,,Vascular endothelial growth factor A inhibitor
+EC:00199,Bexagliflozin,CHEMBL1808388,name,SLC5A2,,,Sodium/glucose cotransporter 2 inhibitor
+EC:00200,Bexarotene,CHEMBL1023,name,RXRA;RXRB;RXRG,,,Retinoid X receptor agonist
+EC:00201,Bezafibrate,CHEMBL264374,name,PPARA;PPARD;PPARG,,,Peroxisome proliferator-activated receptor agonist
+EC:00202,Bicalutamide,CHEMBL3137320;CHEMBL409,name,AR;PARP1;PARP2,,,Androgen Receptor antagonist | Poly [ADP-ribose] polymerase 2 inhibitor | Poly [ADP-ribose] polymerase-1 inhibitor
+EC:00203,Bictegravir,CHEMBL3989866,name,,,Human immunodeficiency virus type 1 integrase,Human immunodeficiency virus type 1 integrase inhibitor
+EC:00204,Bilastine,CHEMBL1742423,name,HRH1,,,Histamine H1 receptor inverse agonist
+EC:00205,Bimatoprost,CHEMBL1200963,name,PTGFR,,,Prostanoid FP receptor agonist
+EC:00206,Bimekizumab,CHEMBL4297700,name,IL17A;IL17F,,,Interleukin 17A inhibitor | Interleukin-17F inhibitor
+EC:00207,Binimetinib,CHEMBL3187723,name,MAP2K1;MAP2K2,,,Dual specificity mitogen-activated protein kinase kinase 1 inhibitor | Dual specificity mitogen-activated protein kinase kinase 2 inhibitor
+EC:00208,Birch triterpenes,CHEMBL4650246,name,,,,Unknown
+EC:00209,Bisacodyl,CHEMBL942,name,,,,Unknown
+EC:00210,Bismuth subgallate,CHEMBL1592101,name,F12,,,Coagulation factor XII activator
+EC:00211,Bismuth subsalicylate,CHEMBL1120,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00212,Bisoprolol,CHEMBL645,name,ADRB1,,,Beta-1 adrenergic receptor antagonist
+EC:00213,Bivalirudin,CHEMBL5314348,name,F2,,,Thrombin inhibitor
+EC:00214,Bleomycin,CHEMBL6067492,name,,,,DNA inhibitor
+EC:00215,Blinatumomab,CHEMBL1742992,name,CD19;CD3D;CD3E;CD3G,,,B-lymphocyte antigen CD19 cross-linking agent | T cell surface glycoprotein CD3 cross-linking agent
+EC:00216,Bortezomib,CHEMBL325041,name,ADRM1;PSMA1;PSMA2;PSMA3;PSMA4;PSMA5;PSMA6;PSMA7;PSMA8;PSMB1;PSMB10;PSMB11;PSMB2;PSMB3;PSMB4;PSMB5;PSMB6;PSMB7;PSMB8;PSMB9;PSMC1;PSMC2;PSMC3;PSMC4;PSMC5;PSMC6;PSMD1;PSMD11;PSMD12;PSMD13;PSMD14;PSMD2;PSMD3;PSMD4;PSMD6;PSMD7;PSMD8;SEM1,,,26S proteasome inhibitor
+EC:00217,Bosentan,CHEMBL957,name,EDNRA;EDNRB,,,"Endothelin receptor, ET-A/ET-B antagonist"
+EC:00218,Bosutinib,CHEMBL288441,name,ABL1;BCR;HCK;LYN;SRC,,,Bcr/Abl fusion protein inhibitor | Tyrosine-protein kinase ABL inhibitor | Tyrosine-protein kinase HCK inhibitor | Tyrosine-protein kinase Lyn inhibitor | Tyrosine-protein kinase SRC inhibitor
+EC:00219,Botulinum toxin type a,CHEMBL4297862,name,SNAP25,,,Synaptosomal nerve-associated protein 25 (SNAP-25) hydrolytic enzyme
+EC:00220,Botulinum toxin type b,CHEMBL1201569,name,VAMP2,,,Vesicle-associated membrane protein 2 inhibitor
+EC:00221,Bremelanotide,CHEMBL2070241,name,MC4R,,,Melanocortin receptor 4 agonist
+EC:00222,Brensocatib,CHEMBL3900409,name,CTSC,,,Dipeptidyl peptidase I inhibitor
+EC:00223,Brentuximab vedotin,CHEMBL1742994,name,TNFRSF8,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor | Tumor necrosis factor receptor superfamily member 8 binding agent
+EC:00224,Brexanolone,CHEMBL207538,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00225,Brexpiprazole,CHEMBL2105760,name,DRD2;HTR1A;HTR2A,,,Dopamine D2 receptor partial agonist | Serotonin 1a (5-HT1a) receptor partial agonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:00226,Brexucabtagene autoleucel,CHEMBL4594618,name,CD19,,,B-lymphocyte antigen CD19 binding agent
+EC:00227,Brigatinib,CHEMBL3545311,name,ALK;EGFR,,,ALK tyrosine kinase receptor inhibitor | Epidermal growth factor receptor erbB1 inhibitor
+EC:00228,Brimonidine,CHEMBL844,name,ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha-2 agonist
+EC:00229,Brincidofovir,CHEMBL203321,name,,,DNA polymerase,DNA polymerase inhibitor
+EC:00230,Brinzolamide,CHEMBL220491,name,CA2,,,Carbonic anhydrase II inhibitor
+EC:00231,Brivaracetam,CHEMBL607400,name,SV2A,,,Synaptic vesicle glycoprotein 2A modulator
+EC:00232,Brodalumab,CHEMBL1742996,name,IL17RA,,,Interleukin-17 receptor A antagonist
+EC:00233,Brolucizumab,CHEMBL3707357,name,VEGFA,,,Vascular endothelial growth factor A inhibitor
+EC:00234,Bromfenac,CHEMBL1077,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00235,Bromocriptine,CHEMBL493,name,DRD2;DRD3;DRD4,,,D2-like dopamine receptor agonist
+EC:00236,Brompheniramine,CHEMBL811,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00237,Budesonide,CHEMBL1370,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00238,Bulevirtide,CHEMBL4297711,name,SLC10A1,,,Bile acid transporter inhibitor
+EC:00239,Bumetanide,CHEMBL1072,name,SLC12A1,,,Sodium-(potassium)-chloride cotransporter 2 inhibitor
+EC:00240,Bupivacaine,CHEMBL1098;CHEMBL1201193,name,SCN4A,,,Sodium channel protein type IV alpha subunit blocker
+EC:00241,Buprenorphine,CHEMBL511142,name,OPRK1;OPRM1,,,Kappa opioid receptor agonist | Mu opioid receptor agonist
+EC:00242,Bupropion,CHEMBL894,name,SLC6A2;SLC6A3,,,Dopamine transporter inhibitor | Norepinephrine transporter inhibitor
+EC:00243,Burosumab,CHEMBL3707326,name,FGF23,,,Fibroblast growth factor 23 inhibitor
+EC:00244,Buserelin,CHEMBL2110824,name,GNRHR,,,Gonadotropin-releasing hormone receptor agonist
+EC:00245,Buspirone,CHEMBL49,name,HTR1A,,,Serotonin 1a (5-HT1a) receptor partial agonist
+EC:00246,Busulfan,CHEMBL820,name,,,,DNA inhibitor
+EC:00247,Butenafine,CHEMBL990,name,,,Squalene monooxygenase,Squalene monooxygenase inhibitor
+EC:00248,Butoconazole,CHEMBL1295,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:00249,Butorphanol,CHEMBL33986,name,OPRK1;OPRM1,,,Kappa opioid receptor partial agonist | Mu opioid receptor partial agonist
+EC:00250,Cabazitaxel,CHEMBL1201748,name,,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor
+EC:00251,Cabergoline,CHEMBL1201087,name,DRD2,,,Dopamine D2 receptor agonist
+EC:00252,Cabotegravir,CHEMBL2403238,name,,,Human immunodeficiency virus type 1 integrase,Human immunodeficiency virus type 1 integrase inhibitor
+EC:00253,Cabozantinib,CHEMBL2105717,name,KDR;MET,,,Hepatocyte growth factor receptor inhibitor | Vascular endothelial growth factor receptor 2 inhibitor
+EC:00254,Caffeine,CHEMBL113,name,ADORA1;ADORA2A;ADORA2B;ADORA3,,,Adenosine receptor antagonist
+EC:00255,Calaspargase pegol,CHEMBL2108728,name,,,,Asparagine hydrolytic enzyme
+EC:00256,Calcitonin,CHEMBL4594242,name,CALCR,,,Calcitonin receptor agonist
+EC:00257,Calcium carbonate,CHEMBL1200539,name,,,,
+EC:00258,Calcium chloride,CHEMBL1200668,name,,,,
+EC:00259,Calcium gluconate,CHEMBL2106119,name,,,,Mineral supplement
+EC:00260,Calfactant,CHEMBL1201447,name,,,,Surfactant agent
+EC:00261,Canagliflozin,CHEMBL2048484,name,SLC5A2,,,Sodium/glucose cotransporter 2 inhibitor
+EC:00262,Canakinumab,CHEMBL1201834,name,IL1B,,,Interleukin-1 beta inhibitor
+EC:00263,Candesartan,CHEMBL1016,name,AGTR1,,,Type-1 angiotensin II receptor antagonist
+EC:00264,Cangrelor,CHEMBL334966,name,P2RY12,,,Purinergic receptor P2Y12 antagonist | Purinergic receptor P2Y12 inhibitor
+EC:00265,Cannabidiol,CHEMBL190461,name,CNR1,,,Cannabinoid CB1 receptor negative allosteric modulator
+EC:00266,Cantharidin,CHEMBL48449,name,,,,
+EC:00267,Capecitabine,CHEMBL1773,name,TYMS,,,DNA inhibitor | RNA inhibitor | Thymidylate synthase inhibitor
+EC:00268,Capivasertib,CHEMBL2325741,name,AKT1;AKT2;AKT3,,,Serine/threonine-protein kinase AKT inhibitor
+EC:00269,Caplacizumab,CHEMBL2109624,name,VWF,,,von Willebrand factor inhibitor
+EC:00270,Capmatinib,CHEMBL3188267,name,MET,,,Hepatocyte growth factor receptor inhibitor
+EC:00271,Capreomycin,CHEMBL2221250,name,,,70S ribosome,70S ribosome inhibitor
+EC:00272,Capsaicin,CHEMBL294199,name,TRPV1,,,Vanilloid receptor opener
+EC:00273,Captopril,CHEMBL1560,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:00274,Carbamazepine,CHEMBL108,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00275,Carbetocin,CHEMBL3301668,name,OXTR,,,Oxytocin receptor agonist
+EC:00276,Carbidopa,CHEMBL1201236,name,DDC,,,DOPA decarboxylase inhibitor
+EC:00277,Carbimazole,CHEMBL508102,name,TPO,,,Thyroid peroxidase inhibitor
+EC:00278,Carbinoxamine,CHEMBL864,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00279,Carbocisteine,CHEMBL396416,name,,,,Unknown
+EC:00280,Carboplatin,CHEMBL1351,name,,,,DNA inhibitor
+EC:00281,Carboprost,CHEMBL1237122,name,PTGFR,,,Prostanoid FP receptor agonist
+EC:00282,Carfilzomib,CHEMBL451887,name,ADRM1;PSMA1;PSMA2;PSMA3;PSMA4;PSMA5;PSMA6;PSMA7;PSMA8;PSMB1;PSMB10;PSMB11;PSMB2;PSMB3;PSMB4;PSMB5;PSMB6;PSMB7;PSMB8;PSMB9;PSMC1;PSMC2;PSMC3;PSMC4;PSMC5;PSMC6;PSMD1;PSMD11;PSMD12;PSMD13;PSMD14;PSMD2;PSMD3;PSMD4;PSMD6;PSMD7;PSMD8;SEM1,,,26S proteasome inhibitor
+EC:00283,Carglumic acid,CHEMBL1201780,name,CPS1,,,"Carbamoyl-phosphate synthase [ammonia], mitochondrial positive allosteric modulator"
+EC:00284,Cariprazine,CHEMBL2028019,name,DRD2;DRD3,,,Dopamine D2 receptor modulator | Dopamine D3 receptor modulator
+EC:00285,Carisoprodol,CHEMBL1233,name,,,,Unknown
+EC:00286,Carmustine,CHEMBL513,name,GSR,,,DNA inhibitor | Glutathione reductase inhibitor | RNA inhibitor
+EC:00287,Carteolol,CHEMBL839,name,ADRB1;ADRB2;ADRB3,,,Adrenergic receptor beta antagonist
+EC:00288,Carvedilol,CHEMBL723,name,ADRA1A;ADRA1B;ADRA1D;ADRB1;ADRB2;ADRB3,,,Adrenergic receptor alpha-1 antagonist | Adrenergic receptor beta antagonist
+EC:00289,Casimersen,CHEMBL4297566,name,,,,Dystrophin pre-mRNA positive modulator
+EC:00290,Caspofungin,CHEMBL1630575,name,,,"1,3-beta-glucan synthase","1,3-beta-glucan synthase inhibitor"
+EC:00291,Cefaclor,CHEMBL680,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00292,Cefadroxil,CHEMBL1644,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00293,Cefazolin,CHEMBL1435,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00294,Cefdinir,CHEMBL927,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00295,Cefepime,CHEMBL186,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00296,Cefiderocol,CHEMBL3989974,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00297,Cefixime,CHEMBL1541,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00298,Cefotaxime,CHEMBL1730,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00299,Cefotetan,CHEMBL474579,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00300,Cefoxitin,CHEMBL996,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00301,Cefpodoxime,CHEMBL1672,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00302,Cefprozil,CHEMBL276568,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00303,Cefradine,CHEMBL1604,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00304,Ceftaroline,CHEMBL501122,synonym,,,Bacterial penicillin-binding protein;Penicillin-binding protein 2a;Penicillin-binding protein 2x,Bacterial penicillin-binding protein inhibitor | Penicillin-binding protein 2a inhibitor | Penicillin-binding protein 2x inhibitor
+EC:00305,Ceftazidime,CHEMBL44354,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00306,Ceftobiprole,CHEMBL520642,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00307,Ceftriaxone,CHEMBL161,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00308,Cefuroxime,CHEMBL1436,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00309,Celecoxib,CHEMBL118,name,PTGS2,,,Cyclooxygenase-2 inhibitor
+EC:00310,Celiprolol,CHEMBL27810,name,ADRA2A;ADRA2B;ADRA2C;ADRB1;ADRB2,,,Adrenergic receptor alpha-2 antagonist | Beta-1 adrenergic receptor antagonist | Beta-2 adrenergic receptor partial agonist
+EC:00311,Cemiplimab,CHEMBL4297723,name,PDCD1,,,Programmed cell death protein 1 inhibitor
+EC:00312,Cenegermin,CHEMBL4297852,name,NTRK1;NTRK2;NTRK3,,,Neurotrophic tyrosine kinase receptor agonist
+EC:00313,Cenobamate,CHEMBL3989949,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator | Sodium channel alpha subunit inhibitor
+EC:00314,Cephalexin,CHEMBL1727,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00315,Ceritinib,CHEMBL2403108,name,ALK;EML4;NPM1,,,ALK tyrosine kinase receptor inhibitor | EML4-ALK inhibitor | NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor) inhibitor
+EC:00316,Cerliponase alfa,CHEMBL3544921,name,,,,Polypeptides proteolytic enzyme
+EC:00317,Certolizumab pegol,CHEMBL1201831,name,TNF,,,TNF-alpha inhibitor
+EC:00318,Cetirizine,CHEMBL1000;CHEMBL1201191,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00319,Cetrorelix,CHEMBL1200490,name,GNRHR,,,Gonadotropin-releasing hormone receptor antagonist
+EC:00320,Cetuximab,CHEMBL1201577,name,EGFR,,,Epidermal growth factor receptor erbB1 inhibitor
+EC:00321,Cevimeline,CHEMBL168815,name,CHRM1;CHRM3,,,Muscarinic acetylcholine receptor M1 agonist | Muscarinic acetylcholine receptor M3 agonist
+EC:00322,Chenodeoxycholic acid,CHEMBL240597,name,NR1H4,,,Bile acid receptor FXR agonist
+EC:00323,Clofedanol,CHEMBL1201313,name,,,,Unknown
+EC:00324,Chlorambucil,CHEMBL515,name,,,,DNA inhibitor
+EC:00325,Chloramphenicol,CHEMBL130,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00326,Chlordiazepoxide,CHEMBL451,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00327,Chloroprocaine,CHEMBL1179047,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00328,Chloroquine,CHEMBL76,name,,,Ferriprotoporphyrin IX,Ferriprotoporphyrin IX binding agent | Ferriprotoporphyrin IX inhibitor
+EC:00329,Chlorothiazide,CHEMBL842,name,SLC12A3,,,Thiazide-sensitive sodium-chloride cotransporter inhibitor
+EC:00330,Chlorpheniramine,CHEMBL505,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00331,Chlorpromazine,CHEMBL71,name,DRD2;DRD3;DRD4;HTR2A,,,D2-like dopamine receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:00332,Chlorthalidone,CHEMBL1055,name,SLC12A3,,,Thiazide-sensitive sodium-chloride cotransporter inhibitor
+EC:00333,Chlorzoxazone,CHEMBL1371,name,KCNN4,,,Intermediate conductance calcium-activated potassium channel protein 4 opener
+EC:00334,Cholecalciferol,CHEMBL1042,name,VDR,,,Vitamin D receptor agonist
+EC:00335,Cholestyramine,CHEMBL1201625,name,,,,Bile acids sequestering agent
+EC:00336,Cholic acid,CHEMBL205596,name,,,,Unknown
+EC:00337,Choriogonadotropin alfa,CHEMBL1201464,name,LHCGR,,,Luteinizing hormone/Choriogonadotropin receptor agonist
+EC:00338,Ciclesonide,CHEMBL2040682,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00339,Ciclopirox,CHEMBL1413,name,,,Aluminium;Iron,Aluminium chelating agent | Iron chelating agent
+EC:00340,Cidofovir,CHEMBL152,name,,,DNA polymerase catalytic subunit,Human herpesvirus 1 DNA polymerase inhibitor
+EC:00341,Cilazapril,CHEMBL515606,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:00342,Cilostazol,CHEMBL799,name,PDE3A,,,Phosphodiesterase 3A inhibitor
+EC:00343,Ciltacabtagene autoleucel,CHEMBL4802263,name,TNFRSF17,,,Tumor necrosis factor receptor superfamily member 17 binding agent
+EC:00344,Cimetidine,CHEMBL30,name,HRH2,,,Histamine H2 receptor antagonist
+EC:00345,Cinacalcet,CHEMBL1201284,name,CASR,,,Calcium sensing receptor positive allosteric modulator
+EC:00346,Cinnarizine,CHEMBL43064,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S;HRH1,,,Histamine H1 receptor antagonist | Voltage-gated L-type calcium channel blocker
+EC:00347,Cipaglucosidase alfa,CHEMBL4594329,name,,,,Glycogen hydrolytic enzyme
+EC:00348,Ciprofibrate,CHEMBL557555,name,PPARA,,,Peroxisome proliferator-activated receptor alpha agonist
+EC:00349,Ciprofloxacin,CHEMBL8,name,,,Bacterial DNA gyrase;Topoisomerase IV,Bacterial DNA gyrase inhibitor | Topoisomerase IV inhibitor
+EC:00350,Cisatracurium,CHEMBL1201248,name,,CHRNA1;CHRNB1;CHRND;CHRNE;CHRNG,,Muscle-type nicotinic acetylcholine receptor antagonist
+EC:00351,Cisplatin,CHEMBL11359,name,,,,DNA inhibitor
+EC:00352,Citalopram,CHEMBL549,name,SLC6A4,,,Serotonin transporter inhibitor
+EC:00353,Cladribine,CHEMBL1619,name,,,,DNA inhibitor
+EC:00354,Clarithromycin,CHEMBL1741,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00355,Clascoterone,CHEMBL3590187,name,AR,,,Androgen Receptor antagonist
+EC:00356,Clavulanic acid,CHEMBL777,name,,,Beta-lactamase TEM,Bacterial beta-lactamase TEM inhibitor
+EC:00357,Clemastine,CHEMBL1626,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00358,Clevidipine,CHEMBL1237132,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:00359,Clidinium,CHEMBL620,name,CHRM1;CHRM3,,,Muscarinic acetylcholine receptor M1 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:00360,Clindamycin,CHEMBL1753,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00361,Clioquinol,CHEMBL497,name,,,Copper;Iron;Zinc,Copper chelating agent | Iron chelating agent | Zinc chelating agent
+EC:00362,Clobazam,CHEMBL70418,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00363,Clobetasol,CHEMBL1159650,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00364,Clobetasone,CHEMBL2308885,synonym,,,,Unknown
+EC:00365,Clocortolone,CHEMBL2106011,chembl_search,,,,
+EC:00366,Clodronic acid,CHEMBL12318,chembl_search,,,,
+EC:00367,Clofarabine,CHEMBL1750,name,POLA1;POLA2;POLD1;POLD2;POLD3;POLD4;POLE;POLE2;POLE3;PRIM1;PRIM2,RRM1;RRM2;RRM2B,,DNA inhibitor | DNA polymerase (alpha/delta/epsilon) inhibitor | Ribonucleoside-diphosphate reductase RR1 inhibitor
+EC:00368,Clofazimine,CHEMBL1292,name,,,DNA,DNA inhibitor
+EC:00369,Chlophedianol,CHEMBL1201313,name,,,,Unknown
+EC:00370,Clomethiazole,CHEMBL315795,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00371,Clomifene,CHEMBL2355051,name,ESR1,,,Estrogen receptor alpha modulator
+EC:00372,Clomipramine,CHEMBL415,name,SLC6A4,,,Serotonin transporter inhibitor
+EC:00373,Clonazepam,CHEMBL452,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00374,Clonidine,CHEMBL134,name,ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha-2 agonist
+EC:00375,Clopidogrel,CHEMBL1771,name,P2RY12,,,Purinergic receptor P2Y12 antagonist
+EC:00376,Clorazepate,CHEMBL1213252,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00377,Clotrimazole,CHEMBL104,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:00378,Cloxacillin,CHEMBL891,name,,,Penicillin-binding protein,Penicillin-binding protein inhibitor
+EC:00379,Clozapine,CHEMBL42,name,DRD2;HTR2A,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:00380,Coagulation factor ix,CHEMBL2109205;CHEMBL4297986,synonym,F9,,,Coagulation factor IX exogenous protein
+EC:00381,Coagulation factor viia,CHEMBL2108334,synonym,F7,,,Coagulation factor VII exogenous protein
+EC:00382,Coagulation factor viii,CHEMBL2108175;CHEMBL2108286;CHEMBL5315071,synonym,F8,,,Coagulation factor VIII exogenous protein
+EC:00383,Coagulation factor x,CHEMBL4297951,name,F10,,,Coagulation factor X exogenous protein
+EC:00384,Coagulation factor xiii,CHEMBL2108282,aggregated_with,F13A1,,,Coagulation factor XIII exogenous protein
+EC:00385,Cobicistat,CHEMBL2095208,name,CYP3A4;CYP3A43;CYP3A5;CYP3A7,,,Cytochrome P450 3A inhibitor
+EC:00386,Cobimetinib,CHEMBL2146883,name,MAP2K1;MAP2K2,,,Dual specificity mitogen-activated protein kinase kinase 1 inhibitor | Dual specificity mitogen-activated protein kinase kinase 2 inhibitor
+EC:00387,Cocaine (topical),CHEMBL370805,synonym,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00388,Codeine,CHEMBL485,name,OPRD1;OPRK1;OPRM1,,,Opioid receptors; mu/kappa/delta agonist
+EC:00389,Colchicine,CHEMBL107,name,,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor
+EC:00390,Colesevelam,CHEMBL6068331,name,,,,Bile acids sequestering agent
+EC:00391,Colestipol,CHEMBL1201474,name,,,,Bile acids sequestering agent
+EC:00392,Colistin,CHEMBL6067481,name,,,Cell outer membrane,Cell outer membrane inhibitor
+EC:00393,Collagenase,CHEMBL2108709,name,,COL11A1;COL11A2;COL15A1;COL18A1;COL1A1;COL1A2;COL24A1;COL27A1;COL28A1;COL2A1;COL3A1;COL4A1;COL4A2;COL4A3;COL4A4;COL4A5;COL4A6;COL5A1;COL5A2;COL5A3;COL6A1;COL6A2;COL6A3;COL6A5;COL6A6,,Collagen hydrolytic enzyme
+EC:00394,Concizumab,CHEMBL4297730,name,TFPI,,,Tissue factor pathway inhibitor inhibitor
+EC:00395,Conestat alfa,CHEMBL2108350,name,SERPING1,,,Plasma protease C1 inhibitor exogenous protein
+EC:00396,Conivaptan,CHEMBL1755,name,AVPR1A;AVPR2,,,Vasopressin V1a receptor antagonist | Vasopressin V2 receptor antagonist
+EC:00397,Conjugated estrogens,CHEMBL1201649,name,ESR1;ESR2,,,Estrogen receptor agonist
+EC:00398,Copanlisib,CHEMBL3218576,name,PIK3CA;PIK3CD,,,PI3-kinase p110-alpha subunit inhibitor | PI3-kinase p110-delta subunit inhibitor
+EC:00399,Corticotropin,CHEMBL1201610,name,MC2R,,,Melanocortin receptor 2 agonist
+EC:00400,Cortisone acetate,CHEMBL1650,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00401,Cosibelimab,CHEMBL4297729,name,CD274,,,Programmed cell death 1 ligand 1 inhibitor
+EC:00402,Crinecerfont,CHEMBL291657,name,CRHR1,,,Corticotropin releasing factor receptor 1 antagonist
+EC:00403,Crisaborole,CHEMBL484785,name,PDE4A;PDE4B;PDE4C;PDE4D,,,Phosphodiesterase 4 inhibitor
+EC:00404,Crizanlizumab,CHEMBL4297734,name,SELP,,,P-selectin blocker
+EC:00405,Crizotinib,CHEMBL601719,name,ALK;EML4;MET;MST1R;NPM1;ROS1,,,ALK tyrosine kinase receptor inhibitor | EML4-ALK inhibitor | Hepatocyte growth factor receptor inhibitor | Macrophage-stimulating protein receptor inhibitor | NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor) inhibitor | Proto-oncogene tyrosine-protein kinase ROS inhibitor
+EC:00406,Crofelemer,CHEMBL2108184,name,ANO1;CFTR,,,Anoctamin-1 blocker | Cystic fibrosis transmembrane conductance regulator inhibitor
+EC:00407,Cromolyn,CHEMBL428880,name,,,,Unknown
+EC:00408,Crovalimab,CHEMBL4594316,name,C5,,,Complement C5 inhibitor
+EC:00409,Cyanocobalamin,CHEMBL2110563,name,,,,Diagnostic agent | Supplement
+EC:00410,Cyclizine,CHEMBL648,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00411,Cyclobenzaprine,CHEMBL669,name,HTR2A;HTR2C,,,Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:00412,Cyclophosphamide,CHEMBL88,name,,,,DNA inhibitor
+EC:00413,Cycloserine,CHEMBL771,name,,,Alanine racemase;D-alanine--D-alanine ligase,Alanine racemase inhibitor | D-alanylalanine synthetase inhibitor
+EC:00414,Cyclosporine,CHEMBL160,name,PPIA,,,Cyclophilin A modulator
+EC:00415,Cyproheptadine,CHEMBL516,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00416,Cyproterone,CHEMBL139835,name,AR;NR3C1;PGR,,,Androgen Receptor antagonist | Glucocorticoid receptor antagonist | Progesterone receptor agonist
+EC:00417,Cysteamine,CHEMBL602,name,,,,Cystine reducing agent
+EC:00418,Cysteine,CHEMBL863,name,,,,
+EC:00419,Cytarabine,CHEMBL803,name,POLA1;POLA2;POLD1;POLD2;POLD3;POLD4;POLE;POLE2;POLE3;PRIM1;PRIM2,,,DNA inhibitor | DNA polymerase (alpha/delta/epsilon) inhibitor | RNA inhibitor
+EC:00420,Cytisinicline,CHEMBL497939,name,CHRNA4;CHRNB2,,,Neuronal acetylcholine receptor; alpha4/beta2 partial agonist
+EC:00421,Dabigatran,CHEMBL48361,name,F2,,,Thrombin inhibitor
+EC:00422,Dabrafenib,CHEMBL2028663,name,BRAF,,,Serine/threonine-protein kinase B-raf inhibitor
+EC:00423,Dacarbazine,CHEMBL476,name,,,,DNA inhibitor
+EC:00424,Dacomitinib,CHEMBL2110732,name,EGFR;ERBB2;ERBB4,,,Epidermal growth factor receptor erbB1 inhibitor | Receptor protein-tyrosine kinase erbB-2 inhibitor | Receptor protein-tyrosine kinase erbB-4 inhibitor
+EC:00425,Dactinomycin,CHEMBL1554,name,,,,DNA inhibitor
+EC:00426,Dalbavancin,CHEMBL3301669,name,,,Peptidoglycan,Peptidoglycan inhibitor
+EC:00427,Dalfampridine,CHEMBL284348,name,KCNA1;KCNA10;KCNA2;KCNA3;KCNA4;KCNA5;KCNA6;KCNA7;KCNB1;KCNB2;KCNC1;KCNC2;KCNC3;KCNC4;KCND1;KCND2;KCND3;KCNF1;KCNG1;KCNG2;KCNG3;KCNG4;KCNH1;KCNH2;KCNH3;KCNH4;KCNH5;KCNH6;KCNH7;KCNH8;KCNQ1;KCNQ2;KCNQ3;KCNQ4;KCNQ5;KCNS1;KCNS2;KCNS3;KCNV1;KCNV2,,,Voltage-gated potassium channel blocker
+EC:00428,Dalfopristin,CHEMBL1200937,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00429,Dalteparin,CHEMBL1201460,name,SERPINC1,,,Antithrombin-III activator
+EC:00430,Danaparoid,CHEMBL1201534,name,SERPINC1,,,Antithrombin-III activator
+EC:00431,Danazol,CHEMBL1479,name,AR;PGR,,,Androgen Receptor agonist | Progesterone receptor agonist
+EC:00432,Danicopan,CHEMBL4250860,name,CFD,,,Complement factor D inhibitor
+EC:00433,Dantrolene,CHEMBL1201288,name,RYR1;RYR3,,,Ryanodine receptor 1 antagonist | Ryanodine receptor 3 antagonist
+EC:00434,Dapagliflozin,CHEMBL429910,name,SLC5A2,,,Sodium/glucose cotransporter 2 inhibitor
+EC:00435,Dapoxetine,CHEMBL2110900,name,SLC6A4,,,Serotonin transporter inhibitor
+EC:00436,Daprodustat,CHEMBL3544988,name,EGLN1;EGLN2;EGLN3;P4HTM,,,Hypoxia-inducible factor prolyl hydroxylase inhibitor
+EC:00437,Dapsone,CHEMBL1043,name,,,Dihydropteroate synthase,Dihydropteroate synthase 1 inhibitor
+EC:00438,Daptomycin,CHEMBL387675,name,,,Cell membrane,Cell membrane inhibitor
+EC:00439,Daratumumab,CHEMBL1743007,name,CD38,,,Lymphocyte differentiation antigen CD38 inhibitor
+EC:00440,Daridorexant,CHEMBL4297590,name,HCRTR1;HCRTR2,,,Orexin receptor 1 antagonist | Orexin receptor 2 antagonist | Orexin receptor antagonist
+EC:00441,Darifenacin,CHEMBL1346,name,CHRM2;CHRM3,,,Muscarinic acetylcholine receptor M2 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:00442,Darolutamide,CHEMBL4297185,name,AR,,,Androgen Receptor antagonist
+EC:00443,Darunavir,CHEMBL1323,name,,,Human immunodeficiency virus type 1 protease,Human immunodeficiency virus type 1 protease inhibitor
+EC:00444,Dasabuvir,CHEMBL3137312,name,,,RNA-directed RNA polymerase,RNA-directed RNA polymerase inhibitor
+EC:00445,Dasatinib,CHEMBL1421,name,ABL1;BCR;BLK;EPHA2;FGR;FRK;FYN;HCK;KIT;LCK;LYN;PDGFRB;SRC;SRMS;YES1,,,Bcr/Abl fusion protein inhibitor | Ephrin type-A receptor 2 inhibitor | Platelet-derived growth factor receptor beta inhibitor | SRC inhibitor | Stem cell growth factor receptor inhibitor | Tyrosine-protein kinase ABL inhibitor
+EC:00446,Dasiglucagon,CHEMBL4297741,name,GCGR,,,Glucagon receptor agonist
+EC:00447,Datopotamab deruxtecan,CHEMBL4297939,name,TACSTD2;TOP1,,,DNA topoisomerase I inhibitor | Tumor-associated calcium signal transducer 2 binding agent
+EC:00448,Daunorubicin,CHEMBL178,name,TOP2A,,,DNA inhibitor | DNA topoisomerase II alpha inhibitor
+EC:00449,Decitabine,CHEMBL1201129,name,DNMT1;DNMT3A,,,DNA (cytosine-5)-methyltransferase 1 inhibitor | DNA (cytosine-5)-methyltransferase 3A inhibitor | DNA inhibitor
+EC:00450,Defactinib,CHEMBL3137331,name,PTK2;PTK2B,,,Focal adhesion kinase 1 inhibitor | Protein tyrosine kinase 2 beta inhibitor
+EC:00451,Deferasirox,CHEMBL550348,name,,,Iron,Iron chelating agent
+EC:00452,Deferiprone,CHEMBL70927,name,,,,Unknown
+EC:00453,Deferoxamine,CHEMBL556,name,,,Iron,Iron chelating agent
+EC:00454,Defibrotide,CHEMBL2108396,name,ADORA1;ADORA2A;ADORA2B;F2;PLG,,,Adenosine A1 receptor agonist | Adenosine A2 receptor agonist | Plasminogen activator | Thrombin antagonist
+EC:00455,Deflazacort,CHEMBL1201891,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00456,Degarelix,CHEMBL415606,name,GNRHR,,,Gonadotropin-releasing hormone receptor antagonist
+EC:00457,Delafloxacin,CHEMBL2105637,name,,,Bacterial DNA gyrase;Topoisomerase IV,Bacterial DNA gyrase inhibitor | Topoisomerase IV inhibitor
+EC:00458,Delamanid,CHEMBL218650,name,,,Mycobacterium tuberculosis H37Rv,Mycobacterium tuberculosis H37Rv inhibitor
+EC:00459,Delandistrogene moxeparvovec,CHEMBL4650241,name,DMD,,,Dystrophin exogenous gene
+EC:00460,Delgocitinib,CHEMBL4297507,name,JAK1;JAK2;JAK3;TYK2,,,Janus Kinase (JAK) inhibitor
+EC:00461,Demeclocycline,CHEMBL1591,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00462,Denileukin diftitox,CHEMBL1201550,name,EEF2;IL2RA;IL2RB;IL2RG,,,Elongation factor 2 inhibitor | Interleukin-2 receptor binding agent
+EC:00463,Denosumab,CHEMBL1237023,name,TNFSF11,,,Tumor necrosis factor ligand superfamily member 11 inhibitor
+EC:00464,Dequalinium,CHEMBL333826,name,,,,Unknown
+EC:00465,Desflurane,CHEMBL1200733,name,GLRA1;GLRB;KCNK10;KCNK18;KCNK2;KCNK3;KCNK9,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator | Glycine receptor (alpha-1/beta) positive modulator | Potassium channel subfamily K member 10 opener | Potassium channel subfamily K member 18 opener | Potassium channel subfamily K member 2 opener | Potassium channel subfamily K member 3 opener | Potassium channel subfamily K member 9 opener
+EC:00466,Desipramine,CHEMBL72,name,SLC6A2,,,Norepinephrine transporter inhibitor
+EC:00467,Desirudin,CHEMBL1201662,name,F2,,,Thrombin inhibitor
+EC:00468,Desloratadine,CHEMBL1172,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00469,Desmopressin,CHEMBL1429,name,AVPR1A;AVPR1B;AVPR2,,,Vasopressin receptor agonist
+EC:00470,Desogestrel,CHEMBL1533,name,PGR,,,Progesterone receptor agonist
+EC:00471,Desonide,CHEMBL1201109,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00472,Desoximetasone,CHEMBL1766,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00473,Desvenlafaxine,CHEMBL1118,name,SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin transporter inhibitor
+EC:00474,Deucravacitinib,CHEMBL4596392,name,TYK2,,,Tyrosine-protein kinase TYK2 negative allosteric modulator
+EC:00475,Deuruxolitinib,CHEMBL1789941,chembl_search,JAK1;JAK2;JAK3;TYK2,,,Tyrosine-protein kinase JAK1 inhibitor | Tyrosine-protein kinase JAK2 inhibitor | Tyrosine-protein kinase JAK3 inhibitor | Tyrosine-protein kinase TYK2 inhibitor
+EC:00476,Deutetrabenazine,CHEMBL117785,name,SLC18A2,,,Synaptic vesicular amine transporter inhibitor
+EC:00477,Deutivacaftor,CHEMBL2010601,name,CFTR,,,Cystic fibrosis transmembrane conductance regulator activator | Cystic fibrosis transmembrane conductance regulator positive modulator
+EC:00478,Dexamethasone,CHEMBL384467,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00479,Dexbrompheniramine,CHEMBL1201287,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00480,Dexchlorpheniramine,CHEMBL1201353,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00481,Dexketoprofen,CHEMBL75435,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00482,Dexlansoprazole,CHEMBL1201863,name,ATP4A;ATP4B,,,Potassium-transporting ATPase inhibitor
+EC:00483,Dexmedetomidine,CHEMBL778,name,ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha-2 agonist
+EC:00484,Dexmethylphenidate,CHEMBL827,name,SLC6A2;SLC6A3,,,Dopamine transporter inhibitor | Norepinephrine transporter inhibitor
+EC:00485,Dextroamphetamine,CHEMBL612,name,SLC18A2;SLC6A2;SLC6A3,,,Dopamine transporter releasing agent | Norepinephrine transporter releasing agent | Synaptic vesicular amine transporter inhibitor
+EC:00486,Dextromethorphan,CHEMBL52440,name,GRIN2A;SIGMAR1,,,Glutamate [NMDA] receptor subunit epsilon 1 antagonist | Sigma opioid receptor agonist
+EC:00487,Diazepam,CHEMBL12,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00488,Diazoxide,CHEMBL181,name,KCNJ11;KCNJ8,,,"Potassium channel, inwardly rectifying, subfamily J, member 11 opener | Potassium channel, inwardly rectifying, subfamily J, member 8 opener"
+EC:00490,Dibucaine,CHEMBL1086,name,SCN10A;SCN5A,,,Sodium channel protein type V alpha subunit blocker | Sodium channel protein type X alpha subunit blocker
+EC:00491,Diclofenac,CHEMBL139,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00492,Diclofenamide,CHEMBL17,name,CA1;CA12;CA2;CA4,,,Carbonic anhydrase I inhibitor | Carbonic anhydrase II inhibitor | Carbonic anhydrase IV inhibitor | Carbonic anhydrase XII inhibitor
+EC:00493,Dicloxacillin,CHEMBL893,name,,,Penicillin-binding protein,Penicillin-binding protein inhibitor
+EC:00494,Dicyclomine,CHEMBL1123,name,CHRM1;CHRM3,,,Muscarinic acetylcholine receptor M1 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:00495,Dienogest,CHEMBL1201864,name,,,,Unknown
+EC:00496,Diethylcarbamazine,CHEMBL684,name,,,Nematode GABA-A receptor,Nematode GABA-A receptor positive modulator
+EC:00497,Diethylpropion,CHEMBL1194666,name,SLC6A2;SLC6A3,,,Dopamine transporter inhibitor | Norepinephrine transporter inhibitor
+EC:00498,Difelikefalin,CHEMBL3989915,name,OPRK1,,,Kappa opioid receptor agonist
+EC:00499,Difenoxin,CHEMBL1201321,name,OPRM1,,,Mu opioid receptor agonist
+EC:00500,Diflorasone,CHEMBL1200545,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00501,Diflunisal,CHEMBL898,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00502,Difluprednate,CHEMBL1201749,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00503,Digoxin,CHEMBL1751,name,,ATP1A1;ATP1A2;ATP1A3;ATP1A4;ATP1B1;ATP1B2;ATP1B3;FXYD2,,Sodium/potassium-transporting ATPase inhibitor
+EC:00504,Dihydrocodeine,CHEMBL1595,name,OPRM1,,,Mu opioid receptor agonist
+EC:00505,Dihydroergotamine,CHEMBL1732,name,HTR1D,,,Serotonin 1d (5-HT1d) receptor agonist
+EC:00506,Diltiazem,CHEMBL23,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:00507,Dimenhydrinate,CHEMBL1200406,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00508,Dimethyl sulfoxide,CHEMBL504,name,,,,Unknown
+EC:00509,Dinoprostone,CHEMBL548,name,PTGER1;PTGER2;PTGER3;PTGER4,,,Prostaglandin E2 receptor agonist
+EC:00510,Dinutuximab,CHEMBL3137342,name,,,,Disialoganglioside GD2 binding agent
+EC:00511,Diphenhydramine,CHEMBL657,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00512,Diphenoxylate,CHEMBL1201294,name,OPRM1,,,Mu opioid receptor agonist
+EC:00513,Dipyridamole,CHEMBL932,name,PDE10A;PDE1A;PDE1B;PDE1C;PDE2A;PDE3A;PDE3B;PDE4A;PDE4B;PDE4C;PDE4D;PDE5A;PDE6A;PDE6B;PDE6C;PDE6D;PDE6G;PDE6H;PDE7A;PDE7B;PDE8A;PDE8B;PDE9A;SLC29A1,,,"3',5'-cyclic phosphodiesterase inhibitor | Equilibrative nucleoside transporter 1 inhibitor"
+EC:00514,Diroximel fumarate,CHEMBL3989944,name,KEAP1,,,Kelch-like ECH-associated protein 1 inhibitor
+EC:00515,Disopyramide,CHEMBL517,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00516,Disulfiram,CHEMBL964,name,ALDH2,,,Aldehyde dehydrogenase inhibitor
+EC:00517,Dobutamine,CHEMBL926,name,ADRB1;ADRB2,,,Beta-1 adrenergic receptor agonist | Beta-2 adrenergic receptor agonist
+EC:00518,Docetaxel,CHEMBL92,name,,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor | Tubulin stabiliser
+EC:00519,Docosanol,CHEMBL1200453,name,,,Envelope glycoprotein,Envelope glycoprotein inhibitor
+EC:00520,Docusate,CHEMBL1477036,name,,,,Surfactant laxative
+EC:00521,Dofetilide,CHEMBL473,name,KCNH2,,,HERG blocker
+EC:00522,Dolasetron,CHEMBL2368925,name,HTR3A,,,Serotonin 3a (5-HT3a) receptor antagonist
+EC:00523,Dolutegravir,CHEMBL1229211,name,,,Human immunodeficiency virus type 1 integrase,Human immunodeficiency virus type 1 integrase inhibitor
+EC:00524,Domperidone,CHEMBL219916,name,DRD2,,,Dopamine D2 receptor antagonist
+EC:00525,Donanemab,CHEMBL4297245,name,APP,,,Amyloid-beta A4 protein disrupting agent
+EC:00526,Donepezil,CHEMBL502,name,ACHE,,,Acetylcholinesterase inhibitor
+EC:00527,Donislecel,CHEMBL4594332,name,,,,Somatic cell supplemental therapy
+EC:00528,Dopamine,CHEMBL59,name,ADRB1,,,Beta-1 adrenergic receptor agonist
+EC:00529,Doravirine,CHEMBL2364608,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase negative allosteric modulator
+EC:00530,Dordaviprone,CHEMBL4297310,name,,,,Unknown
+EC:00531,Dornase alfa,CHEMBL1201431,name,,,,DNA hydrolytic enzyme
+EC:00532,Dorzolamide,CHEMBL218490,name,CA2,,,Carbonic anhydrase II inhibitor
+EC:00533,Dostarlimab,CHEMBL4298124,name,PDCD1,,,Programmed cell death protein 1 antagonist
+EC:00534,Doxapram,CHEMBL1754,name,KCNK3;KCNK9,,,Potassium channel subfamily K member 3 blocker | Potassium channel subfamily K member 9 blocker
+EC:00535,Doxazosin,CHEMBL707,name,ADRA1A;ADRA1B;ADRA1D,,,Adrenergic receptor alpha-1 antagonist
+EC:00536,Doxepin,CHEMBL1628227,name,HRH1;SLC6A2,,,Histamine H1 receptor antagonist | Norepinephrine transporter inhibitor
+EC:00537,Doxorubicin,CHEMBL53463,name,TOP2A,,,DNA inhibitor | DNA topoisomerase II alpha inhibitor
+EC:00538,Doxycycline,CHEMBL1433,name,MMP1;MMP13;MMP7;MMP8,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor | Matrix metalloproteinase 13 inhibitor | Matrix metalloproteinase 7 inhibitor | Matrix metalloproteinase 8 inhibitor | Matrix metalloproteinase-1 inhibitor
+EC:00539,Doxylamine,CHEMBL1004,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00540,Dronabinol,CHEMBL465,name,CNR1,,,Cannabinoid CB1 receptor agonist
+EC:00541,Dronedarone,CHEMBL184412,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S;HCN4;KCNJ2;SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Inward rectifier potassium channel 2 blocker | Potassium/sodium hyperpolarization-activated cyclic nucleotide-gated channel 4 blocker | Sodium channel alpha subunit blocker | Voltage-gated L-type calcium channel blocker
+EC:00542,Droperidol,CHEMBL1108,name,DRD2;DRD3;DRD4;HTR2A,,,D2-like dopamine receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:00543,Drospirenone,CHEMBL1509,name,NR3C2;PGR,,,Mineralocorticoid receptor antagonist | Progesterone receptor agonist
+EC:00544,Drotrecogin alfa,CHEMBL2109065,name,F5;F8,,,Coagulation factor V inhibitor | Coagulation factor VIII inhibitor
+EC:00545,Droxidopa,CHEMBL2103827,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1;ADRB2;ADRB3,,,Adrenergic receptor agonist
+EC:00546,Dulaglutide,CHEMBL2108027,name,GLP1R,,,Glucagon-like peptide 1 receptor agonist
+EC:00547,Duloxetine,CHEMBL1175,name,SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin transporter inhibitor
+EC:00548,Dupilumab,CHEMBL2108675,name,IL4R,,,Interleukin-4 receptor subunit alpha antagonist
+EC:00549,Durlobactam,CHEMBL4298137,name,,,Beta-lactamase,Beta-lactamase inhibitor
+EC:00550,Durvalumab,CHEMBL3301587,name,CD274,,,Programmed cell death 1 ligand 1 inhibitor
+EC:00551,Dutasteride,CHEMBL1200969,name,SRD5A1;SRD5A2;SRD5A3,,,Steroid 5-alpha-reductase inhibitor
+EC:00552,Duvelisib,CHEMBL3039502,name,PIK3CD;PIK3CG,,,PI3-kinase p110-delta subunit inhibitor | PI3-kinase p110-gamma subunit inhibitor
+EC:00553,Dyclonine,CHEMBL1201217,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00554,Ecallantide,CHEMBL1201837,name,KLKB1,,,Plasma kallikrein inhibitor
+EC:00555,Echothiophate,CHEMBL1201341,name,ACHE,,,Acetylcholinesterase inhibitor
+EC:00556,Econazole,CHEMBL808,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:00557,Eculizumab,CHEMBL1201828,name,C5,,,Complement C5 inhibitor
+EC:00558,Edaravone,CHEMBL290916,name,,,,Unknown
+EC:00559,Edoxaban,CHEMBL1269025,name,F10,,,Coagulation factor X inhibitor
+EC:00560,Efavirenz,CHEMBL223228,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:00561,Efgartigimod alfa,CHEMBL4297551,name,FCGRT,,,IgG receptor FcRn large subunit p51 antagonist
+EC:00562,Efinaconazole,CHEMBL2103877,name,,,Lanosterol 14-alpha demethylase,Lanosterol 14-alpha demethylase inhibitor
+EC:00563,Eflornithine,CHEMBL830,name,ODC1,,,Ornithine decarboxylase inhibitor
+EC:00564,Elacestrant,CHEMBL4297509,name,ESR1,,,Estrogen receptor alpha degrader
+EC:00565,Eladocagene exuparvovec,CHEMBL4298189,name,,,,DDC exogenous gene
+EC:00566,Elafibranor,CHEMBL3707395,name,PPARA;PPARD,,,Peroxisome proliferator-activated receptor alpha agonist | Peroxisome proliferator-activated receptor delta agonist
+EC:00567,Elagolix,CHEMBL1208155,name,GNRHR,,,Gonadotropin-releasing hormone receptor antagonist
+EC:00568,Elapegademase,CHEMBL3990026,name,,,,2'-deoxyadenosine hydrolytic enzyme | Adenosine hydrolytic enzyme
+EC:00569,Elbasvir,CHEMBL3039514,name,,,Nonstructural protein 5A,Nonstructural protein 5A inhibitor
+EC:00570,Eletriptan,CHEMBL1510,name,HTR1B;HTR1D;HTR1F,,,Serotonin 1b (5-HT1b) receptor agonist | Serotonin 1d (5-HT1d) receptor agonist | Serotonin 1f (5-HT1f) receptor agonist
+EC:00571,Elexacaftor,CHEMBL4298128,name,CFTR,,,Cystic fibrosis transmembrane conductance regulator positive modulator
+EC:00572,Eliglustat,CHEMBL2110588,name,UGCG,,,Ceramide glucosyltransferase inhibitor
+EC:00573,Elivaldogene autotemcel,CHEMBL4594333,name,,,,ABCD1 exogenous gene
+EC:00574,Elosulfase alfa,CHEMBL2108676,name,,,,Chondroitin-6-sulfate hydrolytic enzyme | Keratan sulfate hydrolytic enzyme
+EC:00575,Elotuzumab,CHEMBL1743010,name,SLAMF7,,,SLAM family member 7 inhibitor
+EC:00576,Elranatamab,CHEMBL4297809,name,CD3D;CD3E;CD3G;TNFRSF17,,,T cell surface glycoprotein CD3 binding agent | Tumor necrosis factor receptor superfamily member 17 binding agent
+EC:00577,Eltrombopag,CHEMBL461101,name,MPL,,,Thrombopoietin receptor agonist
+EC:00578,Eluxadoline,CHEMBL2159122,name,OPRM1,,,Mu opioid receptor agonist
+EC:00579,Elvitegravir,CHEMBL204656,name,,,Human immunodeficiency virus type 1 integrase,Human immunodeficiency virus type 1 integrase inhibitor
+EC:00580,Emapalumab,CHEMBL3989977,name,IFNG,,,Interferon gamma inhibitor
+EC:00581,Emicizumab,CHEMBL3833393,name,F10;F9,,,Coagulation factor IX and X other
+EC:00582,Empagliflozin,CHEMBL2107830,name,SLC5A2,,,Sodium/glucose cotransporter 2 inhibitor
+EC:00583,Emtricitabine,CHEMBL885,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:00584,Enalapril,CHEMBL578,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:00585,Enalaprilat,CHEMBL577,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:00586,Enasidenib,CHEMBL3989908,name,IDH2,,,"Isocitrate dehydrogenase [NADP], mitochondrial inhibitor"
+EC:00587,Encorafenib,CHEMBL3301612,name,BRAF,,,Serine/threonine-protein kinase B-raf inhibitor
+EC:00588,Enfortumab vedotin,CHEMBL3301589,name,NECTIN4,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Nectin-4 binding agent | Tubulin inhibitor
+EC:00589,Enfuvirtide,CHEMBL525076,name,,,Transmembrane glycoprotein gp41,Transmembrane glycoprotein gp41 inhibitor
+EC:00590,Enoxaparin,CHEMBL1201476,name,SERPINC1,,,Antithrombin-III activator
+EC:00591,Enoximone,CHEMBL249856,name,PDE3A;PDE3B,,,Phosphodiesterase 3 inhibitor
+EC:00592,Ensartinib,CHEMBL4113131,name,ALK,,,ALK tyrosine kinase receptor inhibitor
+EC:00593,Ensifentrine,CHEMBL4594287,name,PDE3A;PDE3B;PDE4A;PDE4B;PDE4C;PDE4D,,,Phosphodiesterase 3 inhibitor | Phosphodiesterase 4 inhibitor
+EC:00594,Entacapone,CHEMBL953,name,COMT,,,Catechol O-methyltransferase inhibitor
+EC:00595,Entecavir,CHEMBL713,name,,,DNA polymerase/reverse transcriptase,DNA polymerase/reverse transcriptase inhibitor
+EC:00596,Entrectinib,CHEMBL1983268,name,ALK;NTRK1;NTRK2;NTRK3;ROS1,,,ALK tyrosine kinase receptor inhibitor | Neurotrophic tyrosine kinase receptor inhibitor | Proto-oncogene tyrosine-protein kinase ROS inhibitor
+EC:00597,Enzalutamide,CHEMBL1082407,name,AR,,,Androgen Receptor antagonist
+EC:00598,Epcoritamab,CHEMBL4650393,name,CD3D;CD3E;CD3G;MS4A1,,,B-lymphocyte antigen CD20 binding agent | T cell surface glycoprotein CD3 binding agent
+EC:00599,Ephedrine,CHEMBL211456,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1;ADRB2;ADRB3,,,Adrenergic receptor agonist
+EC:00600,Epinastine,CHEMBL1106,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00601,Epinephrine,CHEMBL679,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1;ADRB2;ADRB3,,,Adrenergic receptor agonist
+EC:00602,Epirubicin,CHEMBL417,name,,,,DNA inhibitor
+EC:00603,Eplerenone,CHEMBL1095097,name,NR3C2,,,Mineralocorticoid receptor antagonist
+EC:00604,Eplontersen,CHEMBL4594334,name,,,,Transthyretin mRNA antisense inhibitor
+EC:00605,Epoetin alfa,CHEMBL1201565,name,EPOR,,,Erythropoietin receptor agonist
+EC:00606,Epoprostenol,CHEMBL1139,name,PTGIR,,,Prostanoid IP receptor agonist
+EC:00607,Eprosartan,CHEMBL813,name,AGTR1,,,Type-1 angiotensin II receptor antagonist
+EC:00608,Eptifibatide,CHEMBL1174,name,ITGA2B;ITGB3,,,Integrin alpha-IIb/beta-3 inhibitor
+EC:00609,Eptinezumab,CHEMBL3833320,name,CALCA;CALCB,,,Calcitonin gene-related peptide inhibitor
+EC:00610,Eravacycline,CHEMBL1951095,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00611,Erdafitinib,CHEMBL3545376,name,FGFR1;FGFR2;FGFR3;FGFR4,,,Fibroblast growth factor receptor inhibitor
+EC:00612,Erdosteine,CHEMBL1697744,name,,,,"Anti-inflammatory, anti-oxidant | Expectorant"
+EC:00613,Erenumab,CHEMBL3833329,name,CALCRL,,,Calcitonin gene-related peptide type 1 receptor antagonist
+EC:00614,Ergometrine,CHEMBL119443,chembl_search,,,,
+EC:00615,Ergonovine,CHEMBL119443,chembl_search,,,,
+EC:00616,Ergotamine,CHEMBL442,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;HTR1D,,,Adrenergic receptor alpha agonist | Serotonin 1d (5-HT1d) receptor agonist
+EC:00617,Eribulin,CHEMBL1683590,name,,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor
+EC:00618,Erlotinib,CHEMBL553,name,EGFR,,,Epidermal growth factor receptor erbB1 inhibitor
+EC:00619,Ertapenem,CHEMBL1359,name,,,"Bacterial penicillin-binding protein;Cell shape peptidoglycan synthetase penicillin-binding protein 2;Peptidoglycan D,D-transpeptidase FtsI","Bacterial penicillin-binding protein inhibitor | Cell shape peptidoglycan synthetase penicillin-binding protein 2 inhibitor | Peptidoglycan D,D-transpeptidase FtsI inhibitor"
+EC:00620,Ertugliflozin,CHEMBL1770248,name,SLC5A2,,,Sodium/glucose cotransporter 2 inhibitor
+EC:00621,Erythromycin,CHEMBL532,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00622,Escitalopram,CHEMBL1508,name,SLC6A4,,,Serotonin transporter inhibitor
+EC:00623,Esketamine,CHEMBL395091,name,,GRIN1;GRIN2A;GRIN2B;GRIN2C;GRIN2D;GRIN3A;GRIN3B,,Glutamate [NMDA] receptor negative allosteric modulator
+EC:00624,Eslicarbazepine,CHEMBL315985,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00625,Esmolol,CHEMBL768,name,ADRB1;ADRB2,,,Beta-1 adrenergic receptor antagonist | Beta-2 adrenergic receptor antagonist
+EC:00626,Esomeprazole,CHEMBL1201320,name,ATP4A;ATP4B,,,Potassium-transporting ATPase inhibitor
+EC:00627,Estazolam,CHEMBL285674,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00628,Esterified estrogens,CHEMBL1201468,name,ESR1;ESR2,,,Estrogen receptor agonist
+EC:00629,Estetrol,CHEMBL1230314,name,ESR1;ESR2,,,Estrogen receptor agonist
+EC:00630,Estradiol,CHEMBL135,name,ESR1,,,Estrogen receptor alpha agonist
+EC:00631,Estramustine,CHEMBL1756,synonym,ESR2,,,DNA inhibitor | Estrogen receptor beta modulator
+EC:00632,Estriol,CHEMBL193482,name,ESR1;ESR2,,,Estrogen receptor modulator
+EC:00633,Estrone,CHEMBL1405,name,ESR1,,,Estrogen receptor alpha agonist
+EC:00634,Eszopiclone,CHEMBL1522,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00635,Etanercept,CHEMBL1201572,name,TNF,,,TNF-alpha inhibitor
+EC:00636,Etelcalcetide,CHEMBL3545184,name,CASR,,,Calcium sensing receptor agonist
+EC:00637,Eteplirsen,CHEMBL2108278,name,,,,Dystrophin pre-mRNA positive modulator
+EC:00638,Ethacrynic acid,CHEMBL456,name,SLC12A1,,,Sodium-(potassium)-chloride cotransporter 2 inhibitor
+EC:00639,Ethambutol,CHEMBL44884,name,,,Probable arabinosyltransferase A,Arabinosyltransferase A inhibitor
+EC:00640,Ethanolamine oleate,CHEMBL3989529,name,,,Calcium,Calcium chelating agent
+EC:00641,Ethinyl estradiol,CHEMBL691,name,ESR1,,,Estrogen receptor alpha agonist
+EC:00642,Ethionamide,CHEMBL1441,name,,,Enoyl-[acyl-carrier-protein] reductase [NADH],Enoyl-[acyl-carrier-protein] reductase inhibitor
+EC:00643,Ethosuximide,CHEMBL696,name,CACNA1G;CACNA1H;CACNA1I,,,Voltage-gated T-type calcium channel blocker
+EC:00644,Etodolac,CHEMBL1716091;CHEMBL622,name,PTGS2;RXRA,,,Cyclooxygenase-2 inhibitor | Retinoid X receptor alpha modulator
+EC:00645,Etomidate,CHEMBL681,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive modulator
+EC:00646,Etoposide,CHEMBL44657,name,TOP2A;TOP2B,,,DNA topoisomerase II inhibitor
+EC:00647,Etoricoxib,CHEMBL416146,name,PTGS2,,,Cyclooxygenase-2 inhibitor
+EC:00648,Etranacogene dezaparvovec,CHEMBL5095451,name,F9,,,Coagulation factor IX exogenous protein
+EC:00649,Etrasimod,CHEMBL3358920,name,S1PR1;S1PR4;S1PR5,,,Sphingosine 1-phosphate receptor Edg-1 agonist | Sphingosine 1-phosphate receptor Edg-1 modulator | Sphingosine 1-phosphate receptor Edg-6 modulator | Sphingosine 1-phosphate receptor Edg-8 modulator
+EC:00650,Etravirine,CHEMBL308954,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:00651,Everolimus,CHEMBL1908360,name,FKBP1A;MTOR,,,FK506-binding protein 1A inhibitor | [supplement] mTORC1 inhibition via FKBP1A complex (Every Cure drug_class: mTOR inhibitor)
+EC:00652,Evinacumab,CHEMBL3545191,name,ANGPTL3,,,Angiopoietin-related protein 3 inhibitor
+EC:00653,Evolocumab,CHEMBL2364655,name,PCSK9,,,Subtilisin/kexin type 9 inhibitor
+EC:00654,Exagamglogene autotemcel,CHEMBL5095474,name,BCL11A,,,B-cell lymphoma/leukemia 11A gene editing negative modulator
+EC:00655,Exemestane,CHEMBL1200374,name,CYP19A1,,,Cytochrome P450 19A1 inhibitor
+EC:00656,Exenatide,CHEMBL414357,name,GLP1R,,,Glucagon-like peptide 1 receptor agonist
+EC:00657,Ezetimibe,CHEMBL1138,name,NPC1L1,,,Niemann-Pick C1-like protein 1 inhibitor
+EC:00658,Famciclovir,CHEMBL880,name,,,DNA polymerase catalytic subunit,Human herpesvirus 1 DNA polymerase inhibitor
+EC:00659,Famotidine,CHEMBL902,name,HRH2,,,Histamine H2 receptor antagonist
+EC:00660,Faricimab,CHEMBL4297750,name,ANGPT2;VEGFA,,,Angiopoietin-2 inhibitor | Vascular endothelial growth factor A inhibitor
+EC:00661,Febuxostat,CHEMBL1164729,name,XDH,,,Xanthine dehydrogenase inhibitor
+EC:00662,Fedratinib,CHEMBL1287853,name,FLT3;JAK2,,,Tyrosine-protein kinase JAK2 inhibitor | Tyrosine-protein kinase receptor FLT3 inhibitor
+EC:00663,Felbamate,CHEMBL1094,name,,GRIN1;GRIN2A;GRIN2B;GRIN2C;GRIN2D;GRIN3A;GRIN3B,,Glutamate [NMDA] receptor antagonist
+EC:00664,Felbinac,CHEMBL413965,name,,,,
+EC:00665,Felodipine,CHEMBL1480,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S;NR3C2,,,Mineralocorticoid receptor antagonist | Voltage-gated L-type calcium channel blocker
+EC:00666,Fenfluramine,CHEMBL87493,name,HTR1D;HTR2C;SIGMAR1,,,Serotonin 1d (5-HT1d) receptor agonist | Serotonin 2c (5-HT2c) receptor agonist | Sigma opioid receptor antagonist
+EC:00667,Fenofibrate,CHEMBL672,name,PPARA,,,Peroxisome proliferator-activated receptor alpha agonist
+EC:00668,Fenoldopam,CHEMBL588,name,DRD1,,,Dopamine D1 receptor agonist
+EC:00669,Fenoprofen,CHEMBL1297,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00670,Fentanyl,CHEMBL596,name,OPRM1,,,Mu opioid receptor agonist
+EC:00671,Ferric citrate,CHEMBL3991241,name,,,,Phosphate sequestering agent
+EC:00672,Ferrous sulfate,CHEMBL1200830,name,,,,Supplement
+EC:00673,Fesoterodine,CHEMBL1201764,name,CHRM2;CHRM3,,,Muscarinic acetylcholine receptor M2 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:00674,Fexinidazole,CHEMBL1631694,name,,,,Cytotoxic
+EC:00675,Fexofenadine,CHEMBL914,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00676,Fezolinetant,CHEMBL3608680,name,TACR3,,,Neurokinin 3 receptor antagonist
+EC:00677,Fibrinogen human,CHEMBL2109072,name,FGA;FGB;FGG,,,Fibrinogen exogenous protein
+EC:00678,Fidanacogene elaparvovec,CHEMBL3990034,name,F9,,,Coagulation factor IX exogenous gene
+EC:00679,Fidaxomicin,CHEMBL1255800,name,,,DNA-directed RNA polymerase,DNA-directed RNA polymerase inhibitor
+EC:00680,Filgotinib,CHEMBL3301607,name,JAK1;JAK2;JAK3;TYK2,,,Tyrosine-protein kinase JAK1 inhibitor | Tyrosine-protein kinase JAK2 inhibitor | Tyrosine-protein kinase JAK3 inhibitor | Tyrosine-protein kinase TYK2 inhibitor
+EC:00681,Filgrastim,CHEMBL1201567,name,CSF3R,,,Granulocyte colony stimulating factor receptor agonist
+EC:00682,Finasteride,CHEMBL710,name,SRD5A2,,,Steroid 5-alpha-reductase 2 inhibitor
+EC:00683,Finerenone,CHEMBL2181927,name,NR3C2,,,Mineralocorticoid receptor antagonist
+EC:00684,Fingolimod,CHEMBL314854,name,S1PR1;S1PR2;S1PR3;S1PR4;S1PR5,,,Sphingosine 1-phosphate receptor agonist | Sphingosine 1-phosphate receptor binding agent
+EC:00685,Fitusiran,CHEMBL4297754,name,,,,Antithrombin mRNA RNAi inhibitor
+EC:00686,Flavoxate,CHEMBL1493,name,PDE4A;PDE4B;PDE4C;PDE4D;PDE7A;PDE7B;PDE8A;PDE8B,,,Phosphodiesterase 4 inhibitor | Phosphodiesterase 7 inhibitor | Phosphodiesterase 8 inhibitor
+EC:00687,Flecainide,CHEMBL652,name,SCN5A,,,Sodium channel protein type V alpha subunit blocker
+EC:00688,Flibanserin,CHEMBL231068,name,,,,Unknown
+EC:00689,Floxuridine,CHEMBL917,name,TYMS,,,Thymidylate synthase inhibitor
+EC:00690,Flucloxacillin,CHEMBL222645,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00691,Fluconazole,CHEMBL106,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:00692,Flucytosine,CHEMBL1463,name,,,Thymidylate synthase,Thymidylate synthase inhibitor
+EC:00693,Fludarabine,CHEMBL1096882,synonym,POLA1;POLA2;POLD1;POLD2;POLD3;POLD4;POLE;POLE2;POLE3;PRIM1;PRIM2,RRM1;RRM2;RRM2B,,DNA polymerase (alpha/delta/epsilon) inhibitor | Ribonucleoside-diphosphate reductase RR1 inhibitor
+EC:00694,Fludrocortisone,CHEMBL1201010,synonym,NR3C2,,,Mineralocorticoid receptor agonist
+EC:00695,Flumazenil,CHEMBL407,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel allosteric antagonist
+EC:00696,Flunarizine,CHEMBL30008,chembl_search,,,,
+EC:00697,Flunisolide,CHEMBL1512,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00698,Fluocinolone,CHEMBL989,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00699,Fluocinonide,CHEMBL1501,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00700,Fluorometholone,CHEMBL1200600,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00701,Fluorouracil,CHEMBL185,name,TYMS,,,DNA inhibitor | RNA inhibitor | Thymidylate synthase inhibitor
+EC:00702,Fluoxetine,CHEMBL41,name,SLC6A4,,,Serotonin transporter inhibitor
+EC:00703,Flupentixol,CHEMBL6066864,chembl_search,,,,
+EC:00704,Fluphenazine,CHEMBL726,name,DRD2,,,Dopamine D2 receptor antagonist
+EC:00705,Flurandrenolide,CHEMBL1201012,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00706,Flurazepam,CHEMBL968,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00707,Flurbiprofen,CHEMBL563,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00708,Flutamide,CHEMBL806,name,AR,,,Androgen Receptor antagonist
+EC:00709,Fluticasone,CHEMBL1201396,chembl_search,,,,
+EC:00710,Fluvastatin,CHEMBL2220442,name,HMGCR,,,HMG-CoA reductase inhibitor
+EC:00711,Fluvoxamine,CHEMBL814,name,SLC6A4,,,Serotonin transporter inhibitor
+EC:00712,Folic acid,CHEMBL1622,name,,,,
+EC:00713,Follitropin alfa,CHEMBL1201692,name,FSHR,,,Follicle stimulating hormone receptor agonist
+EC:00714,Fomepizole,CHEMBL1308,name,,ADH1A;ADH1B;ADH1C,,Alcohol dehydrogenase class I inhibitor
+EC:00715,Fondaparinux,CHEMBL1201202,name,SERPINC1,,,Antithrombin-III activator
+EC:00716,Formoterol,CHEMBL1256786;CHEMBL1363,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:00717,Fosamprenavir,CHEMBL1664,name,,,Human immunodeficiency virus type 1 protease,Human immunodeficiency virus type 1 protease inhibitor
+EC:00718,Foscarnet,CHEMBL666,name,,,DNA polymerase catalytic subunit,Human herpesvirus 1 DNA polymerase inhibitor
+EC:00719,Fosdenopterin,CHEMBL2338675,name,,,,Unknown
+EC:00720,Fosfomycin,CHEMBL1757,name,,,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,UDP-N-acetylglucosamine 1-carboxyvinyltransferase inhibitor
+EC:00721,Fosinopril,CHEMBL3039598,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:00722,Fostamatinib,CHEMBL2103830,name,SYK,,,Tyrosine-protein kinase SYK inhibitor
+EC:00723,Fostemsavir,CHEMBL3301594,name,,,Envelope glycoprotein gp160,Envelope polyprotein GP160 inhibitor
+EC:00724,Framycetin,CHEMBL184618,chembl_search,,,,
+EC:00725,Fremanezumab,CHEMBL4297756,name,CALCA;CALCB,,,Calcitonin gene-related peptide antagonist
+EC:00726,Frovatriptan,CHEMBL1279,name,HTR1B;HTR1D,,,Serotonin 1b (5-HT1b) receptor agonist | Serotonin 1d (5-HT1d) receptor agonist
+EC:00727,Fruquintinib,CHEMBL4303214,name,FLT1;FLT4;KDR,,,Vascular endothelial growth factor receptor inhibitor
+EC:00728,Fulvestrant,CHEMBL1358,name,ESR1,,,Estrogen receptor alpha antagonist | Estrogen receptor degrader
+EC:00729,Furosemide,CHEMBL35,name,SLC12A1,,,Sodium-(potassium)-chloride cotransporter 2 inhibitor
+EC:00730,Fusidic acid,CHEMBL374975,name,,,Elongation factor G,Elongation factor G inhibitor
+EC:00731,Futibatinib,CHEMBL3701238,name,FGFR1;FGFR2;FGFR3;FGFR4,,,Fibroblast growth factor receptor inhibitor
+EC:00732,Gabapentin,CHEMBL940,name,,CACNA1A;CACNA1B;CACNA1C;CACNA1D;CACNA1E;CACNA1F;CACNA1G;CACNA1H;CACNA1I;CACNA1S;CACNA2D1;CACNA2D2;CACNA2D3;CACNA2D4;CACNB1;CACNB2;CACNB3;CACNB4;CACNG1;CACNG2;CACNG3;CACNG4;CACNG5;CACNG6;CACNG7;CACNG8,,Voltage-gated calcium channel modulator
+EC:00733,Galantamine,CHEMBL659,name,ACHE,,,Acetylcholinesterase inhibitor
+EC:00734,Galcanezumab,CHEMBL3707328,name,CALCA;CALCB,,,Calcitonin gene-related peptide inhibitor
+EC:00735,Galsulfase,CHEMBL1201822,name,,,,Dermatan sulfate hydrolytic enzyme
+EC:00736,Ganaxolone,CHEMBL1568698,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00737,Ganciclovir,CHEMBL182,name,,,DNA polymerase catalytic subunit,Human herpesvirus 1 DNA polymerase inhibitor
+EC:00738,Garadacimab,,none,,,,
+EC:00739,Gatifloxacin,CHEMBL31,name,,,DNA gyrase;Topoisomerase IV,DNA gyrase inhibitor | Topoisomerase IV inhibitor
+EC:00740,Gefitinib,CHEMBL939,name,EGFR,,,Epidermal growth factor receptor erbB1 inhibitor
+EC:00741,Gemcitabine,CHEMBL888,name,POLA1;POLA2;POLD1;POLD2;POLD3;POLD4;POLE;POLE2;POLE3;PRIM1;PRIM2,RRM1;RRM2;RRM2B,,DNA polymerase (alpha/delta/epsilon) inhibitor | Ribonucleoside-diphosphate reductase RR1 inhibitor
+EC:00742,Gemeprost,CHEMBL1908315,name,,,,
+EC:00743,Gemfibrozil,CHEMBL457,name,PPARA,,,Peroxisome proliferator-activated receptor alpha agonist
+EC:00744,Gemtuzumab ozogamicin,CHEMBL1201506,name,CD33,,,DNA disrupting agent | Myeloid cell surface antigen CD33 binding agent
+EC:00745,Gentamicin,CHEMBL6067485,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00746,Gentian violet,CHEMBL459265,name,,,DNA,DNA inhibitor
+EC:00747,Gepirone,CHEMBL284092,name,HTR1A,,,Serotonin 1a (5-HT1a) receptor agonist
+EC:00748,Gepotidacin,CHEMBL3317856,name,,,Bacterial DNA gyrase;Topoisomerase IV,Bacterial DNA gyrase inhibitor | Topoisomerase IV inhibitor
+EC:00749,Gilteritinib,CHEMBL3301622,name,AXL;FLT3,,,Tyrosine-protein kinase receptor FLT3 inhibitor | Tyrosine-protein kinase receptor UFO inhibitor
+EC:00750,Givinostat,CHEMBL1213492,name,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC4;HDAC5;HDAC6;HDAC7;HDAC8;HDAC9,,,Histone deacetylase inhibitor
+EC:00751,Givosiran,CHEMBL4297760,name,,,,5-aminolevulinate synthase mRNA RNAi inhibitor
+EC:00752,Glasdegib,CHEMBL2043437,name,SMO,,,Smoothened homolog antagonist
+EC:00753,Glatiramer acetate,CHEMBL1201507,name,,,,Unknown
+EC:00754,Glecaprevir,CHEMBL3545363,name,,,"Hepatitis C virus serine protease, NS3/NS4A","Hepatitis C virus serine protease, NS3/NS4A inhibitor"
+EC:00755,Gliclazide,CHEMBL427216,name,ABCC8;KCNJ11,,,"Sulfonylurea receptor 1, Kir6.2 blocker"
+EC:00756,Glimepiride,CHEMBL1481,name,ABCC8;KCNJ11,,,"Sulfonylurea receptor 1, Kir6.2 blocker"
+EC:00757,Glipizide,CHEMBL1073,name,ABCC8;KCNJ11,,,"Sulfonylurea receptor 1, Kir6.2 blocker"
+EC:00758,Glofitamab,CHEMBL4298092,name,CD3D;CD3E;CD3G;MS4A1,,,B-lymphocyte antigen CD20 binding agent | T cell surface glycoprotein CD3 binding agent
+EC:00759,Glucagon,CHEMBL5314341,name,GCGR,,,Glucagon receptor agonist
+EC:00760,Glutamine,CHEMBL930,name,,,,Unknown
+EC:00761,Glyburide,CHEMBL472,name,ABCC8;KCNJ11,,,"Sulfonylurea receptor 1, Kir6.2 blocker"
+EC:00762,Glycerin,CHEMBL692,name,,,,
+EC:00763,Glycerol phenylbutyrate,CHEMBL2105745,name,,,,Glutamine sequestering agent
+EC:00764,Glycopyrronium,CHEMBL1201335,name,CHRM1;CHRM2;CHRM3;CHRM4;CHRM5,,,Muscarinic acetylcholine receptor M1 antagonist | Muscarinic acetylcholine receptor M3 antagonist | Muscarinic acetylcholine receptor inhibitor
+EC:00765,Golimumab,CHEMBL1201833,name,TNF,,,TNF-alpha inhibitor
+EC:00766,Golodirsen,CHEMBL4297762,name,,,,Dystrophin pre-mRNA positive modulator
+EC:00767,Gonadorelin acetate,CHEMBL1007,name,GNRHR,,,Gonadotropin-releasing hormone receptor agonist
+EC:00768,Goserelin,CHEMBL1201247,name,GNRHR,,,Gonadotropin-releasing hormone receptor agonist
+EC:00769,Granisetron,CHEMBL289469,name,HTR3A,,,Serotonin 3a (5-HT3a) receptor antagonist
+EC:00770,Grazoprevir,CHEMBL2063090,chembl_search,,,"Hepatitis C virus serine protease, NS3/NS4A","Hepatitis C virus serine protease, NS3/NS4A inhibitor"
+EC:00771,Griseofulvin,CHEMBL562,name,,,Tubulin,Tubulin inhibitor
+EC:00772,Guaifenesin,CHEMBL980,name,,,,Unknown
+EC:00773,Guanfacine,CHEMBL862,name,ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha-2 agonist
+EC:00774,Guselkumab,CHEMBL2364648,name,IL12B;IL23A,,,Interleukin-23 inhibitor
+EC:00775,Heme arginate,CHEMBL4297285,chembl_search,,,,
+EC:00776,Halcinonide,CHEMBL1200845,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00777,Halobetasol,CHEMBL1200908,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00778,Haloperidol,CHEMBL54,name,DRD2;DRD3;DRD4;HTR2A,,,D2-like dopamine receptor inverse agonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:00779,Hemin,CHEMBL1200662;CHEMBL3707238,chembl_search,,,,
+EC:00780,Heparin,CHEMBL4650299,name,SERPINC1,,,Antithrombin-III activator
+EC:00781,Histrelin,CHEMBL1201255,name,GNRHR,,,Gonadotropin-releasing hormone receptor agonist
+EC:00782,Homatropine,CHEMBL1618018,name,,,,
+EC:00783,Human immunoglobulin g,CHEMBL1201599,name,,,,"Replacement therapy, immunomodulatory effects"
+EC:00784,Hydralazine,CHEMBL276832,name,,,,Unknown
+EC:00785,Hydrochlorothiazide,CHEMBL435,name,SLC12A3,,,Thiazide-sensitive sodium-chloride cotransporter inhibitor
+EC:00786,Hydrocodone,CHEMBL1457,name,OPRD1;OPRK1;OPRM1,,,Opioid receptors; mu/kappa/delta agonist
+EC:00787,Hydrocortisone,CHEMBL389621,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00788,Hydromorphone,CHEMBL398707,name,OPRM1,,,Mu opioid receptor agonist
+EC:00789,Hydroquinone,CHEMBL537,name,,,,
+EC:00790,Hydroxocobalamin,CHEMBL2103737,name,,,Cyanide,Cyanide sequestering agent
+EC:00791,Hydroxyamphetamine,CHEMBL1546,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1;ADRB2;ADRB3,,,Adrenergic receptor agonist
+EC:00792,Hydroxychloroquine,CHEMBL1535,name,TLR7;TLR9,,Ferriprotoporphyrin IX,Ferriprotoporphyrin IX inhibitor | Toll-like receptor 7 antagonist | Toll-like receptor 9 antagonist
+EC:00793,Hydroxyprogesterone caproate,CHEMBL1200848,name,PGR,,,Progesterone receptor agonist
+EC:00794,Hydroxyurea,CHEMBL467,name,,RRM1;RRM2;RRM2B,,Ribonucleoside-diphosphate reductase RR1 inhibitor
+EC:00795,Hydroxyzine,CHEMBL896,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00796,Hyoscine butylbromide,CHEMBL1618102,chembl_search,,,,
+EC:00797,Hyoscyamine,CHEMBL1331216,chembl_search,,,,
+EC:00798,Ibalizumab,CHEMBL1743029,name,CD4,,,T-cell surface antigen CD4 inhibitor
+EC:00799,Ibandronate,CHEMBL997,name,FDPS,,,Farnesyl diphosphate synthase inhibitor
+EC:00800,Ibrexafungerp,CHEMBL4297513,name,,,"1,3-beta-glucan synthase","1,3-beta-glucan synthase inhibitor"
+EC:00801,Ibritumomab tiuxetan,CHEMBL1201606,chembl_search,,,,
+EC:00802,Ibrutinib,CHEMBL1873475,name,BTK,,,Tyrosine-protein kinase BTK inhibitor
+EC:00803,Ibuprofen,CHEMBL521,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00804,Ibutilide,CHEMBL533,name,KCNH2,,,HERG blocker
+EC:00805,Icatibant,CHEMBL2028850,name,BDKRB2,,,Bradykinin B2 receptor antagonist
+EC:00806,Icosapent ethyl,CHEMBL2095209,name,,,,Unknown
+EC:00807,Idarubicin,CHEMBL1117,name,TOP2A,,,DNA inhibitor | DNA topoisomerase II alpha inhibitor
+EC:00808,Idebenone,CHEMBL252556,name,,,,Antioxidant and mitochondrial electron carrier
+EC:00809,Idecabtagene vicleucel,CHEMBL4298199,name,TNFRSF17,,,Tumor necrosis factor receptor superfamily member 17 binding agent
+EC:00810,Idelalisib,CHEMBL2216870,name,PIK3CD,,,PI3-kinase p110-delta subunit inhibitor
+EC:00811,Idursulfase,CHEMBL1201826,name,,,,Heparan sulfate hydrolytic enzyme
+EC:00812,Ifosfamide,CHEMBL1024,name,,,,DNA inhibitor
+EC:00813,Iloperidone,CHEMBL14376,name,DRD2;HTR2A,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:00814,Iloprost,CHEMBL494,name,PTGIR,,,Prostanoid IP receptor agonist
+EC:00815,Imatinib,CHEMBL941,name,ABL1;BCR;KIT;PDGFRB,,,Bcr/Abl fusion protein inhibitor | Platelet-derived growth factor receptor beta inhibitor | Stem cell growth factor receptor inhibitor | Tyrosine-protein kinase ABL inhibitor
+EC:00816,Imetelstat,CHEMBL2107856,name,TERT,,,Telomerase reverse transcriptase inhibitor
+EC:00817,Imidapril,CHEMBL317094,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:00818,Imiglucerase,CHEMBL1201632,name,,,,Glucocerebroside hydrolytic enzyme
+EC:00819,Imipenem,CHEMBL148,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:00820,Imipramine,CHEMBL11,name,SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin transporter inhibitor
+EC:00821,Imiquimod,CHEMBL1282,name,TLR7,,,Toll-like receptor 7 agonist
+EC:00822,Inavolisib,CHEMBL4650215,name,PIK3CA,,,PI3-kinase p110-alpha subunit inhibitor
+EC:00823,Inbakicept,CHEMBL4594318,chembl_search,,,,
+EC:00824,Inclisiran,CHEMBL3990033,name,,,,PCSK9 mRNA RNAi inhibitor
+EC:00825,Indacaterol,CHEMBL1095777,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:00826,Indapamide,CHEMBL406,name,SLC12A3,,,Thiazide-sensitive sodium-chloride cotransporter inhibitor
+EC:00827,Indomethacin,CHEMBL6,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00828,Inebilizumab,CHEMBL2109334,name,CD19,,,B-lymphocyte antigen CD19 binding agent
+EC:00829,Infliximab,CHEMBL1201581,name,TNF,,,TNF-alpha inhibitor
+EC:00830,Ingenol mebutate,CHEMBL1863513,name,,,,Unknown
+EC:00831,Inosine pranobex,CHEMBL1556,chembl_search,,,,
+EC:00832,Inotersen,CHEMBL4297770,name,,,,Transthyretin mRNA antisense inhibitor
+EC:00833,Inotuzumab ozogamicin,CHEMBL2108611,name,CD22,,,CD22 binding agent | DNA disrupting agent
+EC:00834,Insulin human,CHEMBL1201631,name,INSR,,,Insulin receptor agonist
+EC:00835,Interferon alfa,CHEMBL1201560,synonym,IFNAR1;IFNAR2,,,Interferon alpha/beta receptor agonist
+EC:00836,Interferon beta,CHEMBL1201562;CHEMBL1201563;CHEMBL2108677,aggregated_with,IFNAR1;IFNAR2,,,Interferon alpha/beta receptor agonist
+EC:00837,Interferon gamma,CHEMBL1201564,name,IFNGR1;IFNGR2,,,Interferon gamma receptor agonist
+EC:00838,Intravesical bacillus calmette-guerin,,none,,,,
+EC:00839,Iobenguane i-131,CHEMBL818,name,SLC6A2,,,Norepinephrine transporter substrate
+EC:00840,Sodium iodide i-131,CHEMBL1644695,name,,,,
+EC:00841,Iodoquinol,CHEMBL86754,chembl_search,,,,
+EC:00842,Ipilimumab,CHEMBL1789844,name,CTLA4,,,Cytotoxic T-lymphocyte protein 4 inhibitor
+EC:00843,Ipratropium,CHEMBL1621597,name,CHRM3,,,Muscarinic acetylcholine receptor M3 antagonist
+EC:00844,Iptacopan,CHEMBL4594448,name,CFB,,,Complement factor B inhibitor
+EC:00845,Irbesartan,CHEMBL1513,name,AGTR1,,,Type-1 angiotensin II receptor antagonist
+EC:00846,Irinotecan,CHEMBL481,name,TOP1,,,DNA topoisomerase I inhibitor
+EC:00847,Isatuximab,CHEMBL3545131,name,CD38,,,Lymphocyte differentiation antigen CD38 inhibitor
+EC:00848,Isavuconazole,CHEMBL1183349,synonym,,,Lanosterol 14-alpha demethylase,Lanosterol 14-alpha demethylase inhibitor
+EC:00849,Isocarboxazid,CHEMBL1201168,name,MAOA;MAOB,,,Monoamine oxidase inhibitor
+EC:00850,Isoflurane,CHEMBL1256,name,GLRA1;GLRB;KCNK10;KCNK18;KCNK2;KCNK3;KCNK9,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator | Glycine receptor (alpha-1/beta) positive modulator | Potassium channel subfamily K member 10 opener | Potassium channel subfamily K member 18 opener | Potassium channel subfamily K member 2 opener | Potassium channel subfamily K member 3 opener | Potassium channel subfamily K member 9 opener
+EC:00851,Isoniazid,CHEMBL64,name,,,Enoyl-[acyl-carrier-protein] reductase [NADH],Enoyl-[acyl-carrier-protein] reductase inhibitor
+EC:00852,Isoprenaline,CHEMBL434,name,ADRB1;ADRB2;ADRB3,,,Adrenergic receptor beta agonist
+EC:00853,Isosorbide mononitrate,CHEMBL1311,name,,GUCY1A1;GUCY1A2;GUCY1B1;GUCY1B2,,Soluble guanylate cyclase activator
+EC:00854,Isotretinoin,CHEMBL547,name,RARA;RARB;RARG,,,Retinoic acid receptor agonist
+EC:00855,Isoxsuprine,CHEMBL1197051,name,ADRA1A;ADRA1B;ADRA1D;ADRB2,,,Adrenergic receptor alpha-1 antagonist | Beta-2 adrenergic receptor agonist
+EC:00856,Isradipine,CHEMBL1648,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:00857,Istradefylline,CHEMBL431770,name,ADORA2A,,,Adenosine A2a receptor antagonist
+EC:00858,Itraconazole,CHEMBL64391,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:00859,Ivabradine,CHEMBL471737,name,HCN4,,,Potassium/sodium hyperpolarization-activated cyclic nucleotide-gated channel 4 blocker
+EC:00860,Ivacaftor,CHEMBL2010601,name,CFTR,,,Cystic fibrosis transmembrane conductance regulator activator | Cystic fibrosis transmembrane conductance regulator positive modulator
+EC:00861,Ivermectin,CHEMBL6067487,name,,,Glutamate-gated chloride channel,Glutamate-gated chloride channel modulator
+EC:00862,Ivosidenib,CHEMBL3989958,name,IDH1,,,Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor
+EC:00863,Ixabepilone,CHEMBL1201752,name,,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor
+EC:00864,Ixazomib,CHEMBL2141296,name,ADRM1;PSMA1;PSMA2;PSMA3;PSMA4;PSMA5;PSMA6;PSMA7;PSMA8;PSMB1;PSMB10;PSMB11;PSMB2;PSMB3;PSMB4;PSMB5;PSMB6;PSMB7;PSMB8;PSMB9;PSMC1;PSMC2;PSMC3;PSMC4;PSMC5;PSMC6;PSMD1;PSMD11;PSMD12;PSMD13;PSMD14;PSMD2;PSMD3;PSMD4;PSMD6;PSMD7;PSMD8;SEM1,,,26S proteasome inhibitor
+EC:00865,Ixekizumab,CHEMBL1743034,name,IL17A,,,Interleukin 17A inhibitor
+EC:00866,Ketamine,CHEMBL395091;CHEMBL742,name,,GRIN1;GRIN2A;GRIN2B;GRIN2C;GRIN2D;GRIN3A;GRIN3B,,Glutamate [NMDA] receptor negative allosteric modulator
+EC:00867,Ketoconazole,CHEMBL157101,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:00868,Ketoprofen,CHEMBL571,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00869,Ketorolac,CHEMBL469,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:00870,Ketotifen,CHEMBL534,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00871,L-methylfolate,CHEMBL1231574,name,,,,Unknown
+EC:00872,Labetalol,CHEMBL429,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1;ADRB2;ADRB3,,,Adrenergic receptor antagonist
+EC:00873,Lacidipine,CHEMBL460291,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:00874,Lacosamide,CHEMBL58323,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00875,Lactulose,CHEMBL296306,name,,,,Colonic bacteria substrate
+EC:00876,Lamivudine,CHEMBL141,name,,,DNA;DNA polymerase/reverse transcriptase;Human immunodeficiency virus type 1 reverse transcriptase,DNA inhibitor | DNA polymerase/reverse transcriptase inhibitor | Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:00877,Lamotrigine,CHEMBL741,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00878,Lanadelumab,CHEMBL3545189,name,KLKB1,,,Plasma kallikrein inhibitor
+EC:00879,Landiolol,CHEMBL1742466,name,ADRB1,,,Beta-1 adrenergic receptor antagonist
+EC:00880,Lanreotide,CHEMBL1201185,name,SSTR2;SSTR5,,,Somatostatin receptor 2 agonist | Somatostatin receptor 5 agonist
+EC:00881,Lansoprazole,CHEMBL480,name,ATP4A;ATP4B,,,Potassium-transporting ATPase inhibitor
+EC:00882,Lanthanum,CHEMBL2096647,synonym,,,,Phosphate sequestering agent
+EC:00883,Lapatinib,CHEMBL554,name,EGFR;ERBB2,,,Epidermal growth factor receptor erbB1 inhibitor | Receptor protein-tyrosine kinase erbB-2 inhibitor
+EC:00884,Laronidase,CHEMBL1201595,name,,,,Dermatan sulfate hydrolytic enzyme | Heparan sulfate hydrolytic enzyme
+EC:00885,Larotrectinib,CHEMBL3889654,name,NTRK1;NTRK2;NTRK3,,,Neurotrophic tyrosine kinase receptor inhibitor
+EC:00886,Lasmiditan,CHEMBL3039520,name,HTR1F,,,Serotonin 1f (5-HT1f) receptor agonist
+EC:00887,Latanoprost,CHEMBL1051,name,PTGFR,,,Prostanoid FP receptor agonist
+EC:00888,Latanoprostene bunod,CHEMBL2364612,name,PTGFR,,,Prostanoid FP receptor agonist
+EC:00889,Lazertinib,CHEMBL4558324,name,EGFR,,,Epidermal growth factor receptor erbB1 inhibitor
+EC:00890,Lebrikizumab,CHEMBL1743035,name,IL13,,,Interleukin-13 inhibitor
+EC:00891,Lecanemab,CHEMBL3833321,name,APP,,,Amyloid-beta A4 protein inhibitor
+EC:00892,Ledipasvir,CHEMBL2374220,name,,,Nonstructural protein 5A,Nonstructural protein 5A inhibitor
+EC:00893,Lefamulin,CHEMBL3291398,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00894,Leflunomide,CHEMBL960,name,DHODH,,,Dihydroorotate dehydrogenase inhibitor
+EC:00895,Lemborexant,CHEMBL3545367,name,HCRTR1;HCRTR2,,,Orexin receptor 1 antagonist | Orexin receptor 2 antagonist
+EC:00896,Lenacapavir,CHEMBL4594438,name,,,Structural capsid protein,Structural capsid protein inhibitor
+EC:00897,Lenalidomide,CHEMBL848,name,CRBN;CUL4A;DDB1;RBX1,,,CRL4(CRBN) E3 ubiquitin ligase inhibitor | CRL4(CRBN) E3 ubiquitin ligase modulator
+EC:00898,Leniolisib,CHEMBL3643413,name,PIK3CD,,,PI3-kinase p110-delta subunit inhibitor
+EC:00899,Lenvatinib,CHEMBL1289601,name,FLT1;FLT4;KDR,,,Vascular endothelial growth factor receptor inhibitor
+EC:00900,Lercanidipine,CHEMBL250270,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:00901,Letermovir,CHEMBL1241951,name,,,DNA terminase,DNA terminase inhibitor
+EC:00902,Letrozole,CHEMBL1444,name,CYP19A1,,,Cytochrome P450 19A1 inhibitor
+EC:00903,Leucovorin,CHEMBL1679,name,,,,
+EC:00904,Leuprolide,CHEMBL1201199,name,GNRHR,,,Gonadotropin-releasing hormone receptor agonist
+EC:00905,Levacetylleucine,CHEMBL56021,name,,,,Unknown
+EC:00906,Levalbuterol,CHEMBL1002,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:00907,Levamisole,CHEMBL1454,name,,,Nicotinic acetylcholine receptor alpha subunit,Nicotinic acetylcholine receptor alpha subunit agonist
+EC:00908,Levamlodipine,CHEMBL2111097,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:00909,Levetiracetam,CHEMBL1286,name,CACNA1B;SV2A,,,Synaptic vesicle glycoprotein 2A modulator | Voltage-gated N-type calcium channel alpha-1B subunit blocker
+EC:00910,Levobunolol,CHEMBL1201237,name,ADRB1;ADRB2,,,Beta-1 adrenergic receptor antagonist | Beta-2 adrenergic receptor antagonist
+EC:00911,Levobupivacaine,CHEMBL1201193,name,SCN4A,,,Sodium channel protein type IV alpha subunit blocker
+EC:00912,Levocarnitine,CHEMBL1149,name,,,,
+EC:00913,Levocetirizine,CHEMBL1201191,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00914,Levodopa,CHEMBL1009,name,DRD3,,,Dopamine D3 receptor agonist
+EC:00915,Levofloxacin,CHEMBL33,name,,,DNA gyrase;Topoisomerase IV,DNA gyrase inhibitor | Topoisomerase IV inhibitor
+EC:00916,Levoketoconazole,CHEMBL295698,name,CYP11A1;CYP11B1;CYP11B2;CYP17A1,,,Cytochrome P450 11A1 inhibitor | Cytochrome P450 11B1 inhibitor | Cytochrome P450 11B2 inhibitor | Cytochrome P450 17A1 inhibitor
+EC:00917,Levoleucovorin,CHEMBL1908841,name,,,,Unknown
+EC:00918,Levomepromazine,CHEMBL1764,name,DRD2;DRD3;DRD4,,,D2-like dopamine receptor antagonist
+EC:00919,Levomilnacipran,CHEMBL99946,name,SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin transporter inhibitor
+EC:00920,Levonorgestrel,CHEMBL1389,name,PGR,,,Progesterone receptor agonist
+EC:00921,Levorphanol,CHEMBL592,name,OPRM1,,,Mu opioid receptor agonist
+EC:00922,Levothyroxine,CHEMBL1624,name,THRA;THRB,,,Thyroid hormone receptor agonist
+EC:00923,Lidocaine,CHEMBL79,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:00924,Lifileucel,CHEMBL4298200,name,,,,Somatic cell supplemental therapy
+EC:00925,Lifitegrast,CHEMBL2048028,name,ITGAL;ITGB2,,,Integrin alpha-L/beta-2 (LFA-1) antagonist
+EC:00926,Linaclotide,CHEMBL3301675,name,GUCY2C,,,Heat-stable enterotoxin receptor agonist
+EC:00927,Linagliptin,CHEMBL237500,name,DPP4,,,Dipeptidyl peptidase IV inhibitor
+EC:00928,Lincomycin,CHEMBL1447,name,,,70S ribosome;Bacterial 70S ribosome,70S ribosome inhibitor | Bacterial 70S ribosome inhibitor
+EC:00929,Lindane,CHEMBL15891,name,,,GABA-A receptor,GABA-A receptor negative allosteric modulator
+EC:00930,Linezolid,CHEMBL126,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:00931,Linvoseltamab,CHEMBL5095373,chembl_search,,,,
+EC:00932,Linzagolix,CHEMBL3668014,name,GNRHR,,,Gonadotropin-releasing hormone receptor antagonist
+EC:00933,Liothyronine,CHEMBL1544,name,THRA;THRB,,,Thyroid hormone receptor agonist
+EC:00934,Liraglutide,CHEMBL4084119,name,GLP1R,,,Glucagon-like peptide 1 receptor agonist
+EC:00935,Lisdexamfetamine,CHEMBL1201222,name,SLC18A2;SLC6A2;SLC6A3,,,Dopamine transporter releasing agent | Norepinephrine transporter releasing agent | Synaptic vesicular amine transporter inhibitor
+EC:00936,Lisinopril,CHEMBL1237,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:00937,Lisocabtagene maraleucel,CHEMBL4297236,name,CD19,,,B-lymphocyte antigen CD19 binding agent
+EC:00938,Lithium carbonate,CHEMBL1200826,name,GSK3A;GSK3B;IMPA1,,,Glycogen synthase kinase-3 inhibitor | Inositol-1(or 4)-monophosphatase 1 inhibitor
+EC:00939,Lixisenatide,CHEMBL2108336,name,GLP1R,,,Glucagon-like peptide 1 receptor agonist
+EC:00940,Lodoxamide,CHEMBL1201266,name,,,,Unknown
+EC:00941,Lofepramine,CHEMBL87708,name,,,,
+EC:00942,Lofexidine,CHEMBL17860,name,ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha-2 agonist
+EC:00943,Lomitapide,CHEMBL354541,name,MTTP;P4HB,,,Microsomal triglyceride transfer protein inhibitor
+EC:00944,Lomustine,CHEMBL514,name,,,,DNA inhibitor
+EC:00945,Lonafarnib,CHEMBL298734,name,FNTA;FNTB,,,Protein farnesyltransferase inhibitor
+EC:00946,Loncastuximab tesirine,CHEMBL4297778,name,CD19,,,B-lymphocyte antigen CD19 binding agent | DNA cross-linking agent
+EC:00947,Loperamide,CHEMBL841,name,OPRM1,,,Mu opioid receptor agonist
+EC:00948,Lopinavir,CHEMBL729,name,,,Human immunodeficiency virus type 1 protease,Human immunodeficiency virus type 1 protease inhibitor
+EC:00949,Loprazolam,CHEMBL2107448,chembl_search,,,,
+EC:00950,Loratadine,CHEMBL998,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00951,Lorazepam,CHEMBL580,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:00952,Lorlatinib,CHEMBL3286830,name,ALK;EML4,,,ALK tyrosine kinase receptor inhibitor | EML4-ALK inhibitor
+EC:00953,Losartan,CHEMBL191,name,AGTR1,,,Type-1 angiotensin II receptor antagonist
+EC:00954,Loteprednol,CHEMBL1200865,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:00955,Lotilaner,CHEMBL3707310,name,,,,Ectoparasiticide
+EC:00956,Lovastatin,CHEMBL503,name,HMGCR,,,HMG-CoA reductase inhibitor
+EC:00957,Lovotibeglogene autotemcel,CHEMBL4650269,name,HBB,,,Hemoglobin beta chain exogenous gene
+EC:00958,Loxapine,CHEMBL831,name,DRD2;DRD3;DRD4;HTR2A;HTR2C,,,D2-like dopamine receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:00959,Lubiprostone,CHEMBL1201134,name,CLCN2,,,Chloride channel protein 2 opener
+EC:00960,Luliconazole,CHEMBL2105689,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:00961,Lumacaftor,CHEMBL2103870,name,CFTR,,,Cystic fibrosis transmembrane conductance regulator stabiliser
+EC:00962,Lumasiran,CHEMBL4297779,name,,,,Hydroxyacid oxidase 1 mRNA RNAi inhibitor
+EC:00963,Lumateperone,CHEMBL3306803,name,DRD2;HTR2A;SLC6A4,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin transporter inhibitor
+EC:00964,Lumefantrine,CHEMBL38827,name,,,Ferriprotoporphyrin IX,Ferriprotoporphyrin IX inhibitor
+EC:00965,Lurasidone,CHEMBL1237021,name,DRD2;HTR2A,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:00966,Lurbinectedin,CHEMBL4297516,name,,,,DNA negative modulator
+EC:00967,Luspatercept,CHEMBL3039545,name,TGFB1;TGFB2;TGFB3,,,Transforming growth factor beta inhibitor
+EC:00968,Lusutrombopag,CHEMBL2107831,name,MPL,,,Thrombopoietin receptor agonist
+EC:00969,Lutetium lu-177 dotatate,CHEMBL4302409,name,SSTR1;SSTR2;SSTR3;SSTR4;SSTR5,,,Somatostatin receptor binding agent
+EC:00970,Lutetium lu-177 vipivotide tetraxetan,CHEMBL4594730,name,FOLH1,,,DNA disrupting agent | Glutamate carboxypeptidase II binding agent
+EC:00971,Lutropin alfa,CHEMBL1201419,name,LHCGR,,,Luteinizing hormone/Choriogonadotropin receptor agonist
+EC:00972,Lymecycline,CHEMBL2103929,name,,,,
+EC:00973,Lysine,CHEMBL8085,name,,,,Radioprotective agent
+EC:00974,Macimorelin,CHEMBL278623,name,GHSR,,,Ghrelin receptor agonist
+EC:00975,Macitentan,CHEMBL2103873,name,EDNRA;EDNRB,,,"Endothelin receptor, ET-A/ET-B antagonist"
+EC:00976,Mafenide,CHEMBL419,name,,,Dihydropteroate synthase,Bacterial dihydropteroate synthase inhibitor
+EC:00977,Magnesium carbonate,CHEMBL1200736,name,,,,Neutralises acid
+EC:00978,Magnesium hydroxide,CHEMBL1200718,name,,,,Saline laxative
+EC:00979,Magnesium oxide,CHEMBL1200572,name,,,,
+EC:00980,Magnesium sulfate,CHEMBL2021423,name,,,,Unknown
+EC:00981,Malathion,CHEMBL1200468,name,,,Acetylcholinesterase,Acetylcholinesterase inhibitor
+EC:00982,Mannitol,CHEMBL689,name,,,,Unknown
+EC:00983,Maprotiline,CHEMBL21731,name,SLC6A2,,,Norepinephrine transporter inhibitor
+EC:00984,Maralixibat,CHEMBL363392,name,SLC10A2,,,Ileal bile acid transporter inhibitor
+EC:00985,Maraviroc,CHEMBL256907,name,CCR5,,,C-C chemokine receptor type 5 antagonist
+EC:00986,Margetuximab,CHEMBL2364649,name,ERBB2,,,Receptor protein-tyrosine kinase erbB-2 inhibitor
+EC:00987,Maribavir,CHEMBL515408,name,,,Serine/threonine protein kinase UL97;Serine/threonine-protein kinase BGLF4,Phosphotransferase pUL97 inhibitor | Serine/threonine-protein kinase BGLF4 inhibitor
+EC:00988,Marstacimab,CHEMBL3990039,name,TFPI,,,Tissue factor pathway inhibitor inhibitor
+EC:00989,Mavacamten,CHEMBL4297517,name,MYH6;MYH7;MYH7B;MYL2;MYL3;MYL4;MYL7,,,Cardiac myosin inhibitor
+EC:00990,Mavorixafor,CHEMBL518924,name,CXCR4,,,C-X-C chemokine receptor type 4 antagonist
+EC:00991,Mebendazole,CHEMBL685,name,,,Tubulin,Tubulin inhibitor
+EC:00992,Mebeverine,CHEMBL282121,name,,,,
+EC:00993,Mecamylamine,CHEMBL267936,name,CHRNA3;CHRNB4,,,Neuronal acetylcholine receptor; alpha3/beta4 negative allosteric modulator
+EC:00994,Mecasermin,CHEMBL1201716,name,IGF1R,,,Insulin-like growth factor I receptor agonist
+EC:00995,Mechlorethamine,CHEMBL427,name,,,,DNA inhibitor
+EC:00996,Meclizine,CHEMBL1623,name,HRH1,,,Histamine H1 receptor antagonist
+EC:00997,Meclofenamate,CHEMBL509,name,ALOX5;PTGS1;PTGS2,,,Arachidonate 5-lipoxygenase inhibitor | Cyclooxygenase inhibitor
+EC:00998,Medroxyprogesterone acetate,CHEMBL717,name,PGR,,,Progesterone receptor agonist
+EC:00999,Mefenamic acid,CHEMBL686,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:01000,Mefloquine,CHEMBL416956,name,,,Ferriprotoporphyrin IX,Ferriprotoporphyrin IX inhibitor
+EC:01001,Megestrol acetate,CHEMBL1201139,name,PGR,,,Progesterone receptor agonist
+EC:01002,Melarsoprol,CHEMBL166,chembl_search,,,,
+EC:01003,Melatonin,CHEMBL45,name,MTNR1A;MTNR1B,,,Melatonin receptor agonist
+EC:01004,Meloxicam,CHEMBL599,name,PTGS2,,,Cyclooxygenase-2 inhibitor
+EC:01005,Melphalan,CHEMBL852,name,,,,DNA inhibitor
+EC:01006,Memantine,CHEMBL807,name,,GRIN1;GRIN2A;GRIN2B;GRIN2C;GRIN2D;GRIN3A;GRIN3B,,Glutamate [NMDA] receptor negative allosteric modulator
+EC:01007,Meperidine,CHEMBL607,name,OPRM1,,,Mu opioid receptor agonist
+EC:01008,Mepivacaine,CHEMBL1087,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01009,Mepolizumab,CHEMBL2108429,name,IL5,,,Interleukin-5 inhibitor
+EC:01010,Meprobamate,CHEMBL979,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel agonist
+EC:01011,Mercaptopurine,CHEMBL1425,name,PPAT,,,Amidophosphoribosyltransferase inhibitor | DNA inhibitor
+EC:01012,Meropenem,CHEMBL127,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:01013,Mesalazine,CHEMBL704,name,ALOX5;PPARG;PTGS1;PTGS2,,,Arachidonate 5-lipoxygenase inhibitor | Cyclooxygenase inhibitor | Peroxisome proliferator-activated receptor gamma agonist
+EC:01014,Metaraminol,CHEMBL1201319,name,ADRA1A;ADRA1B;ADRA1D,,,Adrenergic receptor alpha-1 agonist
+EC:01015,Metaxalone,CHEMBL1079604,name,,,,Unknown
+EC:01016,Metformin,CHEMBL1431,name,COXFA4;COXFA4L2;GPD2;MT-ND1;MT-ND2;MT-ND3;MT-ND4;MT-ND4L;MT-ND5;MT-ND6;NDUFA1;NDUFA10;NDUFA11;NDUFA12;NDUFA13;NDUFA2;NDUFA3;NDUFA5;NDUFA6;NDUFA7;NDUFA8;NDUFA9;NDUFAB1;NDUFAF1;NDUFAF2;NDUFAF3;NDUFAF4;NDUFB1;NDUFB10;NDUFB11;NDUFB2;NDUFB3;NDUFB4;NDUFB5;NDUFB6;NDUFB7;NDUFB8;NDUFB9;NDUFC1;NDUFC2;NDUFS1;NDUFS2;NDUFS3;NDUFS4;NDUFS5;NDUFS6;NDUFS7;NDUFS8;NDUFV1;NDUFV2;NDUFV3,,,Mitochondrial complex I (NADH dehydrogenase) inhibitor | Mitochondrial glycerol-3-phosphate dehydrogenase inhibitor
+EC:01017,Methadone,CHEMBL651,name,OPRM1,,,Mu opioid receptor agonist
+EC:01018,Methamphetamine,CHEMBL1201201,name,SLC6A2;SLC6A3;SLC6A4,,,Monoamine transporter inhibitor
+EC:01019,Methazolamide,CHEMBL19,name,CA1;CA2;CA4;CA7,,,Carbonic anhydrase I inhibitor | Carbonic anhydrase II inhibitor | Carbonic anhydrase IV inhibitor | Carbonic anhydrase VII inhibitor
+EC:01020,Methenamine,CHEMBL1201270,name,,,DNA,DNA inhibitor
+EC:01021,Methimazole,CHEMBL1515,name,TPO,,,Thyroid peroxidase inhibitor
+EC:01022,Methocarbamol,CHEMBL1201117,name,CA1,,,Carbonic anhydrase I inhibitor
+EC:01023,Methohexital,CHEMBL7413,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01024,Methotrexate,CHEMBL34259,name,DHFR,,,Dihydrofolate reductase inhibitor
+EC:01025,Methoxsalen,CHEMBL416,name,,,,DNA inhibitor
+EC:01026,Methoxyflurane,CHEMBL1341,name,GLRA1;GLRB,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive modulator | Glycine receptor (alpha-1/beta) agonist
+EC:01027,Methscopolamine,CHEMBL376897,name,CHRM1;CHRM3,,,Muscarinic acetylcholine receptor M1 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:01028,Methsuximide,CHEMBL697,name,CACNA1G;CACNA1H;CACNA1I,,,Voltage-gated T-type calcium channel blocker
+EC:01029,Methyl aminolevulinate,CHEMBL1096562,name,,,,DNA inhibitor
+EC:01030,Methyldopa,CHEMBL459,name,ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha-2 agonist
+EC:01031,Methylene blue,CHEMBL191083,name,,GUCY1A1;GUCY1A2;GUCY1B1;GUCY1B2,,Reducing agent | Soluble guanylate cyclase inhibitor
+EC:01032,Methylergonovine,CHEMBL1201356,name,DRD1;HTR2B,,,Dopamine D1 receptor antagonist | Serotonin 2b (5-HT2b) receptor partial agonist
+EC:01033,Methylnaltrexone,CHEMBL1186579,name,OPRM1,,,Mu opioid receptor antagonist
+EC:01034,Methylphenidate,CHEMBL796,name,SLC6A2;SLC6A3,,,Dopamine transporter inhibitor | Norepinephrine transporter inhibitor
+EC:01035,Methylprednisolone,CHEMBL650,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:01036,Methyltestosterone,CHEMBL1395,name,AR,,,Androgen Receptor agonist
+EC:01037,Metoclopramide,CHEMBL86,name,DRD2;HTR3A;HTR4,,,Dopamine D2 receptor antagonist | Serotonin 3a (5-HT3a) receptor antagonist | Serotonin 4 (5-HT4) receptor agonist
+EC:01038,Metolazone,CHEMBL878,name,SLC12A3,,,Thiazide-sensitive sodium-chloride cotransporter inhibitor
+EC:01039,Metoprolol,CHEMBL13,name,ADRB1,,,Beta-1 adrenergic receptor antagonist
+EC:01040,Metreleptin,CHEMBL2107857,name,LEPR,,,Leptin receptor agonist
+EC:01041,Metronidazole,CHEMBL137,name,,,DNA,DNA inhibitor
+EC:01042,Metyrapone,CHEMBL934,name,CYP11B1,,,"Cytochrome P450 11B1, mitochondrial inhibitor"
+EC:01043,Metyrosine,CHEMBL1200862,name,TH,,,Tyrosine 3-hydroxylase inhibitor
+EC:01044,Mexiletine,CHEMBL558,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01045,Mianserin,CHEMBL6437,name,,,,
+EC:01046,Micafungin,CHEMBL457547,name,,,"1,3-beta-glucan synthase","1,3-beta-glucan synthase inhibitor"
+EC:01047,Miconazole,CHEMBL91,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:01048,Midazolam,CHEMBL655,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01049,Midodrine,CHEMBL1201212,name,ADRA1A;ADRA1B;ADRA1D,,,Adrenergic receptor alpha-1 agonist
+EC:01050,Midostaurin,CHEMBL608533,name,FLT3;KDR;KIT;PDGFRA;PDGFRB;PRKCA;PRKCB;PRKCD;PRKCE;PRKCG;PRKCH;PRKCI;PRKCQ;PRKCZ;PRKD1;PRKD3,,,Platelet-derived growth factor receptor inhibitor | Protein kinase C (PKC) inhibitor | Stem cell growth factor receptor inhibitor | Tyrosine-protein kinase receptor FLT3 inhibitor | Vascular endothelial growth factor receptor 2 inhibitor
+EC:01051,Mifamurtide,CHEMBL2111100,name,NOD2,,,Nucleotide-binding oligomerization domain-containing protein 2 other
+EC:01052,Mifepristone,CHEMBL1276308,name,NR3C1;PGR,,,Glucocorticoid receptor antagonist | Progesterone receptor antagonist
+EC:01053,Migalastat,CHEMBL110458,name,GLA,,,Alpha-galactosidase A stabiliser
+EC:01054,Miglitol,CHEMBL1561,name,GAA;MGAM,,,Lysosomal alpha-glucosidase inhibitor | Maltase-glucoamylase inhibitor
+EC:01055,Miglustat,CHEMBL1029,name,UGCG,,,Ceramide glucosyltransferase inhibitor
+EC:01056,Milnacipran,CHEMBL259209,name,SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin transporter inhibitor
+EC:01057,Milrinone,CHEMBL189,name,PDE3A,,,Phosphodiesterase 3A inhibitor
+EC:01058,Miltefosine,CHEMBL125,name,,,,Unknown
+EC:01059,Minocycline,CHEMBL1434,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01060,Minoxidil,CHEMBL802,name,ABCC9;KCNJ11,,,"Sulfonylurea receptor 2, Kir6.2 opener"
+EC:01061,Mirabegron,CHEMBL2095212,name,ADRB3,,,Beta-3 adrenergic receptor agonist
+EC:01062,Mirdametinib,CHEMBL507361,name,MAP2K1;MAP2K2,,,Dual specificity mitogen-activated protein kinase kinase 1 inhibitor | Dual specificity mitogen-activated protein kinase kinase 2 inhibitor
+EC:01063,Mirikizumab,CHEMBL3990014,name,IL12B;IL23A,,,Interleukin-23 inhibitor
+EC:01064,Mirtazapine,CHEMBL654,name,ADRA2A;ADRA2B;ADRA2C;HTR2A;HTR2C,,,Adrenergic receptor alpha-2 antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:01065,Mirvetuximab soravtansine,CHEMBL3545132,name,FOLR1,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Folate receptor alpha binding agent | Tubulin inhibitor
+EC:01066,Misoprostol,CHEMBL606,name,PTGER3,,,Prostanoid EP3 receptor agonist
+EC:01067,Mitapivat,CHEMBL4299940,name,PKLR,,,Pyruvate kinase isozymes R/L activator
+EC:01068,Mitomycin,CHEMBL105,name,,,,DNA inhibitor
+EC:01069,Mitotane,CHEMBL1670,name,CYP11A1;CYP11B1,,,Cytochrome P450 11A1 inhibitor | Cytochrome P450 11B1 inhibitor
+EC:01070,Mitoxantrone,CHEMBL58,name,TOP2A,,,DNA inhibitor | DNA topoisomerase II alpha inhibitor
+EC:01071,Mizolastine,CHEMBL94454,name,HRH1,,,Histamine H1 receptor antagonist
+EC:01072,Mobocertinib,CHEMBL4650319,name,EGFR,,,Epidermal growth factor receptor erbB1 inhibitor
+EC:01073,Moclobemide,CHEMBL86304,name,MAOA,,,Monoamine oxidase A inhibitor
+EC:01074,Modafinil,CHEMBL1373,name,SLC6A3,,,Dopamine transporter inhibitor
+EC:01075,Moexipril,CHEMBL1165,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:01076,Mogamulizumab,CHEMBL1743041,name,CCR4,,,C-C chemokine receptor type 4 cross-linking agent
+EC:01077,Molindone,CHEMBL460,name,DRD2;HTR2A,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:01078,Molnupiravir,CHEMBL4650320,name,,,RNA,RNA disrupting agent
+EC:01079,Momelotinib,CHEMBL1078178,name,ACVR1;JAK1;JAK2,,,Activin receptor type-1 inhibitor | Tyrosine-protein kinase JAK1 inhibitor | Tyrosine-protein kinase JAK2 inhibitor
+EC:01080,Mometasone,CHEMBL1161,synonym,NR3C1,,,Glucocorticoid receptor agonist
+EC:01081,Monomethyl fumarate,CHEMBL589586,name,KEAP1,,,Kelch-like ECH-associated protein 1 inhibitor
+EC:01082,Montelukast,CHEMBL787,name,CYSLTR1,,,Cysteinyl leukotriene receptor 1 antagonist
+EC:01083,Morphine,CHEMBL70,name,OPRM1,,,Mu opioid receptor agonist
+EC:01084,Mosunetuzumab,CHEMBL4297788,name,CD3D;CD3E;CD3G;MS4A1,,,B-lymphocyte antigen CD20 binding agent | T cell surface glycoprotein CD3 binding agent
+EC:01085,Motixafortide,CHEMBL5095030,name,CXCR4,,,C-X-C chemokine receptor type 4 antagonist
+EC:01086,Moxidectin,CHEMBL2104415,name,,,,Unknown
+EC:01087,Moxifloxacin,CHEMBL32,name,,,Bacterial DNA gyrase;Topoisomerase IV,Bacterial DNA gyrase inhibitor | Topoisomerase IV inhibitor
+EC:01088,Moxonidine,CHEMBL19236,name,NISCH,,,Nischarin agonist
+EC:01089,Mupirocin,CHEMBL719,name,,,Isoleucine--tRNA ligase,Isoleucyl-tRNA synthetase inhibitor
+EC:01090,Mycophenolate mofetil,CHEMBL1456,name,IMPDH1;IMPDH2,,,Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor
+EC:01091,Nabilone,CHEMBL2218896,name,CNR1,,,Cannabinoid CB1 receptor agonist
+EC:01092,Nabumetone,CHEMBL1070,name,PTGS2,,,Cyclooxygenase-2 inhibitor
+EC:01093,Nadofaragene firadenovec,CHEMBL3990041,name,IFNA2,,,Interferon alpha-2 exogenous gene
+EC:01094,Nadolol,CHEMBL521606,name,ADRB1;ADRB2,,,Beta-1 adrenergic receptor antagonist | Beta-2 adrenergic receptor antagonist
+EC:01095,Nadroparin,CHEMBL2109204,name,SERPINC1,,,Antithrombin-III activator
+EC:01096,Nafarelin,CHEMBL1201309,name,GNRHR,,,Gonadotropin-releasing hormone receptor agonist
+EC:01097,Nafcillin,CHEMBL1443,name,,,Penicillin-binding protein,Penicillin-binding protein inhibitor
+EC:01098,Naftidrofuryl,CHEMBL1443491;CHEMBL1620794,chembl_search,,,,
+EC:01099,Naftifine,CHEMBL626,name,,,Squalene monooxygenase,Squalene monooxygenase inhibitor
+EC:01100,Nalbuphine,CHEMBL895,name,OPRD1;OPRK1;OPRM1,,,Opioid receptors; mu/kappa/delta agonist
+EC:01101,Naldemedine,CHEMBL2105755,name,OPRM1,,,Mu opioid receptor antagonist
+EC:01102,Nalmefene,CHEMBL982,name,OPRD1;OPRK1;OPRM1,,,Delta opioid receptor antagonist | Kappa opioid receptor partial agonist | Mu opioid receptor antagonist
+EC:01103,Naloxegol,CHEMBL2219418,name,OPRM1,,,Mu opioid receptor antagonist
+EC:01104,Naloxone,CHEMBL80,name,OPRD1;OPRK1;OPRM1,,,Opioid receptors; mu/kappa/delta antagonist
+EC:01105,Naltrexone,CHEMBL19019,name,OPRD1;OPRK1;OPRM1,,,Opioid receptors; mu/kappa/delta antagonist
+EC:01106,Naphazoline,CHEMBL761,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha agonist
+EC:01107,Naproxen,CHEMBL154,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:01108,Naratriptan,CHEMBL1278,name,HTR1B;HTR1D,,,Serotonin 1b (5-HT1b) receptor agonist | Serotonin 1d (5-HT1d) receptor agonist
+EC:01109,Natalizumab,CHEMBL1201607,name,ITGA4;ITGB1;ITGB7,,,Integrin alpha-4/beta-1 inhibitor | Integrin alpha-4/beta-7 inhibitor
+EC:01110,Natamycin,CHEMBL1200656,name,,,Ergosterol,Ergosterol sequestering agent
+EC:01111,Nateglinide,CHEMBL783,name,ABCC8;KCNJ11,,,"Sulfonylurea receptor 1, Kir6.2 blocker"
+EC:01112,Naxitamab,CHEMBL4297984,name,,,,Disialoganglioside GD2 binding agent
+EC:01113,Nebivolol,CHEMBL434394,name,ADRB1;ADRB2,,,Beta-1 adrenergic receptor antagonist | Beta-2 adrenergic receptor antagonist
+EC:01114,Necitumumab,CHEMBL1743047,name,EGFR,,,Epidermal growth factor receptor erbB1 inhibitor
+EC:01115,Nedocromil,CHEMBL746,name,,,,Unknown
+EC:01116,Nedosiran,CHEMBL4650244,chembl_search,,,,
+EC:01117,Nefazodone,CHEMBL623,name,HTR2A;HTR2C;SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist | Serotonin transporter inhibitor
+EC:01118,Nefopam,CHEMBL465026,name,,,,
+EC:01119,Nelarabine,CHEMBL1201112,name,,,,DNA inhibitor
+EC:01120,Nelfinavir,CHEMBL584,name,,,Human immunodeficiency virus type 1 protease,Human immunodeficiency virus type 1 protease inhibitor
+EC:01121,Nemolizumab,CHEMBL4297794,name,IL31RA,,,Interleukin-31 receptor subunit alpha inhibitor
+EC:01122,Neomycin,CHEMBL3989751,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01123,Neostigmine,CHEMBL278020,name,ACHE,,,Acetylcholinesterase inhibitor
+EC:01124,Nepafenac,CHEMBL1021,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:01125,Neratinib,CHEMBL180022,name,EGFR;ERBB2;ERBB4,,,Epidermal growth factor receptor erbB1 inhibitor | Receptor protein-tyrosine kinase erbB-2 inhibitor | Receptor protein-tyrosine kinase erbB-4 inhibitor
+EC:01126,Netarsudil,CHEMBL4594250,name,ROCK1;ROCK2,,,Rho-associated protein kinase inhibitor
+EC:01127,Netupitant,CHEMBL206253,name,TACR1,,,Neurokinin 1 receptor antagonist
+EC:01128,Nevirapine,CHEMBL57,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:01129,Niacin,CHEMBL573,name,,,,
+EC:01130,Nicardipine,CHEMBL1484,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:01131,Nicorandil,CHEMBL284906,name,,,,
+EC:01132,Nicotinamide,CHEMBL1140,name,,,,
+EC:01133,Nicotine,CHEMBL3,name,CHRNA4;CHRNB2,,,Neuronal acetylcholine receptor; alpha4/beta2 agonist
+EC:01134,Nifedipine,CHEMBL193,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:01135,Nifurtimox,CHEMBL290960,name,,,DNA,DNA inhibitor
+EC:01136,Nilotinib,CHEMBL255863,name,ABL1;BCR,,,Bcr/Abl fusion protein inhibitor | Tyrosine-protein kinase ABL inhibitor
+EC:01137,Nilutamide,CHEMBL1274,name,AR,,,Androgen Receptor antagonist
+EC:01138,Nimodipine,CHEMBL1428,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S;NR3C2,,,Mineralocorticoid receptor antagonist | Voltage-gated L-type calcium channel blocker
+EC:01139,Nintedanib,CHEMBL502835,name,FGFR1;FGFR2;FGFR3;FGFR4;FLT1;FLT4;KDR;PDGFRA;PDGFRB,,,Fibroblast growth factor receptor inhibitor | Platelet-derived growth factor receptor inhibitor | Vascular endothelial growth factor receptor inhibitor
+EC:01140,Nipocalimab,CHEMBL4594310,name,FCGRT,,,IgG receptor FcRn large subunit p51 antagonist
+EC:01141,Niraparib,CHEMBL1094636,name,PARP1;PARP2,,,Poly [ADP-ribose] polymerase 2 inhibitor | Poly [ADP-ribose] polymerase-1 inhibitor
+EC:01142,Nirmatrelvir,CHEMBL4802135,name,,,Replicase polyprotein 1a,SARS coronavirus 3C-like proteinase inhibitor
+EC:01143,Nirogacestat,CHEMBL1770916,name,APH1A;APH1B;NCSTN;PSEN1;PSEN2;PSENEN,,,Gamma-secretase inhibitor
+EC:01144,Nirsevimab,CHEMBL4297575,name,,,Fusion glycoprotein F0,Fusion glycoprotein F0 inhibitor
+EC:01145,Nisoldipine,CHEMBL1726,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:01146,Nitazoxanide,CHEMBL1401,name,,,Pyruvate dehydrogenase [NADP(+)];Pyruvate:ferredoxin oxidoreductase,Pyruvate:ferredoxin oxidoreductase inhibitor
+EC:01147,Nitisinone,CHEMBL1337,name,HPD,,,4-hydroxyphenylpyruvate dioxygenase inhibitor
+EC:01148,Nitrazepam,CHEMBL13209,name,,,,
+EC:01149,Nitric oxide,CHEMBL1200689,name,,GUCY1A1;GUCY1A2;GUCY1B1;GUCY1B2,,Soluble guanylate cyclase activator
+EC:01150,Nitrofurantoin,CHEMBL572,name,,,DNA,DNA inhibitor
+EC:01151,Nitroglycerin,CHEMBL730,name,,GUCY1A1;GUCY1A2;GUCY1B1;GUCY1B2,,Soluble guanylate cyclase activator
+EC:01152,Nitroprusside,CHEMBL2097081,name,,GUCY1A1;GUCY1A2;GUCY1B1;GUCY1B2,,Soluble guanylate cyclase activator
+EC:01153,Nitrous oxide,CHEMBL1234579,name,,,,
+EC:01154,Nivolumab,CHEMBL2108738,name,PDCD1,,,Programmed cell death protein 1 inhibitor
+EC:01155,Nizatidine,CHEMBL3183075,name,HRH2,,,Histamine H2 receptor antagonist
+EC:01156,Nogapendekin alfa,CHEMBL4297690,chembl_search,,,,
+EC:01157,Nonoxynol-9,CHEMBL1410,name,,,,Cell membrane disrupting agent
+EC:01158,Norepinephrine,CHEMBL1437,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C;ADRB1;ADRB2;ADRB3,,,Adrenergic receptor agonist
+EC:01159,Norethindrone,CHEMBL1162,name,PGR,,,Progesterone receptor agonist
+EC:01160,Norfloxacin,CHEMBL9,name,,,Bacterial DNA gyrase;Topoisomerase IV,Bacterial DNA gyrase inhibitor | Topoisomerase IV inhibitor
+EC:01161,Norgestrel,CHEMBL1389;CHEMBL2107797,name,PGR,,,Progesterone receptor agonist
+EC:01162,Nortriptyline,CHEMBL445,name,SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin transporter inhibitor
+EC:01163,Nusinersen,CHEMBL3301572,name,,,,SMN2 pre-mRNA positive modulator
+EC:01164,Nystatin,CHEMBL5465559,name,,,Ergosterol,Ergosterol sequestering agent
+EC:01165,Obecabtagene autoleucel,CHEMBL5095440,name,CD19,,,B-lymphocyte antigen CD19 binding agent
+EC:01166,Obeticholic acid,CHEMBL566315,name,NR1H4,,,Bile acid receptor FXR agonist
+EC:01167,Obinutuzumab,CHEMBL1743048,name,MS4A1,,,B-lymphocyte antigen CD20 binding agent
+EC:01168,Ocrelizumab,CHEMBL2108041,name,MS4A1,,,B-lymphocyte antigen CD20 binding agent
+EC:01169,Octreotide,CHEMBL1680,name,SSTR1;SSTR2;SSTR3;SSTR4;SSTR5,,,Somatostatin receptor agonist
+EC:01170,Odevixibat,CHEMBL4297588,name,SLC10A2,,,Ileal bile acid transporter inhibitor
+EC:01171,Ofatumumab,CHEMBL1201836,name,MS4A1,,,B-lymphocyte antigen CD20 binding agent
+EC:01172,Ofloxacin,CHEMBL4,name,,,Bacterial DNA gyrase,Bacterial DNA gyrase inhibitor
+EC:01173,Olanzapine,CHEMBL715,name,DRD2;DRD3;DRD4;HTR2A;HTR2C,,,D2-like dopamine receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:01174,Olaparib,CHEMBL521686,name,PARP1;PARP2;PARP3,,,"PARP 1, 2 and 3 inhibitor"
+EC:01175,Olezarsen,CHEMBL4650438,name,,,,Apolipoprotein C-III mRNA antisense inhibitor
+EC:01176,Oliceridine,CHEMBL2443262,name,OPRM1,,,Mu opioid receptor agonist
+EC:01177,Olipudase alfa,CHEMBL3707358,name,,,,Sphingomyelin hydrolytic enzyme
+EC:01178,Olmesartan,CHEMBL1516,name,AGTR1,,,Type-1 angiotensin II receptor antagonist
+EC:01179,Olodaterol,CHEMBL605846,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:01180,Olopatadine,CHEMBL1189432,name,HRH1,,,Histamine H1 receptor antagonist
+EC:01181,Olsalazine,CHEMBL425,name,ALOX5;PPARG;PTGS1;PTGS2,,,Arachidonate 5-lipoxygenase inhibitor | Cyclooxygenase inhibitor | Peroxisome proliferator-activated receptor gamma agonist
+EC:01182,Olutasidenib,CHEMBL4297610,name,IDH1,,,Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor
+EC:01183,Omacetaxine,CHEMBL46286,synonym,,,,Protein synthesis inhibitor
+EC:01184,Omadacycline,CHEMBL1689772,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01185,Omalizumab,CHEMBL1201589,name,IGHE,,,Ig epsilon chain C region inhibitor
+EC:01186,Omaveloxolone,CHEMBL4303525,name,NFE2L2,,,Nuclear factor erythroid 2-related factor 2 activator
+EC:01187,Ombitasvir,CHEMBL3127326,name,,,Nonstructural protein 5A,Nonstructural protein 5A inhibitor
+EC:01188,Omeprazole,CHEMBL1503,name,ATP4A;ATP4B,,,Potassium-transporting ATPase inhibitor
+EC:01189,Omidenepag isopropyl,CHEMBL4297666,name,PTGER2,,,Prostanoid EP2 receptor agonist
+EC:01190,Omidubicel,CHEMBL4298190,name,,,,Somatic cell supplemental therapy
+EC:01191,Onasemnogene abeparvovec,CHEMBL4297240,name,SMN1;SMN2,,,Survival motor neuron protein exogenous gene
+EC:01192,Ondansetron,CHEMBL46,name,HTR3A,,,Serotonin 3a (5-HT3a) receptor antagonist
+EC:01193,Opicapone,CHEMBL1089318,name,COMT,,,Catechol O-methyltransferase inhibitor
+EC:01194,Oritavancin,CHEMBL1688530,name,,,Peptidoglycan,Peptidoglycan inhibitor
+EC:01195,Orlistat,CHEMBL175247,name,LIPF;PNLIP,,,Gastric lipase inhibitor | Pancreatic lipase inhibitor
+EC:01196,Orphenadrine,CHEMBL900,name,HRH1;SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A;SLC6A2,GRIN1;GRIN2A;GRIN2B;GRIN2C;GRIN2D;GRIN3A;GRIN3B,,Glutamate [NMDA] receptor antagonist | Histamine H1 receptor antagonist | Norepinephrine transporter inhibitor | Sodium channel alpha subunit blocker
+EC:01197,Oseltamivir,CHEMBL1229,name,,,Neuraminidase,Neuraminidase inhibitor
+EC:01198,Osilodrostat,CHEMBL3099695,name,CYP11B1,,,Cytochrome P450 11B1 inhibitor
+EC:01199,Osimertinib,CHEMBL3353410,name,EGFR,,,Epidermal growth factor receptor erbB1 inhibitor
+EC:01200,Ospemifene,CHEMBL2105395,name,ESR1;ESR2,,,Estrogen receptor modulator
+EC:01201,Oteseconazole,CHEMBL3311228,name,,,Lanosterol 14-alpha demethylase,Lanosterol 14-alpha demethylase inhibitor
+EC:01202,Oxacillin,CHEMBL819,name,,,Penicillin-binding protein,Penicillin-binding protein inhibitor
+EC:01203,Oxaliplatin,CHEMBL414804,name,,,,DNA inhibitor
+EC:01204,Oxaprozin,CHEMBL1071,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:01205,Oxazepam,CHEMBL568,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01206,Oxcarbazepine,CHEMBL1068,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01207,Oxiconazole,CHEMBL1262,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:01208,Oxybuprocaine,CHEMBL1200,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01209,Oxybutynin,CHEMBL1231,name,CHRM2;CHRM3,,,Muscarinic acetylcholine receptor M2 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:01210,Oxycodone,CHEMBL656,name,OPRM1,,,Mu opioid receptor agonist
+EC:01211,Oxymetazoline,CHEMBL762,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha agonist
+EC:01212,Oxymetholone,CHEMBL1200585,name,AR,,,Androgen Receptor agonist
+EC:01213,Oxymorphone,CHEMBL963,name,OPRD1;OPRK1;OPRM1,,,Opioid receptors; mu/kappa/delta agonist
+EC:01214,Oxytetracycline,CHEMBL1517,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01215,Oxytocin,CHEMBL395429,name,OXTR,,,Oxytocin receptor agonist
+EC:01216,Ozanimod,CHEMBL3707247,name,S1PR1;S1PR5,,,Sphingosine 1-phosphate receptor 5 modulator | Sphingosine 1-phosphate receptor Edg-1 modulator
+EC:01217,Ozenoxacin,CHEMBL3990047,name,,,DNA gyrase;DNA topoisomerase IV;Topoisomerase IV,DNA gyrase inhibitor | DNA topoisomerase IV inhibitor | Topoisomerase IV inhibitor
+EC:01218,Paclitaxel,CHEMBL428647,name,,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor
+EC:01219,Pacritinib,CHEMBL2035187,name,ACVR1;FLT3;IRAK1;JAK2,,,Activin receptor type-1 inhibitor | Interleukin-1 receptor-associated kinase 1 inhibitor | Tyrosine-protein kinase JAK2 inhibitor | Tyrosine-protein kinase receptor FLT3 inhibitor
+EC:01220,Palbociclib,CHEMBL189963,name,CCND1;CDK4;CDK6,,,CDK6/cyclin D1 inhibitor | Cyclin-dependent kinase 4/cyclin D1 inhibitor
+EC:01221,Palifermin,CHEMBL1201821,name,FGFR2,,,Fibroblast growth factor receptor 2 agonist
+EC:01222,Paliperidone,CHEMBL1621,name,DRD2;HTR2A,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:01223,Palivizumab,CHEMBL1201586,name,,,Fusion glycoprotein F0,Fusion glycoprotein F0 inhibitor
+EC:01224,Palonosetron,CHEMBL1189679,name,HTR3A,,,Serotonin 3a (5-HT3a) receptor antagonist
+EC:01225,Palopegteriparatide,CHEMBL5095475,name,PTH1R,,,Parathyroid hormone receptor agonist
+EC:01226,Palovarotene,CHEMBL2105648,name,RARG,,,Retinoic acid receptor gamma agonist
+EC:01227,Pamabrom,CHEMBL316160,chembl_search,,,,
+EC:01228,Pamidronic acid,CHEMBL834,name,FDPS,,,Farnesyl diphosphate synthase inhibitor
+EC:01229,Pancrelipase,CHEMBL2108074,name,,,,Fatty acids hydrolytic enzyme | Polypeptides hydrolytic enzyme | Starch hydrolytic enzyme
+EC:01230,Pancuronium,CHEMBL185073,name,,CHRNA1;CHRNB1;CHRND;CHRNE;CHRNG,,Muscle-type nicotinic acetylcholine receptor antagonist
+EC:01231,Panitumumab,CHEMBL1201827,name,EGFR,,,Epidermal growth factor receptor erbB1 inhibitor
+EC:01232,Panobinostat,CHEMBL483254,name,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC4;HDAC5;HDAC6;HDAC7;HDAC8;HDAC9,,,Histone deacetylase inhibitor
+EC:01233,Pantoprazole,CHEMBL1502,name,ATP4A;ATP4B,,,Potassium-transporting ATPase inhibitor
+EC:01234,Papaverine,CHEMBL19224,chembl_search,,,,
+EC:01235,Parathyroid hormone,CHEMBL2108078,name,PTH1R,,,Parathyroid hormone receptor agonist
+EC:01236,Parecoxib,CHEMBL1206690,name,PTGS2,,,Cyclooxygenase-2 inhibitor
+EC:01237,Paritaprevir,CHEMBL3391662,name,,,"Hepatitis C virus serine protease, NS3/NS4A","Hepatitis C virus serine protease, NS3/NS4A inhibitor"
+EC:01238,Paromomycin,CHEMBL370143,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01239,Paroxetine,CHEMBL490,name,SLC6A4,,,Serotonin transporter inhibitor
+EC:01240,Pasireotide,CHEMBL3349607,name,SSTR1;SSTR2;SSTR3;SSTR5,,,Somatostatin receptor 1 agonist | Somatostatin receptor 2 agonist | Somatostatin receptor 3 agonist | Somatostatin receptor 5 agonist
+EC:01241,Patiromer,CHEMBL2107875,name,,,Potassium,Potassium chelating agent
+EC:01242,Patisiran,CHEMBL3989987,name,,,,Transthyretin mRNA RNAi inhibitor
+EC:01243,Pazopanib,CHEMBL477772,name,CSF1R;FGFR1;FGFR3;FLT1;FLT4;ITK;KDR;KIT;LCK;PDGFRA;PDGFRB,,,Fibroblast growth factor receptor 1 inhibitor | Fibroblast growth factor receptor 3 inhibitor | Macrophage colony stimulating factor receptor inhibitor | Platelet-derived growth factor receptor inhibitor | Stem cell growth factor receptor inhibitor | Tyrosine-protein kinase ITK/TSK inhibitor | Tyrosine-protein kinase LCK inhibitor | Vascular endothelial growth factor receptor inhibitor
+EC:01244,Pegaspargase,CHEMBL2108546,name,,,,Asparagine hydrolytic enzyme
+EC:01245,Pegcetacoplan,CHEMBL4298211,name,C3,,,Complement C3 inhibitor
+EC:01246,Pegloticase,CHEMBL1237025,name,,,,Uric acid oxidative enzyme
+EC:01247,Pegunigalsidase alfa,CHEMBL4297801,name,,,,Globotriosylceramide hydrolytic enzyme
+EC:01248,Pegvaliase,CHEMBL4297802,name,,,,Phenylalanine hydrolytic enzyme
+EC:01249,Pegvisomant,CHEMBL1201515,name,GHR,,,Growth hormone receptor antagonist
+EC:01250,Pegzilarginase,CHEMBL4297803,name,,,,L-arginine hydrolytic enzyme
+EC:01251,Pembrolizumab,CHEMBL3137343,name,PDCD1,,,Programmed cell death protein 1 inhibitor
+EC:01252,Pemetrexed,CHEMBL225072,name,DHFR;GART;TYMS,,Thymidylate synthase,Dihydrofolate reductase inhibitor | GAR transformylase inhibitor | Thymidylate synthase inhibitor
+EC:01253,Pemigatinib,CHEMBL4297522,name,FGFR1;FGFR2;FGFR3,,,Fibroblast growth factor receptor 1 inhibitor | Fibroblast growth factor receptor 2 inhibitor | Fibroblast growth factor receptor 3 inhibitor
+EC:01254,Pemivibart,CHEMBL6068488,chembl_search,,,,
+EC:01255,Penciclovir,CHEMBL1540,name,,,DNA polymerase catalytic subunit,Human herpesvirus 1 DNA polymerase inhibitor
+EC:01256,Penpulimab,CHEMBL4297571,name,PDCD1,,,Programmed cell death protein 1 inhibitor
+EC:01257,Pentamidine,CHEMBL55,name,,,DNA;Kinetoplast DNA,DNA inhibitor | Kinetoplast DNA inhibitor
+EC:01258,Pentazocine,CHEMBL100116,name,SIGMAR1,,,Sigma opioid receptor modulator
+EC:01259,Pentobarbital,CHEMBL448,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01260,Pentosan polysulfate,CHEMBL1201516,synonym,,,,Unknown
+EC:01261,Pentostatin,CHEMBL1580,name,ADA,,,Adenosine deaminase inhibitor
+EC:01262,Pentoxifylline,CHEMBL628,name,ADORA2A;ADORA2B;PDE10A;PDE1A;PDE1B;PDE1C;PDE2A;PDE3A;PDE3B;PDE4A;PDE4B;PDE4C;PDE4D;PDE5A;PDE6A;PDE6B;PDE6C;PDE6D;PDE6G;PDE6H;PDE7A;PDE7B;PDE8A;PDE8B;PDE9A,,,"3',5'-cyclic phosphodiesterase inhibitor | Adenosine A2 receptor antagonist"
+EC:01263,Peramivir,CHEMBL139367,name,,,Neuraminidase,Neuraminidase inhibitor
+EC:01264,Perampanel,CHEMBL1214124,name,,GRIA1;GRIA2;GRIA3;GRIA4,,Glutamate receptor ionotropic AMPA antagonist
+EC:01265,Pericyazine,CHEMBL251940,name,,,,
+EC:01266,Perindopril,CHEMBL1581,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:01267,Perphenazine,CHEMBL567,name,DRD2,,,Dopamine D2 receptor antagonist
+EC:01268,Pertuzumab,CHEMBL2007641,name,ERBB2,,,Receptor protein-tyrosine kinase erbB-2 inhibitor
+EC:01269,Pexidartinib,CHEMBL3813873,name,CSF1R;FLT3;KIT,,,Macrophage colony stimulating factor receptor inhibitor | Stem cell growth factor receptor inhibitor | Tyrosine-protein kinase receptor FLT3 inhibitor
+EC:01270,Phenazopyridine,CHEMBL1242,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01271,Phendimetrazine,CHEMBL1615439,name,SLC6A2;SLC6A3,,,Dopamine transporter inhibitor | Norepinephrine transporter inhibitor
+EC:01272,Phenelzine,CHEMBL1089,name,MAOA;MAOB,,,Monoamine oxidase inhibitor
+EC:01273,Phenindione,CHEMBL711,name,VKORC1,,,Vitamin k epoxide reductase complex subunit 1 isoform 1 inhibitor
+EC:01274,Phenobarbital,CHEMBL40,name,,,,
+EC:01275,Phenoxybenzamine,CHEMBL753,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha antagonist
+EC:01276,Phenoxymethylpenicillin,CHEMBL615,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:01277,Phentermine,CHEMBL1574,name,SLC6A2,,,Norepinephrine transporter releasing agent
+EC:01278,Phentolamine,CHEMBL597,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha antagonist
+EC:01279,Phenylephrine,CHEMBL1215,name,ADRA1A;ADRA1B;ADRA1D,,,Adrenergic receptor alpha-1 agonist
+EC:01280,Phenytoin,CHEMBL16,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01281,Physostigmine,CHEMBL94,name,ACHE,,,Acetylcholinesterase inhibitor
+EC:01282,Phytonadione,CHEMBL1550,name,,,,
+EC:01283,Pibrentasvir,CHEMBL3545123,name,,,Nonstructural protein 5A,Nonstructural protein 5A inhibitor
+EC:01284,Pilocarpine,CHEMBL550,name,CHRM1;CHRM3,,,Muscarinic acetylcholine receptor M1 agonist | Muscarinic acetylcholine receptor M3 agonist
+EC:01285,Pimavanserin,CHEMBL2111101,name,HTR2A,,,Serotonin 2a (5-HT2a) receptor inverse agonist
+EC:01286,Pimecrolimus,CHEMBL1200686,name,FKBP1A,,,FK506-binding protein 1A inhibitor
+EC:01287,Pimozide,CHEMBL1423,name,DRD1;DRD2;DRD3;DRD4;DRD5;HTR2A,,,Dopamine receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:01288,Pinaverium,CHEMBL1909324,name,,,,
+EC:01289,Pindolol,CHEMBL500,name,ADRB1;ADRB2,,,Beta-1 adrenergic receptor partial agonist | Beta-2 adrenergic receptor partial agonist
+EC:01290,Pioglitazone,CHEMBL595,name,PPARG,,,Peroxisome proliferator-activated receptor gamma agonist
+EC:01291,Piperacillin,CHEMBL702,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:01292,Piperonyl butoxide,CHEMBL1201131,name,,,Cytochrome P450,Cytochrome P450 inhibitor
+EC:01293,Piracetam,CHEMBL36715,name,,,,
+EC:01294,Pirfenidone,CHEMBL1256391,name,,,,Unknown
+EC:01295,Piroxicam,CHEMBL527,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:01296,Pirtobrutinib,CHEMBL4650485,name,BTK,,,Tyrosine-protein kinase BTK inhibitor
+EC:01297,Pitavastatin,CHEMBL1201753,name,HMGCR,,,HMG-CoA reductase inhibitor
+EC:01298,Pitolisant,CHEMBL462605,name,HRH3,,,Histamine H3 receptor inverse agonist
+EC:01299,Pivmecillinam,CHEMBL1650818,name,,,"Peptidoglycan D,D-transpeptidase MrdA",Bacterial penicillin-binding protein 2 inhibitor
+EC:01300,Pixantrone,CHEMBL167731,name,,,,DNA cross-linking agent
+EC:01301,Pizotifen,CHEMBL294951,chembl_search,,,,
+EC:01302,Plasminogen,CHEMBL2108131,name,FGA;FGB;FGG,,,Fibrinogen hydrolytic enzyme
+EC:01303,Plazomicin,CHEMBL1650559,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01304,Plecanatide,CHEMBL2103867,name,GUCY2C,,,Heat-stable enterotoxin receptor agonist
+EC:01305,Plerixafor,CHEMBL18442,name,CXCR4,,,C-X-C chemokine receptor type 4 partial agonist
+EC:01306,Podofilox,CHEMBL61,name,,,,Unknown
+EC:01307,Polatuzumab vedotin,CHEMBL3301582,name,CD79B,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,B-cell antigen receptor complex-associated protein beta chain binding agent | Tubulin inhibitor
+EC:01308,Polidocanol,CHEMBL6067961,name,,,,Unknown
+EC:01309,Polyethylene glycol,CHEMBL1201478,name,,,,Laxative | Osmotic laxative
+EC:01310,Polymyxin b,CHEMBL5314354,name,,,Cell outer membrane,Cell outer membrane inhibitor
+EC:01311,Pomalidomide,CHEMBL43452,name,CRBN;CUL4A;DDB1;RBX1,,,CRL4(CRBN) E3 ubiquitin ligase inhibitor
+EC:01312,Ponatinib,CHEMBL1171837,name,ABL1;BCR,,,Bcr/Abl fusion protein inhibitor
+EC:01313,Ponesimod,CHEMBL1096146,name,S1PR1,,,Sphingosine 1-phosphate receptor Edg-1 agonist
+EC:01314,Poractant alfa,CHEMBL1201622,name,,,,Surfactant agent
+EC:01315,Porfimer sodium,CHEMBL1201481,name,,,,DNA inhibitor
+EC:01316,Posaconazole,CHEMBL1397,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:01317,Potassium chloride,CHEMBL1200731,name,,,,Supplement
+EC:01318,Potassium citrate,CHEMBL1200458,name,,,,
+EC:01319,Potassium iodide,CHEMBL1141,name,,,,Unknown
+EC:01320,Potassium phosphate,CHEMBL4298074,chembl_search,,,,
+EC:01321,Pozelimab,CHEMBL4298086,name,C5,,,Complement C5 inhibitor
+EC:01322,Prademagene zamikeracel,CHEMBL4594312,chembl_search,,,,
+EC:01323,Pralatrexate,CHEMBL1201746,name,DHFR,,,Dihydrofolate reductase inhibitor
+EC:01324,Pralidoxime,CHEMBL1420,name,ACHE,,,Acetylcholinesterase activator
+EC:01325,Pralsetinib,CHEMBL4582651,name,CCDC6;KIF5B;RET,,,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET inhibitor | Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET inhibitor | Tyrosine-protein kinase receptor RET inhibitor
+EC:01326,Pramipexole,CHEMBL301265,name,DRD2;DRD3;DRD4,,,D2-like dopamine receptor agonist
+EC:01327,Pramlintide,CHEMBL2103758,name,CALCR;RAMP1;RAMP2;RAMP3,,,"Amylin receptor AMY1, CALCR/RAMP1 agonist | Amylin receptor AMY2; CALCR/RAMP2 agonist | Amylin receptor AMY3; CALCR/RAMP3 agonist"
+EC:01328,Pramocaine,CHEMBL1198,name,,,,Unknown
+EC:01329,Prasterone,CHEMBL90593,name,,,,Unknown
+EC:01330,Prasugrel,CHEMBL1201772,name,P2RY12,,,Purinergic receptor P2Y12 antagonist
+EC:01331,Pravastatin,CHEMBL1144,name,HMGCR,,,HMG-CoA reductase inhibitor
+EC:01332,Praziquantel,CHEMBL976,name,,,Voltage-activated calcium channel beta 1 subunit;Voltage-activated calcium channel beta 2 subunit,Voltage-activated calcium channel beta 1 subunit blocker | Voltage-activated calcium channel beta 2 subunit blocker
+EC:01333,Prazosin,CHEMBL2,name,ADRA1A;ADRA1B;ADRA1D,,,Adrenergic receptor alpha-1 antagonist
+EC:01334,Prednicarbate,CHEMBL1200386,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:01335,Prednisolone,CHEMBL131,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:01336,Prednisone,CHEMBL635,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:01337,Pregabalin,CHEMBL1059,name,,CACNA1A;CACNA1B;CACNA1C;CACNA1D;CACNA1E;CACNA1F;CACNA1G;CACNA1H;CACNA1I;CACNA1S;CACNA2D1;CACNA2D2;CACNA2D3;CACNA2D4;CACNB1;CACNB2;CACNB3;CACNB4;CACNG1;CACNG2;CACNG3;CACNG4;CACNG5;CACNG6;CACNG7;CACNG8,,Voltage-gated calcium channel modulator
+EC:01338,Pretomanid,CHEMBL227875,name,,,,Unknown
+EC:01339,Pridinol,CHEMBL404215,chembl_search,,,,
+EC:01340,Prilocaine,CHEMBL1194,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01341,Primaquine,CHEMBL506,name,,,,Unknown
+EC:01342,Primidone,CHEMBL856,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator | Sodium channel alpha subunit blocker
+EC:01343,Probenecid,CHEMBL897,name,SLC22A11;SLC22A6;SLC22A8,,,Solute carrier family 22 member 11 inhibitor | Solute carrier family 22 member 6 inhibitor | Solute carrier family 22 member 8 inhibitor
+EC:01344,Procainamide,CHEMBL640,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01345,Procarbazine,CHEMBL1321,name,,,,DNA inhibitor
+EC:01346,Prochlorperazine,CHEMBL728,name,DRD2,,,Dopamine D2 receptor antagonist
+EC:01347,Procyclidine,CHEMBL86715,name,CHRM1,,,Muscarinic acetylcholine receptor M1 antagonist
+EC:01348,Profenamine,CHEMBL1206,name,CHRM1,,,Muscarinic acetylcholine receptor M1 antagonist
+EC:01349,Progesterone,CHEMBL103,name,PGR,,,Progesterone receptor agonist
+EC:01350,Promethazine,CHEMBL643,name,HRH1,,,Histamine H1 receptor antagonist
+EC:01351,Propafenone,CHEMBL631,name,ADRB1;ADRB2;SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Beta-1 adrenergic receptor antagonist | Beta-2 adrenergic receptor antagonist | Sodium channel alpha subunit blocker
+EC:01352,Propantheline,CHEMBL1180725,name,CHRM1;CHRM2;CHRM3,,,Muscarinic acetylcholine receptor M1 antagonist | Muscarinic acetylcholine receptor M2 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:01353,Proparacaine,CHEMBL1196,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01354,Propiverine,CHEMBL1078261,name,,,,
+EC:01355,Propofol,CHEMBL526,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01356,Propranolol,CHEMBL27,name,ADRB1;ADRB2,,,Beta-1 adrenergic receptor antagonist | Beta-2 adrenergic receptor antagonist
+EC:01357,Propylhexedrine,CHEMBL2105275,name,,,,
+EC:01358,Propylthiouracil,CHEMBL1518,name,DIO1;TPO,,,Thyroid peroxidase inhibitor | Type I iodothyronine deiodinase (Type-I 5'-deiodinase) (DIOI) (Type 1 DI) (5DI) inhibitor
+EC:01359,Protriptyline,CHEMBL668,name,SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin transporter inhibitor
+EC:01360,Prucalopride,CHEMBL117287,name,HTR4,,,Serotonin 4 (5-HT4) receptor agonist
+EC:01361,Pseudoephedrine,CHEMBL1590,name,SLC6A2,,,Norepinephrine transporter releasing agent
+EC:01362,Pyrantel pamoate,CHEMBL1626223,name,,,,
+EC:01363,Pyrazinamide,CHEMBL614,name,,,70S ribosome;Fatty acid synthase,70S ribosome inhibitor | Fatty acid synthase inhibitor
+EC:01364,Pyridostigmine,CHEMBL1115,name,ACHE,,,Acetylcholinesterase inhibitor
+EC:01365,Pyridoxine,CHEMBL1364,name,,,,Supplement
+EC:01366,Pyrimethamine,CHEMBL36,name,,,Bifunctional dihydrofolate reductase-thymidylate synthase,Dihydrofolate reductase inhibitor
+EC:01367,Pyrithione,CHEMBL1356238,name,,,,Unknown
+EC:01368,Quazepam,CHEMBL1200472,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01369,Quetiapine,CHEMBL716,name,DRD2;HTR2A;HTR2C,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:01370,Quinagolide,CHEMBL2218861,name,DRD2,,,Dopamine D2 receptor agonist
+EC:01371,Quinapril,CHEMBL1592,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:01372,Quinidine,CHEMBL1294,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01373,Quinine,CHEMBL170,name,,,Ferriprotoporphyrin IX,Ferriprotoporphyrin IX inhibitor
+EC:01374,Quinupristin,CHEMBL1200649,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01375,Quizartinib,CHEMBL576982,name,CSF1R;FLT3;KIT;PDGFRA;PDGFRB;RET,,,Macrophage colony stimulating factor receptor inhibitor | Platelet-derived growth factor receptor inhibitor | Stem cell growth factor receptor inhibitor | Tyrosine-protein kinase receptor FLT3 inhibitor | Tyrosine-protein kinase receptor RET inhibitor
+EC:01376,Rabeprazole,CHEMBL1219,name,ATP4A;ATP4B,,,Potassium-transporting ATPase inhibitor
+EC:01377,Raloxifene,CHEMBL81,name,ESR1;ESR2,,,Estrogen receptor beta modulator | Estrogen receptor modulator
+EC:01378,Raltegravir,CHEMBL254316,name,,,Human immunodeficiency virus type 1 integrase,Human immunodeficiency virus type 1 integrase inhibitor
+EC:01379,Raltitrexed,CHEMBL225071,name,TYMS,,,Thymidylate synthase inhibitor
+EC:01380,Ramelteon,CHEMBL1218,name,MTNR1A;MTNR1B,,,Melatonin receptor agonist
+EC:01381,Ramipril,CHEMBL1168,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:01382,Ramucirumab,CHEMBL1743062,name,KDR,,,Vascular endothelial growth factor receptor 2 inhibitor
+EC:01383,Ranibizumab,CHEMBL1201825,name,VEGFA,,,Vascular endothelial growth factor A inhibitor
+EC:01384,Ranitidine,CHEMBL1790041,name,HRH2,,,Histamine H2 receptor antagonist
+EC:01385,Ranolazine,CHEMBL1404,name,SCN4A;SCN5A,,,Sodium channel protein type IV alpha subunit blocker | Sodium channel protein type V alpha subunit blocker
+EC:01386,Rasagiline,CHEMBL887,name,MAOB,,,Monoamine oxidase B inhibitor
+EC:01387,Rasburicase,CHEMBL1201594,name,,,,Uric acid oxidative enzyme
+EC:01388,Ravulizumab,CHEMBL3989986,name,C5,,,Complement C5 inhibitor
+EC:01389,Reboxetine,CHEMBL14370;CHEMBL180101,name,SLC6A2,,,Norepinephrine transporter inhibitor
+EC:01390,Regorafenib,CHEMBL1946170,name,ABL1;BRAF;DDR2;EPHA2;FGFR1;FGFR2;FLT1;FLT4;FRK;KDR;KIT;MAPK11;NTRK1;PDGFRA;PDGFRB;RAF1;RET;TEK,,,Discoidin domain-containing receptor 2 inhibitor | Ephrin type-A receptor 2 inhibitor | Fibroblast growth factor receptor 1 inhibitor | Fibroblast growth factor receptor 2 inhibitor | MAP kinase p38 beta inhibitor | Nerve growth factor receptor Trk-A inhibitor | Platelet-derived growth factor receptor inhibitor | Serine/threonine-protein kinase B-raf inhibitor | Serine/threonine-protein kinase RAF inhibitor | Stem cell growth factor receptor inhibitor | Tyrosine-protein kinase ABL inhibitor | Tyrosine-protein kinase FRK inhibitor | Tyrosine-protein kinase TIE-2 inhibitor | Tyrosine-protein kinase receptor RET inhibitor | Vascular endothelial growth factor receptor inhibitor
+EC:01391,Relugolix,CHEMBL1800159,name,GNRHR,,,Gonadotropin-releasing hormone receptor antagonist
+EC:01392,Remdesivir,CHEMBL4065616,name,,,RNA-directed RNA polymerase L;Replicase polyprotein 1ab,RNA-directed RNA polymerase L inhibitor | Replicase polyprotein 1ab inhibitor
+EC:01393,Remestemcel-l,CHEMBL2108046,chembl_search,,,,
+EC:01394,Remifentanil,CHEMBL1005,name,OPRM1,,,Mu opioid receptor agonist
+EC:01395,Remimazolam,CHEMBL4297526,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01396,Repaglinide,CHEMBL1272,name,ABCC8;KCNJ11,,,"Sulfonylurea receptor 1, Kir6.2 blocker"
+EC:01397,Repotrectinib,CHEMBL4298138,name,CD74;NTRK1;NTRK2;NTRK3;ROS1;SDC4,,,CD74-ROS1 inhibitor | NT-3 growth factor receptor inhibitor | Nerve growth factor receptor Trk-A inhibitor | Neurotrophic tyrosine kinase receptor type 2 inhibitor | Proto-oncogene tyrosine-protein kinase ROS inhibitor | ROS1-SDC4 inhibitor
+EC:01398,Reslizumab,CHEMBL2107884,name,IL5,,,Interleukin-5 inhibitor
+EC:01399,Resmetirom,CHEMBL3261331,name,THRB,,,Thyroid hormone receptor beta-1 agonist
+EC:01400,Reteplase,CHEMBL2107885,name,PLAT,,,Tissue-type plasminogen activator exogenous protein
+EC:01401,Retifanlimab,CHEMBL4298037,name,PDCD1,,,Programmed cell death protein 1 antagonist
+EC:01402,Retinol,CHEMBL986,name,,,,
+EC:01403,Revakinagene taroretcel,CHEMBL5314636,chembl_search,,,,
+EC:01404,Revefenacin,CHEMBL3833319,name,CHRM3,,,Muscarinic acetylcholine receptor M3 antagonist
+EC:01405,Revumenib,CHEMBL4650827,name,KMT2A;MEN1,,,Menin inhibitor | Menin/Histone-lysine N-methyltransferase MLL inhibitor
+EC:01406,Rezafungin,CHEMBL3989945,name,,,Candida,Candida inhibitor
+EC:01407,Ribavirin,CHEMBL1643,name,IMPDH1,,RNA;RNA-directed RNA polymerase,Inosine-5'-monophosphate dehydrogenase 1 inhibitor | RNA inhibitor | RNA-directed RNA polymerase inhibitor
+EC:01408,Ribociclib,CHEMBL3545110,name,CDK4;CDK6,,,Cyclin-dependent kinase 4 inhibitor | Cyclin-dependent kinase 6 inhibitor
+EC:01409,Rifabutin,CHEMBL444633,name,,,Bacterial DNA-directed RNA polymerase,Bacterial DNA-directed RNA polymerase inhibitor
+EC:01410,Rifampin,CHEMBL374478,name,,,Bacterial DNA-directed RNA polymerase,Bacterial DNA-directed RNA polymerase inhibitor
+EC:01411,Rifamycin,CHEMBL437765,name,,,DNA-directed RNA polymerase,DNA-directed RNA polymerase inhibitor
+EC:01412,Rifapentine,CHEMBL1660,name,,,Bacterial DNA-directed RNA polymerase,Bacterial DNA-directed RNA polymerase inhibitor
+EC:01413,Rifaximin,CHEMBL1617,name,,,Bacterial DNA-directed RNA polymerase,Bacterial DNA-directed RNA polymerase inhibitor
+EC:01414,Rilonacept,CHEMBL1201830,name,IL1B,,,Interleukin-1 beta inhibitor
+EC:01415,Rilpivirine,CHEMBL175691,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:01416,Riluzole,CHEMBL744,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01417,Rilzabrutinib,CHEMBL3702854,name,BTK,,,Tyrosine-protein kinase BTK inhibitor
+EC:01418,Rimantadine,CHEMBL959,name,,,Matrix protein 2,Influenza virus A matrix protein M2 inhibitor
+EC:01419,Rimegepant,CHEMBL2178422,name,CALCRL,,,Calcitonin gene-related peptide type 1 receptor antagonist
+EC:01420,Riociguat,CHEMBL2107834,name,,GUCY1A1;GUCY1A2;GUCY1B1;GUCY1B2,,Soluble guanylate cyclase positive allosteric modulator
+EC:01421,Ripretinib,CHEMBL4216467,name,KIT;PDGFRA,,,Platelet-derived growth factor receptor alpha inhibitor | Stem cell growth factor receptor inhibitor
+EC:01422,Risankizumab,CHEMBL3990029,name,IL12B;IL23A,,,Interleukin-23 inhibitor
+EC:01423,Risdiplam,CHEMBL4297528,name,,,,SMN2 pre-mRNA positive modulator
+EC:01424,Risedronic acid,CHEMBL923,name,FDPS,,,Farnesyl diphosphate synthase inhibitor
+EC:01425,Risperidone,CHEMBL85,name,DRD2;HTR2A;HTR2C,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:01426,Ritlecitinib,CHEMBL4085457,name,BMX;BTK;ITK;JAK3;TEC;TXK,,,TEC family kinase inhibitor | Tyrosine-protein kinase JAK3 inhibitor
+EC:01427,Ritonavir,CHEMBL163,name,CYP3A4;CYP3A43;CYP3A5;CYP3A7,,Human immunodeficiency virus type 1 protease,Cytochrome P450 3A inhibitor | Human immunodeficiency virus type 1 protease inhibitor
+EC:01428,Rituximab,CHEMBL1201576,name,MS4A1,,,B-lymphocyte antigen CD20 binding agent
+EC:01429,Rivaroxaban,CHEMBL198362,name,F10,,,Coagulation factor X inhibitor
+EC:01430,Rivastigmine,CHEMBL636,name,ACHE;BCHE,,,Cholinesterases; ACHE & BCHE inhibitor
+EC:01431,Rizatriptan,CHEMBL905,name,HTR1B;HTR1D,,,Serotonin 1b (5-HT1b) receptor agonist | Serotonin 1d (5-HT1d) receptor agonist
+EC:01432,Rocuronium,CHEMBL1201244,name,,CHRNA1;CHRNB1;CHRND;CHRNE;CHRNG,,Muscle-type nicotinic acetylcholine receptor antagonist
+EC:01433,Roflumilast,CHEMBL193240,name,PDE4A;PDE4B;PDE4C;PDE4D,,,Phosphodiesterase 4 inhibitor
+EC:01434,Rolapitant,CHEMBL3707331,name,TACR1,,,Neurokinin 1 receptor antagonist
+EC:01435,Romidepsin,CHEMBL343448,name,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC4;HDAC5;HDAC6;HDAC7;HDAC8;HDAC9,,,Histone deacetylase inhibitor
+EC:01436,Romiplostim,CHEMBL1201832,name,MPL,,,Thrombopoietin receptor agonist
+EC:01437,Romosozumab,CHEMBL2107874,name,SOST,,,Sclerostin inhibitor
+EC:01438,Ropinirole,CHEMBL589,name,DRD2;DRD3;DRD4,,,D2-like dopamine receptor agonist
+EC:01439,Ropivacaine,CHEMBL1077896,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01440,Rosiglitazone,CHEMBL121,name,PPARG,,,Peroxisome proliferator-activated receptor gamma agonist
+EC:01441,Rosuvastatin,CHEMBL1496,name,HMGCR,,,HMG-CoA reductase inhibitor
+EC:01442,Rotigotine,CHEMBL1303,name,DRD2;DRD3;DRD4,,,D2-like dopamine receptor agonist
+EC:01443,Roxadustat,CHEMBL2338329,name,EGLN1;EGLN2;EGLN3;P4HTM,,,Hypoxia-inducible factor prolyl hydroxylase inhibitor
+EC:01444,Rozanolixizumab,CHEMBL4297820,name,FCGRT,,,IgG receptor FcRn large subunit p51 inhibitor
+EC:01445,Rucaparib,CHEMBL1173055,name,PARP1;PARP2;PARP3,,,"PARP 1, 2 and 3 inhibitor"
+EC:01446,Rufinamide,CHEMBL1201754,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01447,Rupatadine,CHEMBL91397,name,HRH1;PTAFR,,,Histamine H1 receptor antagonist | Platelet activating factor receptor antagonist
+EC:01448,Ruxolitinib,CHEMBL1789941,name,JAK1;JAK2;JAK3;TYK2,,,Tyrosine-protein kinase JAK1 inhibitor | Tyrosine-protein kinase JAK2 inhibitor | Tyrosine-protein kinase JAK3 inhibitor | Tyrosine-protein kinase TYK2 inhibitor
+EC:01449,Sacituzumab govitecan,CHEMBL3545262,name,TACSTD2;TOP1,,,DNA topoisomerase I inhibitor | Tumor-associated calcium signal transducer 2 binding agent
+EC:01450,Sacrosidase,CHEMBL1201487,name,,,,Sucrose hydrolytic enzyme
+EC:01451,Sacubitril,CHEMBL3137301,name,MME,,,Neprilysin inhibitor
+EC:01452,Safinamide,CHEMBL396778,name,MAOB,,,Monoamine oxidase B inhibitor
+EC:01453,Salicylic acid (topical),CHEMBL424,synonym,,,,
+EC:01454,Salmeterol,CHEMBL1263,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:01455,Salsalate,CHEMBL154111,chembl_search,,,,
+EC:01456,Samarium sm-153 lexidronam,CHEMBL2110561,synonym,,,,Unknown
+EC:01457,Sapropterin,CHEMBL1201774,name,PAH,,,Phenylalanine-4-hydroxylase activator
+EC:01458,Saquinavir,CHEMBL114,name,,,Human immunodeficiency virus type 1 protease,Human immunodeficiency virus type 1 protease inhibitor
+EC:01459,Sarecycline,CHEMBL2364632,name,,,,Unknown
+EC:01460,Sargramostim,CHEMBL1201670,name,CSF2RA;CSF2RB,,,Granulocyte-macrophage colony-stimulating factor receptor agonist
+EC:01461,Sarilumab,CHEMBL2108730,name,IL6R,,,Interleukin-6 receptor alpha subunit antagonist
+EC:01462,Satralizumab,CHEMBL3833307,name,IL6R;IL6ST,,,IL6Ralpha/GP130 antagonist
+EC:01463,Saxagliptin,CHEMBL385517,chembl_search,DPP4,,,Dipeptidyl peptidase IV inhibitor
+EC:01464,Scopolamine,CHEMBL569713,name,CHRM1,,,Muscarinic acetylcholine receptor M1 antagonist
+EC:01465,Sebelipase alfa,CHEMBL3039537,name,,,Cholesterol ester;Triglyceride,Cholesterol ester hydrolytic enzyme | Triglyceride hydrolytic enzyme
+EC:01466,Sebetralstat,CHEMBL5095248,chembl_search,,,,
+EC:01467,Secnidazole,CHEMBL498847,name,,,DNA,DNA inhibitor
+EC:01468,Secukinumab,CHEMBL1743068,name,IL17A,,,Interleukin 17A inhibitor
+EC:01469,Seladelpar,CHEMBL230158,name,PPARD,,,Peroxisome proliferator-activated receptor delta agonist
+EC:01470,Selegiline,CHEMBL972,name,MAOB,,,Monoamine oxidase B inhibitor
+EC:01471,Selenium sulfide,CHEMBL1200680,name,,,,Unknown
+EC:01472,Selexipag,CHEMBL238804,name,PTGIR,,,Prostanoid IP receptor agonist
+EC:01473,Selinexor,CHEMBL3545185,name,XPO1,,,Exportin-1 inhibitor
+EC:01474,Selpercatinib,CHEMBL4559134,name,CCDC6;KIF5B;RET,,,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET inhibitor | Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET inhibitor | Tyrosine-protein kinase receptor RET inhibitor
+EC:01475,Selumetinib,CHEMBL1614701,name,MAP2K1;MAP2K2,,,Dual specificity mitogen-activated protein kinase kinase 1 inhibitor | Dual specificity mitogen-activated protein kinase kinase 2 inhibitor
+EC:01476,Semaglutide,CHEMBL2108724,name,GLP1R,,,Glucagon-like peptide 1 receptor agonist
+EC:01477,Senna,CHEMBL2108558,chembl_search,,,,
+EC:01478,Sepiapterin,CHEMBL1255653,chembl_search,,,,
+EC:01479,Serdexmethylphenidate,CHEMBL4301162,name,SLC6A2;SLC6A3,,,Dopamine transporter inhibitor | Norepinephrine transporter inhibitor
+EC:01480,Sertaconazole,CHEMBL1201196,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:01481,Sertraline,CHEMBL809,name,SLC6A4,,,Serotonin transporter inhibitor
+EC:01482,Setmelanotide,CHEMBL3301624,name,MC4R,,,Melanocortin receptor 4 agonist
+EC:01483,Sevelamer,CHEMBL5314349,name,,,,Unknown
+EC:01484,Sevoflurane,CHEMBL1200694,name,GLRA1;GLRB;KCNK10;KCNK18;KCNK2;KCNK3;KCNK9,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator | Glycine receptor (alpha-1/beta) positive modulator | Potassium channel subfamily K member 10 opener | Potassium channel subfamily K member 18 opener | Potassium channel subfamily K member 2 opener | Potassium channel subfamily K member 3 opener | Potassium channel subfamily K member 9 opener
+EC:01485,Sildenafil,CHEMBL192,name,PDE5A,,,Phosphodiesterase 5A inhibitor
+EC:01486,Silodosin,CHEMBL24778,name,ADRA1A,,,Alpha-1a adrenergic receptor antagonist
+EC:01487,Siltuximab,CHEMBL1743070,name,IL6,,,Interleukin-6 antagonist
+EC:01488,Simeprevir,CHEMBL501849,name,,,"Hepatitis C virus serine protease, NS3/NS4A","Hepatitis C virus serine protease, NS3/NS4A inhibitor"
+EC:01489,Simethicone,CHEMBL4297192,name,,,,Antifoaming agent
+EC:01490,Simvastatin,CHEMBL1064,name,HMGCR,,,HMG-CoA reductase inhibitor
+EC:01491,Sinecatechins,CHEMBL1201723,name,,,,Unknown
+EC:01492,Siponimod,CHEMBL2336071,name,S1PR1,,,Sphingosine 1-phosphate receptor Edg-1 agonist
+EC:01493,Sipuleucel-t,CHEMBL1237024,name,ACP3,,,Prostatic acid phosphatase binding agent
+EC:01494,Sirolimus,CHEMBL413,name,FKBP1A;MTOR,,,FK506-binding protein 1A inhibitor | [supplement] mTORC1 inhibition via FKBP1A complex (Every Cure drug_class: mTOR inhibitor)
+EC:01495,Sitagliptin,CHEMBL1422,name,DPP4,,,Dipeptidyl peptidase IV inhibitor
+EC:01496,Sodium benzoate,CHEMBL1356,name,,,,Unknown
+EC:01497,Sodium bicarbonate,CHEMBL1353,name,,,,
+EC:01498,Sodium chloride,CHEMBL1200574,name,,,,
+EC:01499,Sodium citrate,CHEMBL1355,name,,,,
+EC:01500,Sodium oxybate,CHEMBL1342,name,GABBR1;GABBR2,,,GABA-B receptor agonist
+EC:01501,Sodium phenylacetate,CHEMBL1200358,name,,,,Glutamine sequestering agent
+EC:01502,Sodium phenylbutyrate,CHEMBL1469,name,,,,Glutamine sequestering agent
+EC:01503,Sodium tetradecyl sulfate,CHEMBL1201345,name,,,,Unknown
+EC:01504,Sofosbuvir,CHEMBL1259059,name,,,RNA-directed RNA polymerase,RNA-directed RNA polymerase inhibitor
+EC:01505,Sofpironium,CHEMBL3707224,name,CHRM1;CHRM2;CHRM3;CHRM4;CHRM5,,,Muscarinic acetylcholine receptor inhibitor
+EC:01506,Solifenacin,CHEMBL1734,name,CHRM2;CHRM3,,,Muscarinic acetylcholine receptor M2 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:01507,Solriamfetol,CHEMBL4297620,name,,,,Unknown
+EC:01508,Somapacitan,CHEMBL3707290,name,GHR,,,Growth hormone receptor agonist
+EC:01509,Somatotropin,CHEMBL1201621,name,GHR,,,Growth hormone receptor agonist
+EC:01510,Somatrogon,CHEMBL4297830,name,GHR,,,Growth hormone receptor agonist
+EC:01511,Sonidegib,CHEMBL2105737,name,SMO,,,Smoothened homolog inhibitor
+EC:01512,Sorafenib,CHEMBL1336,name,BRAF;FLT1;FLT3;FLT4;KDR;KIT;PDGFRB;RAF1;RET,,,Platelet-derived growth factor receptor beta inhibitor | Serine/threonine-protein kinase B-raf inhibitor | Serine/threonine-protein kinase RAF inhibitor | Stem cell growth factor receptor inhibitor | Tyrosine-protein kinase receptor FLT3 inhibitor | Tyrosine-protein kinase receptor RET inhibitor | Vascular endothelial growth factor receptor inhibitor
+EC:01513,Sorbitol,CHEMBL1682,name,,,,
+EC:01514,Sotagliflozin,CHEMBL3039507,name,SLC5A1;SLC5A2,,,Sodium/glucose cotransporter 1 inhibitor | Sodium/glucose cotransporter 2 inhibitor
+EC:01515,Sotalol,CHEMBL471,name,ADRB1;ADRB2;KCNH2,,,Beta-1 adrenergic receptor antagonist | Beta-2 adrenergic receptor antagonist | HERG blocker
+EC:01516,Sotatercept,CHEMBL1743073,name,INHBA,,,Inhibin beta A chain inhibitor
+EC:01517,Sotorasib,CHEMBL4535757,name,KRAS,,,GTPase KRas inhibitor
+EC:01518,Sparsentan,CHEMBL539423,name,AGTR1;EDNRA,,,Endothelin receptor ET-A antagonist | Type-1 angiotensin II receptor antagonist
+EC:01519,Spesolimab,CHEMBL4297911,name,IL1RAP;IL1RL2,,,IL36 receptor antagonist
+EC:01520,Spinosad,CHEMBL4297065,name,,,Nicotinic acetylcholine receptor,Nicotinic acetylcholine receptor agonist
+EC:01521,Spiramycin,CHEMBL6195749,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01522,Spironolactone,CHEMBL1393,name,NR3C2,,,Mineralocorticoid receptor antagonist
+EC:01523,Stavudine,CHEMBL991,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:01524,Stiripentol,CHEMBL1983350,name,,,,Unknown
+EC:01525,Streptokinase,CHEMBL2108147,name,PLG,,,Plasminogen activator
+EC:01526,Streptomycin,CHEMBL372795,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01527,Streptozocin,CHEMBL1977579,name,,,,DNA inhibitor
+EC:01528,Strontium ranelate,CHEMBL2107175,name,,,,Unknown
+EC:01529,Strontium-89,CHEMBL2219640,synonym,,,,Unknown
+EC:01530,Succinylcholine,CHEMBL703,name,,CHRNA1;CHRNB1;CHRND;CHRNE;CHRNG,,Muscle-type nicotinic acetylcholine receptor agonist
+EC:01531,Sucralfate,CHEMBL6067980,name,PGA5,,,Glycoproteins cross-linking agent | Pepsin A inhibitor
+EC:01532,Sufentanil,CHEMBL658,name,OPRM1,,,Mu opioid receptor agonist
+EC:01533,Sulbactam,CHEMBL403,name,,,Beta-lactamase TEM,Bacterial beta-lactamase TEM inhibitor
+EC:01534,Sulconazole,CHEMBL1221,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:01535,Sulfacetamide,CHEMBL455,name,,,Dihydropteroate synthase,Bacterial dihydropteroate synthase inhibitor
+EC:01536,Sulfadiazine,CHEMBL439,name,,,Dihydropteroate synthase,Bacterial dihydropteroate synthase inhibitor
+EC:01537,Sulfamethoxazole,CHEMBL443,name,,,Dihydropteroate synthase,Bacterial dihydropteroate synthase inhibitor
+EC:01538,Sulfanilamide,CHEMBL21,name,,,Dihydropteroate synthase,Bacterial dihydropteroate synthase inhibitor
+EC:01539,Sulfasalazine,CHEMBL421,name,ALOX5;PTGS1;PTGS2,,,Arachidonate 5-lipoxygenase inhibitor | Cyclooxygenase inhibitor
+EC:01540,Sulindac,CHEMBL15770,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:01541,Sulopenem etzadroxil,CHEMBL4594246,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:01542,Sumatriptan,CHEMBL128,name,HTR1B;HTR1D,,,Serotonin 1b (5-HT1b) receptor agonist | Serotonin 1d (5-HT1d) receptor agonist
+EC:01543,Sunitinib,CHEMBL535,name,CSF1R;FLT1;FLT3;FLT4;KDR;KIT;PDGFRA;PDGFRB;RET,,,Macrophage colony stimulating factor receptor inhibitor | Platelet-derived growth factor receptor alpha inhibitor | Platelet-derived growth factor receptor beta inhibitor | Platelet-derived growth factor receptor inhibitor | Stem cell growth factor receptor inhibitor | Tyrosine-protein kinase receptor FLT3 inhibitor | Tyrosine-protein kinase receptor RET inhibitor | Vascular endothelial growth factor receptor 1 inhibitor | Vascular endothelial growth factor receptor 2 inhibitor | Vascular endothelial growth factor receptor 3 inhibitor | Vascular endothelial growth factor receptor inhibitor
+EC:01544,Sunvozertinib,CHEMBL5314564,chembl_search,,,,
+EC:01545,Suramin,CHEMBL265502,name,FGF1,,,Acidic fibroblast growth factor inhibitor
+EC:01546,Sutimlimab,CHEMBL4297832,name,C1S,,,Complement C1s inhibitor
+EC:01547,Suvorexant,CHEMBL1083659,name,HCRTR1;HCRTR2,,,Orexin receptor antagonist
+EC:01548,Suzetrigine,CHEMBL5314487,chembl_search,,,,
+EC:01549,Tacrolimus,CHEMBL269732,name,FKBP1A,,,FK506-binding protein 1A inhibitor
+EC:01550,Tadalafil,CHEMBL779,name,PDE5A,,,Phosphodiesterase 5A inhibitor
+EC:01551,Tafamidis,CHEMBL2103837,name,TTR,,,Transthyretin stabiliser
+EC:01552,Tafasitamab,CHEMBL4298047,name,CD19,,,B-lymphocyte antigen CD19 binding agent
+EC:01553,Tafenoquine,CHEMBL298470,name,,,,Unknown
+EC:01554,Tafluprost,CHEMBL1963683,name,PTGFR,,,Prostanoid FP receptor agonist
+EC:01555,Tagraxofusp,CHEMBL4297573,name,EEF2;IL3RA,,,Elongation factor 2 inhibitor | Interleukin-3 receptor subunit alpha binding agent
+EC:01556,Talazoparib,CHEMBL3137320,name,PARP1;PARP2,,,Poly [ADP-ribose] polymerase 2 inhibitor | Poly [ADP-ribose] polymerase-1 inhibitor
+EC:01557,Taletrectinib,CHEMBL4650989,name,NTRK1;NTRK2;NTRK3;ROS1,,,Neurotrophic tyrosine kinase receptor inhibitor | Proto-oncogene tyrosine-protein kinase ROS inhibitor
+EC:01558,Taliglucerase alfa,CHEMBL1964120,name,,,,Glucocerebroside hydrolytic enzyme
+EC:01559,Talimogene laherparepvec,CHEMBL2108727,name,,,,Melanoma cell disrupting agent
+EC:01560,Talquetamab,CHEMBL4594503,name,CD3D;CD3E;CD3G;GPRC5D,,,G-protein coupled receptor family C group 5 member D binding agent | T cell surface glycoprotein CD3 binding agent
+EC:01561,Tamoxifen,CHEMBL83,name,ESR1,,,Estrogen receptor alpha modulator
+EC:01562,Tamsulosin,CHEMBL836,name,ADRA1A;ADRA1B;ADRA1D,,,Adrenergic receptor alpha-1 antagonist
+EC:01563,Tapentadol,CHEMBL1201776,name,OPRM1;SLC6A2,,,Mu opioid receptor agonist | Norepinephrine transporter inhibitor
+EC:01564,Tapinarof,CHEMBL259571,name,AHR,,,Aryl hydrocarbon receptor agonist
+EC:01565,Tarlatamab,CHEMBL5095292,name,CD3D;CD3E;CD3G;DLL3,,,Delta-like protein 3 binding agent | T cell surface glycoprotein CD3 binding agent
+EC:01566,Tasimelteon,CHEMBL2103822,name,MTNR1A;MTNR1B,,,Melatonin receptor agonist
+EC:01567,Taurolidine,CHEMBL2105420,name,,,Cell wall,Cell wall disrupting agent
+EC:01568,Tavaborole,CHEMBL443052,name,,,Leucine-tRNA ligase,Leucine-tRNA ligase inhibitor
+EC:01569,Tazarotene,CHEMBL1657,name,RARA;RARB;RARG,,,Retinoic acid receptor agonist
+EC:01570,Tazemetostat,CHEMBL3414621,name,EZH2,,,Histone-lysine N-methyltransferase EZH2 inhibitor
+EC:01571,Tazobactam,CHEMBL404,name,,,Beta-lactamase TEM,Bacterial beta-lactamase TEM inhibitor
+EC:01572,Tebentafusp,CHEMBL4297990,name,PMEL,,,Melanocyte protein PMEL binding agent
+EC:01573,Teclistamab,CHEMBL4594505,name,CD3D;CD3E;CD3G;TNFRSF17,,,T cell surface glycoprotein CD3 binding agent | Tumor necrosis factor receptor superfamily member 17 binding agent
+EC:01574,Tecovirimat,CHEMBL1257073,name,,,Envelope phospholipase OPG057,Envelope phospholipase OPG057 inhibitor
+EC:01575,Tedizolid,CHEMBL1257051,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01576,Teduglutide,CHEMBL2104987,name,GLP2R,,,Glucagon-like peptide 2 receptor agonist
+EC:01577,Teicoplanin,CHEMBL4297166,name,,,Peptidoglycan,Peptidoglycan disrupting agent
+EC:01578,Telavancin,CHEMBL507870,name,,,Cell outer membrane,Cell outer membrane inhibitor
+EC:01579,Telisotuzumab vedotin,CHEMBL3990032,name,MET,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Hepatocyte growth factor receptor binding agent | Tubulin inhibitor
+EC:01580,Telmisartan,CHEMBL1017,name,AGTR1,,,Type-1 angiotensin II receptor antagonist
+EC:01581,Telotristat ethyl,CHEMBL2105695,name,TPH1;TPH2,,,Tryptophan 5-hydroxylase inhibitor
+EC:01582,Temazepam,CHEMBL967,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01583,Temocillin,CHEMBL1276310,name,,,Bacterial penicillin-binding protein,Bacterial penicillin-binding protein inhibitor
+EC:01584,Temoporfin,CHEMBL500576,name,,,,Photosensitizer
+EC:01585,Temozolomide,CHEMBL810,name,,,,DNA inhibitor
+EC:01586,Temsirolimus,CHEMBL1201182,name,FKBP1A;MTOR,,,FK506-binding protein 1A inhibitor | [supplement] mTORC1 inhibition via FKBP1A complex (Every Cure drug_class: mTOR inhibitor)
+EC:01587,Tenapanor,CHEMBL3304485,name,SLC9A3,,,Sodium/hydrogen exchanger 3 inhibitor
+EC:01588,Tenecteplase,CHEMBL2108791,name,PLAT,,,Tissue-type plasminogen activator exogenous protein
+EC:01589,Teniposide,CHEMBL452231,name,TOP2A;TOP2B,,,DNA topoisomerase II inhibitor
+EC:01590,Tenofovir alafenamide,CHEMBL2107825,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:01591,Tenofovir disoproxil,CHEMBL1538,name,,,DNA polymerase/reverse transcriptase;Human immunodeficiency virus type 1 reverse transcriptase,DNA polymerase/reverse transcriptase inhibitor | Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:01592,Tenoxicam,CHEMBL302795,chembl_search,,,,
+EC:01593,Teplizumab,CHEMBL1743078,name,CD3E,,,T-cell surface glycoprotein CD3 epsilon chain other
+EC:01594,Tepotinib,CHEMBL3402762,name,MET,,,Hepatocyte growth factor receptor inhibitor
+EC:01595,Teprotumumab,CHEMBL1743079,name,IGF1R,,,Insulin-like growth factor I receptor antagonist
+EC:01596,Terazosin,CHEMBL611,name,ADRA1A;ADRA1B;ADRA1D,,,Adrenergic receptor alpha-1 antagonist
+EC:01597,Terbinafine,CHEMBL822,name,,,Squalene monooxygenase,Squalene monooxygenase inhibitor
+EC:01598,Terbutaline,CHEMBL1760,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:01599,Terconazole,CHEMBL1714574,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:01600,Teriflunomide,CHEMBL973,name,DHODH,,,Dihydroorotate dehydrogenase inhibitor
+EC:01601,Teriparatide,CHEMBL525610,name,PTH1R,,,Parathyroid hormone receptor agonist
+EC:01602,Terlipressin,CHEMBL2135460,name,AVPR1A;AVPR1B;AVPR2,,,Vasopressin V1 receptor binding agent | Vasopressin V2 receptor binding agent
+EC:01603,Tesamorelin,CHEMBL1237026,name,GHRHR,,,Growth hormone-releasing hormone receptor agonist
+EC:01604,Testosterone,CHEMBL386630,name,AR,,,Androgen Receptor agonist
+EC:01605,Tetrabenazine,CHEMBL117785,name,SLC18A2,,,Synaptic vesicular amine transporter inhibitor
+EC:01606,Tetracaine,CHEMBL698,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01607,Tetracycline,CHEMBL1440,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01608,Tetryzoline,CHEMBL1266,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha agonist
+EC:01609,Tezacaftor,CHEMBL3544914,name,CFTR,,,Cystic fibrosis transmembrane conductance regulator positive modulator
+EC:01610,Tezepelumab,CHEMBL3707229,name,TSLP,,,Thymic stromal lymphopoietin inhibitor
+EC:01611,Thalidomide,CHEMBL468,name,CRBN;CUL4A;DDB1;RBX1,,,CRL4(CRBN) E3 ubiquitin ligase inhibitor
+EC:01612,Theophylline,CHEMBL190,name,ADORA1;ADORA2A;ADORA2B;ADORA3;PDE3A;PDE3B;PDE4A;PDE4B;PDE4C;PDE4D,,,Adenosine receptor antagonist | Phosphodiesterase 3 inhibitor | Phosphodiesterase 4 inhibitor
+EC:01613,Thiamine,CHEMBL1547,name,,,,Supplement
+EC:01614,Thiopental,CHEMBL441,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01615,Thioridazine,CHEMBL479,name,DRD2;DRD3;DRD4;HTR2A;HTR2C,,,D2-like dopamine receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:01616,Thiotepa,CHEMBL671,name,,,,DNA inhibitor
+EC:01617,Thiothixene,CHEMBL1201,name,DRD2;HTR2A,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist
+EC:01618,Thonzylamine,CHEMBL1623738,chembl_search,,,,
+EC:01619,Thrombin,CHEMBL2108110,name,,,,
+EC:01620,Thymoglobulin,,none,,,,
+EC:01621,Thyrotropin alfa,CHEMBL1201533,name,TSHR,,,Thyroid stimulating hormone receptor agonist
+EC:01622,Tiagabine,CHEMBL1027,name,SLC6A1,,,GABA transporter 1 inhibitor
+EC:01623,Tiaprofenic acid,CHEMBL365795,name,,,,
+EC:01624,Tibolone,CHEMBL2103774,name,,,,
+EC:01625,Ticagrelor,CHEMBL398435,name,P2RY12,,,Purinergic receptor P2Y12 negative allosteric modulator
+EC:01626,Ticlopidine,CHEMBL833,name,P2RY12,,,Purinergic receptor P2Y12 antagonist
+EC:01627,Tigecycline,CHEMBL376140,name,,,Bacterial 70S ribosome,Bacterial 70S ribosome inhibitor
+EC:01628,Tildrakizumab,CHEMBL2108681,name,IL12B;IL23A,,,Interleukin-23 inhibitor
+EC:01629,Timolol,CHEMBL499,name,ADRB1;ADRB2,,,Beta-1 adrenergic receptor antagonist | Beta-2 adrenergic receptor antagonist
+EC:01630,Tinidazole,CHEMBL1220,name,,,DNA,DNA disrupting agent
+EC:01631,Tinzaparin,CHEMBL1201414,synonym,SERPINC1,,,Antithrombin-III activator
+EC:01632,Tioconazole,CHEMBL1200438,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:01633,Tioguanine,CHEMBL727,name,IMPDH1;IMPDH2,,,DNA inhibitor | Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor
+EC:01634,Tiopronin,CHEMBL1314,name,,,,Reducing agent
+EC:01635,Tiotropium,CHEMBL1900528,name,CHRM3,,,Muscarinic acetylcholine receptor M3 antagonist
+EC:01636,Tipranavir,CHEMBL222559,name,,,Human immunodeficiency virus type 1 protease,Human immunodeficiency virus type 1 protease inhibitor
+EC:01637,Tirbanibulin,CHEMBL571546,name,SRC,,,Tyrosine-protein kinase SRC inhibitor
+EC:01638,Tirofiban,CHEMBL916,name,ITGA2B;ITGB3,,,Integrin alpha-IIb/beta-3 inhibitor
+EC:01639,Tirzepatide,CHEMBL4297839,name,GIPR;GLP1R,,,Gastric inhibitory polypeptide receptor agonist | Glucagon-like peptide 1 receptor agonist
+EC:01640,Tisagenlecleucel,CHEMBL3301574,name,CD19,,,B-lymphocyte antigen CD19 binding agent
+EC:01641,Tislelizumab,CHEMBL4297840,name,PDCD1,,,Programmed cell death protein 1 inhibitor
+EC:01642,Tisotumab vedotin,CHEMBL4297841,name,F3,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Coagulation factor III binding agent | Tubulin inhibitor
+EC:01643,Tivozanib,CHEMBL1289494,name,FLT1;FLT4;KDR;KIT;PDGFRB,,,Platelet-derived growth factor receptor beta inhibitor | Stem cell growth factor receptor inhibitor | Vascular endothelial growth factor receptor inhibitor
+EC:01644,Tizanidine,CHEMBL1079,name,ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha-2 agonist
+EC:01645,Tobramycin,CHEMBL1747,name,,,70S ribosome,70S ribosome inhibitor
+EC:01646,Tocilizumab,CHEMBL1237022,name,IL6R,,,Interleukin-6 receptor alpha subunit inhibitor
+EC:01647,Tofacitinib,CHEMBL221959,name,JAK1;JAK2;JAK3;TYK2,,,Janus Kinase (JAK) inhibitor
+EC:01648,Tofersen,CHEMBL3833346,name,,,,SOD1 mRNA antisense inhibitor
+EC:01649,Tolbutamide,CHEMBL782,name,ABCC8;KCNJ11,,,"Sulfonylurea receptor 1, Kir6.2 blocker"
+EC:01650,Tolcapone,CHEMBL1324,name,COMT,,,Catechol O-methyltransferase inhibitor
+EC:01651,Tolfenamic acid,CHEMBL121626,chembl_search,,,,
+EC:01652,Tolmetin,CHEMBL1020,name,PTGS1;PTGS2,,,Cyclooxygenase inhibitor
+EC:01653,Tolnaftate,CHEMBL83668,chembl_search,,,,
+EC:01654,Tolterodine,CHEMBL1382,name,CHRM2;CHRM3,,,Muscarinic acetylcholine receptor M2 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:01655,Tolvaptan,CHEMBL344159,name,AVPR2,,,Vasopressin V2 receptor antagonist
+EC:01656,Topiramate,CHEMBL220492,name,CA2;CA4;SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ;GRIA1;GRIA2;GRIA3;GRIA4;GRIK1;GRIK2;GRIK3;GRIK4;GRIK5,,Carbonic anhydrase II inhibitor | Carbonic anhydrase IV inhibitor | GABA-A receptor; anion channel positive modulator | Glutamate receptor ionotropic AMPA antagonist | Glutamate receptor ionotropic kainate antagonist | Sodium channel alpha subunit blocker
+EC:01657,Topotecan,CHEMBL84,name,TOP1,,,DNA topoisomerase I inhibitor
+EC:01658,Toremifene,CHEMBL1655,name,ESR1;ESR2,,,Estrogen receptor modulator
+EC:01659,Toripalimab,CHEMBL4297843,name,PDCD1,,,Programmed cell death protein 1 antagonist
+EC:01660,Torsemide,CHEMBL1148,name,SLC12A1,,,Sodium-(potassium)-chloride cotransporter 2 inhibitor
+EC:01661,Tovorafenib,CHEMBL3348923,name,ARAF;BRAF;RAF1,,,RAF serine/threonine protein kinase inhibitor
+EC:01662,Trabectedin,CHEMBL450449,name,,,,DNA inhibitor
+EC:01663,Tralokinumab,CHEMBL1743081,name,IL13,,,Interleukin-13 inhibitor
+EC:01664,Tramadol,CHEMBL1237044,name,OPRM1,,,Mu opioid receptor agonist
+EC:01665,Trametinib,CHEMBL2103875,name,MAP2K1;MAP2K2,,,Dual specificity mitogen-activated protein kinase kinase 1 inhibitor | Dual specificity mitogen-activated protein kinase kinase 2 inhibitor | Dual specificity mitogen-activated protein kinase kinase; MEK1/2 inhibitor
+EC:01666,Trandolapril,CHEMBL1519,name,ACE,,,Angiotensin-converting enzyme inhibitor
+EC:01667,Tranexamic acid,CHEMBL877,name,PLG,,,Plasminogen inhibitor
+EC:01668,Tranylcypromine,CHEMBL3989843,name,MAOA;MAOB,,,Monoamine oxidase inhibitor
+EC:01669,Trastuzumab,CHEMBL1201585,name,ERBB2,,,Receptor protein-tyrosine kinase erbB-2 inhibitor
+EC:01670,Trastuzumab deruxtecan,CHEMBL4297844,name,ERBB2;TOP1,,,DNA topoisomerase I inhibitor | Receptor protein-tyrosine kinase erbB-2 binding agent
+EC:01671,Trastuzumab emtansine,CHEMBL1743082,name,ERBB2,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Receptor protein-tyrosine kinase erbB-2 binding agent | Tubulin inhibitor
+EC:01672,Travoprost,CHEMBL1200799,name,PTGFR,,,Prostanoid FP receptor agonist
+EC:01673,Trazodone,CHEMBL621,name,HTR2A;HTR2C;SLC6A4,,,Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist | Serotonin transporter inhibitor
+EC:01674,Tremelimumab,CHEMBL2108658,name,CTLA4,,,Cytotoxic T-lymphocyte protein 4 inhibitor
+EC:01675,Treosulfan,CHEMBL455186,name,,,,DNA cross-linking agent
+EC:01676,Treprostinil,CHEMBL1237119,name,PTGIR,,,Prostanoid IP receptor agonist
+EC:01677,Tretinoin,CHEMBL38,name,RARA;RARB;RARG,,,Retinoic acid receptor agonist
+EC:01678,Triamcinolone,CHEMBL1451,name,NR3C1,,,Glucocorticoid receptor agonist
+EC:01679,Triamterene,CHEMBL585,name,SCNN1A;SCNN1B;SCNN1G,,,"Amiloride-sensitive sodium channel, ENaC blocker"
+EC:01680,Triazolam,CHEMBL646,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01681,Triclabendazole,CHEMBL1086440,name,,,,Unknown
+EC:01682,Trientine,CHEMBL609,name,,,Copper,Copper chelating agent
+EC:01683,Trifarotene,CHEMBL3707313,name,RARG,,,Retinoic acid receptor gamma agonist
+EC:01684,Trifluoperazine,CHEMBL422,name,DRD2;DRD3;DRD4;HTR2A;HTR2C,,,D2-like dopamine receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:01685,Trifluridine,CHEMBL1129,name,,,DNA,DNA inhibitor
+EC:01686,Triheptanoin,CHEMBL4297585,name,,,,Supplement
+EC:01687,Trihexyphenidyl,CHEMBL1490,name,CHRM1,,,Muscarinic acetylcholine receptor M1 antagonist
+EC:01688,Trilaciclib,CHEMBL3894860,name,CDK4;CDK6,,,Cyclin-dependent kinase 4 inhibitor | Cyclin-dependent kinase 6 inhibitor
+EC:01689,Trimebutine,CHEMBL190044,chembl_search,,,,
+EC:01690,Trimeprazine,CHEMBL829,name,HRH1,,,Histamine H1 receptor antagonist
+EC:01691,Trimethobenzamide,CHEMBL1201256,name,,,,Unknown
+EC:01692,Trimethoprim,CHEMBL22,name,,,Dihydrofolate reductase,Bacterial dihydrofolate reductase inhibitor
+EC:01693,Trimipramine,CHEMBL644,name,ADRA1A;ADRA1B;ADRA1D;DRD2;HRH1;HTR2A;HTR2C;SLC6A2,,,Adrenergic receptor alpha-1 antagonist | Dopamine D2 receptor antagonist | Histamine H1 receptor antagonist | Norepinephrine transporter inhibitor | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:01694,Triprolidine,CHEMBL855,name,HRH1,,,Histamine H1 receptor antagonist
+EC:01695,Triptorelin,CHEMBL1201334,name,GNRHR,,,Gonadotropin-releasing hormone receptor agonist
+EC:01696,Trofinetide,CHEMBL197084,name,,,,Unknown
+EC:01697,Trolamine salicylate,CHEMBL2107288,chembl_search,,,,
+EC:01698,Tromethamine,CHEMBL1200391,name,,,,Unknown
+EC:01699,Tropicamide,CHEMBL1200604,name,CHRM3,,,Muscarinic acetylcholine receptor M3 antagonist
+EC:01700,Trospium,CHEMBL1888176,name,CHRM2;CHRM3,,,Muscarinic acetylcholine receptor M2 antagonist | Muscarinic acetylcholine receptor M3 antagonist
+EC:01701,Tryptophan,CHEMBL54976,name,,,,
+EC:01702,Tucatinib,CHEMBL3989868,name,ERBB2,,,Receptor protein-tyrosine kinase erbB-2 inhibitor
+EC:01703,Ublituximab,CHEMBL2108354,name,MS4A1,,,B-lymphocyte antigen CD20 binding agent
+EC:01704,Ubrogepant,CHEMBL2364638,name,CALCRL,,,Calcitonin gene-related peptide type 1 receptor antagonist
+EC:01705,Ulipristal,CHEMBL2103846,name,PGR,,,Progesterone receptor modulator
+EC:01706,Umeclidinium,CHEMBL1187833,name,CHRM3,,,Muscarinic acetylcholine receptor M3 antagonist
+EC:01707,Undecylenic acid,CHEMBL1276010,chembl_search,,,,
+EC:01708,Upadacitinib,CHEMBL3622821,name,JAK1;JAK2;JAK3;TYK2,,,Tyrosine-protein kinase JAK1 inhibitor | Tyrosine-protein kinase JAK2 inhibitor | Tyrosine-protein kinase JAK3 inhibitor | Tyrosine-protein kinase TYK2 inhibitor
+EC:01709,Uridine triacetate,CHEMBL2107381,name,,,,Unknown
+EC:01710,Urokinase,CHEMBL1201420,name,PLAU,,,Urokinase-type plasminogen activator exogenous protein
+EC:01711,Ursodeoxycholic acid,CHEMBL1551;CHEMBL272427,name,NR1H4,,,Bile acid receptor FXR agonist | Unknown
+EC:01712,Ustekinumab,CHEMBL1201835,name,IL12A;IL12B;IL23A,,,Interleukin-12 inhibitor | Interleukin-23 inhibitor
+EC:01713,Vadadustat,CHEMBL3646221,name,EGLN1;EGLN2;EGLN3,,,Egl nine homolog 1 inhibitor | Egl nine homolog 3 inhibitor | Hypoxia-inducible factor prolyl hydroxylase 1 inhibitor
+EC:01714,Valbenazine,CHEMBL2364639,name,SLC18A2,,,Synaptic vesicular amine transporter inhibitor
+EC:01715,Valganciclovir,CHEMBL1201314,name,,,DNA polymerase catalytic subunit,Human herpesvirus 1 DNA polymerase inhibitor
+EC:01716,Valoctocogene roxaparvovec,CHEMBL4297579,name,F9,,,Coagulation factor IX exogenous protein
+EC:01717,Valproic acid,CHEMBL109,name,ALDH5A1,,,Succinate semialdehyde dehydrogenase inhibitor
+EC:01718,Valrubicin,CHEMBL1096885,name,TOP2A,,,DNA inhibitor | DNA topoisomerase II alpha inhibitor
+EC:01719,Valsartan,CHEMBL1069,name,AGTR1,,,Type-1 angiotensin II receptor antagonist
+EC:01720,Vamorolone,CHEMBL2348780,name,NR3C1;NR3C2,,,Glucocorticoid receptor agonist | Mineralocorticoid receptor antagonist
+EC:01721,Vancomycin,CHEMBL262777,name,,,Peptidoglycan,Peptidoglycan inhibitor
+EC:01722,Vandetanib,CHEMBL24828,name,EGFR;EPHA1;EPHA10;EPHA2;EPHA3;EPHA4;EPHA5;EPHA6;EPHA7;EPHA8;EPHB1;EPHB2;EPHB3;EPHB4;EPHB6;ERBB2;ERBB3;ERBB4;FLT1;FLT4;KDR;PTK6;RET;SRC;TEK,,,Ephrin receptor inhibitor | Epidermal growth factor receptor inhibitor | Tyrosine-protein kinase BRK inhibitor | Tyrosine-protein kinase SRC inhibitor | Tyrosine-protein kinase TIE-2 inhibitor | Tyrosine-protein kinase receptor RET inhibitor | Vascular endothelial growth factor receptor inhibitor
+EC:01723,Vanzacaftor,CHEMBL5314934,name,CFTR,,,Cystic fibrosis transmembrane conductance regulator positive modulator
+EC:01724,Vardenafil,CHEMBL1520,name,PDE5A,,,Phosphodiesterase 5A inhibitor
+EC:01725,Varenicline,CHEMBL1076903,name,CHRNA4;CHRNB2,,,Neuronal acetylcholine receptor; alpha4/beta2 agonist | Neuronal acetylcholine receptor; alpha4/beta2 partial agonist
+EC:01726,Vasopressin,CHEMBL373742,name,AVPR1A;AVPR1B;AVPR2,,,Vasopressin receptor agonist
+EC:01727,Vecuronium,CHEMBL1201219,name,,CHRNA1;CHRNB1;CHRND;CHRNE;CHRNG,,Muscle-type nicotinic acetylcholine receptor antagonist
+EC:01728,Vedolizumab,CHEMBL1743087,name,ITGA4;ITGB7,,,Integrin alpha-4/beta-7 inhibitor
+EC:01729,Velaglucerase alfa,CHEMBL1201865,name,,,,Glucocerebroside hydrolytic enzyme
+EC:01730,Velmanase alfa,CHEMBL4298010,name,,,,High mannose oligosaccharides hydrolytic enzyme
+EC:01731,Vemurafenib,CHEMBL1229517,name,BRAF,,,Serine/threonine-protein kinase B-raf inhibitor
+EC:01732,Venetoclax,CHEMBL3137309,name,BCL2,,,Apoptosis regulator Bcl-2 inhibitor
+EC:01733,Venlafaxine,CHEMBL637,name,SLC6A2;SLC6A4,,,Norepinephrine transporter inhibitor | Serotonin transporter inhibitor | Unknown
+EC:01734,Verapamil,CHEMBL6966,name,CACNA1C;CACNA1D;CACNA1F;CACNA1S,,,Voltage-gated L-type calcium channel blocker
+EC:01735,Vericiguat,CHEMBL4066936,name,,GUCY1A1;GUCY1A2;GUCY1B1;GUCY1B2,,Soluble guanylate cyclase activator
+EC:01736,Vernakalant,CHEMBL2111112,name,KCNA5;KCND3;KCNH2;KCNJ3;KCNJ5;SCN5A,,,HERG blocker | Kir3.1/Kir3.4 blocker | Sodium channel protein type V alpha subunit blocker | Voltage-gated potassium channel subunit Kv1.5 blocker | Voltage-gated potassium channel subunit Kv4.3 blocker
+EC:01737,Verteporfin,CHEMBL5314346,name,,,,DNA inhibitor
+EC:01738,Vestronidase alfa,CHEMBL3707382,name,,,,Glycosaminoglycans hydrolytic enzyme
+EC:01739,Vibegron,CHEMBL2107826,name,ADRB3,,,Beta-3 adrenergic receptor agonist
+EC:01740,Vigabatrin,CHEMBL89598,name,ABAT,,,Gamma-amino-N-butyrate transaminase inhibitor
+EC:01741,Vilazodone,CHEMBL439849,name,HTR1A;SLC6A4,,,Serotonin 1a (5-HT1a) receptor partial agonist | Serotonin transporter inhibitor
+EC:01742,Vildagliptin,CHEMBL142703,name,DPP4,,,Dipeptidyl peptidase IV inhibitor
+EC:01743,Vilobelimab,CHEMBL2109636,name,C5,,,Complement C5 inhibitor
+EC:01744,Viloxazine,CHEMBL306700,name,SLC6A2,,,Norepinephrine transporter inhibitor
+EC:01745,Viltolarsen,CHEMBL4298062,name,,,,Dystrophin pre-mRNA positive modulator
+EC:01746,Vimseltinib,CHEMBL5095202,chembl_search,,,,
+EC:01747,Vinblastine,CHEMBL159,name,,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor
+EC:01748,Vincristine,CHEMBL90555,name,,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor
+EC:01749,Vindesine,CHEMBL238071,name,,,,
+EC:01750,Vinorelbine,CHEMBL553025,name,,TUBA1A;TUBA1B;TUBA1C;TUBA3C;TUBA3E;TUBA4A;TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,,Tubulin inhibitor
+EC:01751,Vismodegib,CHEMBL473417,name,SMO,,,Smoothened homolog inhibitor
+EC:01752,Voclosporin,CHEMBL5314379,name,PPP3CA,,,"Serine/threonine protein phosphatase 2B catalytic subunit, alpha isoform inhibitor"
+EC:01753,Volanesorsen,CHEMBL3544994,name,,,,Apolipoprotein C-III mRNA 3'UTR antisense inhibitor
+EC:01754,Von willebrand factor,CHEMBL4298126,name,VWF,,,von Willebrand factor exogenous protein
+EC:01755,Vonoprazan,CHEMBL2079130,name,ATP4A;ATP4B,,,Potassium-transporting ATPase inhibitor
+EC:01756,Vorapaxar,CHEMBL493982,name,F2R,,,Proteinase-activated receptor 1 antagonist
+EC:01757,Vorasidenib,CHEMBL4279047,name,IDH1;IDH2,,,"IDH1/IDH2 inhibitor | Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor | Isocitrate dehydrogenase [NADP], mitochondrial inhibitor"
+EC:01758,Voretigene neparvovec,CHEMBL3707275,name,RPE65,,,Retinoid isomerohydrolase exogenous gene
+EC:01759,Voriconazole,CHEMBL638,name,,,Lanosterol 14-alpha demethylase,Cytochrome P450 51 inhibitor
+EC:01760,Vorinostat,CHEMBL98,name,HDAC1;HDAC2;HDAC3;HDAC6,,,Histone deacetylase 1 inhibitor | Histone deacetylase 2 inhibitor | Histone deacetylase 3 inhibitor | Histone deacetylase 6 inhibitor
+EC:01761,Vortioxetine,CHEMBL2104993,name,HTR1A;HTR3A;SLC6A4,,,Serotonin 1a (5-HT1a) receptor agonist | Serotonin 3a (5-HT3a) receptor antagonist | Serotonin transporter inhibitor
+EC:01762,Vosoritide,CHEMBL3707276,name,NPR2,,,Atrial natriuretic peptide receptor B binding agent
+EC:01763,Vutrisiran,CHEMBL4594511,name,,,,Transthyretin mRNA rnai inhibitor
+EC:01764,Warfarin,CHEMBL1464,name,VKORC1,,,Vitamin k epoxide reductase complex subunit 1 isoform 1 inhibitor
+EC:01765,Xanomeline,CHEMBL21536,name,CHRM1;CHRM4,,,Muscarinic acetylcholine receptor M1 agonist | Muscarinic acetylcholine receptor M4 agonist
+EC:01766,Xipamide,CHEMBL517199,chembl_search,,,,
+EC:01767,Xylometazoline,CHEMBL312448,name,ADRA1A;ADRA1B;ADRA1D;ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha agonist
+EC:01768,Zafirlukast,CHEMBL603,name,CYSLTR1,,,Cysteinyl leukotriene receptor 1 antagonist
+EC:01769,Zaleplon,CHEMBL1521,name,GABRA1;GABRB1;GABRG2,,,GABA A receptor alpha-1/beta-1/gamma-2 positive allosteric modulator
+EC:01770,Zanamivir,CHEMBL222813,name,,,Neuraminidase,Neuraminidase inhibitor
+EC:01771,Zanidatamab,CHEMBL4650256,name,ERBB2,,,Receptor protein-tyrosine kinase erbB-2 inhibitor
+EC:01772,Zanubrutinib,CHEMBL3936761,name,BTK,,,Tyrosine-protein kinase BTK inhibitor
+EC:01773,Zavegepant,CHEMBL2397415,name,CALCRL;RAMP1,,,"Calcitonin gene-related peptide type 1 receptor antagonist | Calcitonin-gene-related peptide receptor, CALCRL/RAMP1 antagonist"
+EC:01774,Zenocutuzumab,CHEMBL4298025,name,ERBB2;ERBB3,,,ErbB-2/ErbB-3 heterodimer inhibitor
+EC:01775,Ziconotide,CHEMBL4594214,name,CACNA1B,,,Voltage-gated N-type calcium channel alpha-1B subunit blocker
+EC:01776,Zidovudine,CHEMBL129,name,,,Human immunodeficiency virus type 1 reverse transcriptase,Human immunodeficiency virus type 1 reverse transcriptase inhibitor
+EC:01777,Zileuton,CHEMBL93,name,ALOX5,,,Arachidonate 5-lipoxygenase inhibitor
+EC:01778,Zilucoplan,CHEMBL4298207,name,C5,,,Complement C5 inhibitor
+EC:01779,Zinc acetate,CHEMBL1200928,name,,,,Blocks absorption of copper and induces the production of the copper-binding protein metallothionein. | Skin protectant
+EC:01780,Zinc oxide,CHEMBL3988900,name,,,,Sunscreen/skin protectant
+EC:01781,Ziprasidone,CHEMBL708,name,DRD2;HTR2A;HTR2C,,,Dopamine D2 receptor antagonist | Serotonin 2a (5-HT2a) receptor antagonist | Serotonin 2c (5-HT2c) receptor antagonist
+EC:01782,Zolbetuximab,CHEMBL2109427,name,CLDN18,,,Claudin-18 binding agent
+EC:01783,Zoledronic acid,CHEMBL924,name,FDPS,,,Farnesyl diphosphate synthase inhibitor
+EC:01784,Zolmitriptan,CHEMBL1185,name,HTR1B;HTR1D,,,Serotonin 1b (5-HT1b) receptor agonist | Serotonin 1d (5-HT1d) receptor agonist
+EC:01785,Zolpidem,CHEMBL911,name,GABRA1;GABRB1;GABRG2,,,GABA A receptor alpha-1/beta-1/gamma-2 positive allosteric modulator
+EC:01786,Zongertinib,CHEMBL5314498,chembl_search,,,,
+EC:01787,Zonisamide,CHEMBL750,name,SCN10A;SCN11A;SCN1A;SCN2A;SCN3A;SCN4A;SCN5A;SCN7A;SCN8A;SCN9A,,,Sodium channel alpha subunit blocker
+EC:01788,Zopapogene imadenovec,CHEMBL6068194,chembl_search,,,,
+EC:01789,Zopiclone,CHEMBL135400,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3,,GABA-A receptor; agonist GABA site positive allosteric modulator
+EC:01790,Zuclopenthixol,CHEMBL53904,chembl_search,,,,
+EC:01791,Zuranolone,CHEMBL4105630,name,,GABRA1;GABRA2;GABRA3;GABRA4;GABRA5;GABRA6;GABRB1;GABRB2;GABRB3;GABRD;GABRE;GABRG1;GABRG2;GABRG3;GABRP;GABRQ,,GABA-A receptor; anion channel positive allosteric modulator
+EC:01792,Nesiritide,CHEMBL1201668,name,NPR1,,,Atrial natriuretic peptide receptor A agonist
+EC:01793,Lasofoxifene,CHEMBL328190,name,ESR1;ESR2,,,Estrogen receptor modulator
+EC:01794,Ripasudil,CHEMBL3426621,name,ROCK1;ROCK2,,,Rho-associated protein kinase inhibitor
+EC:01795,Lafutidine,CHEMBL1742461,name,HRH2,,,Histamine H2 receptor antagonist
+EC:01796,Rebamipide,CHEMBL1697771,chembl_search,,,,
+EC:01797,Levosimendan,CHEMBL2051955,name,PDE3A;PDE3B;TNNC1;TNNI3;TNNT2,,,"Phosphodiesterase 3 inhibitor | Troponin, cardiac muscle positive modulator"
+EC:01798,Vilanterol,CHEMBL1198857,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:01799,Tabelecleucel,CHEMBL3990008,name,,,,The T-cell receptor recognises an EBV peptide in complex with a specific HLA molecule on the surface of target cells to exert cytotoxic activity
+EC:01800,Monteplase,CHEMBL2108426,name,PLAT,,,Tissue-type plasminogen activator exogenous protein
+EC:01801,Cedazuridine,CHEMBL3237547,name,CDA,,,Cytidine deaminase inhibitor
+EC:01802,Anamorelin,CHEMBL2110579,name,GHSR,,,Ghrelin receptor agonist
+EC:01803,Difamilast,CHEMBL3989968,name,PDE4A;PDE4B;PDE4C;PDE4D,,,Phosphodiesterase 4 inhibitor
+EC:01804,Dydrogesterone,CHEMBL1200853,name,PGR,,,Progesterone receptor agonist
+EC:01805,Clenbuterol,CHEMBL49080,name,ADRB2,,,Beta-2 adrenergic receptor agonist
+EC:01806,Taurine,CHEMBL239243,chembl_search,,,,
+EC:01807,Epigallocatechin gallate,CHEMBL297453,chembl_search,,,,
+EC:01808,Elamipretide,CHEMBL3833370,chembl_search,,,,
+EC:01809,Anethole trithione,CHEMBL178862,chembl_search,,,,
+EC:01810,Nimorazole,CHEMBL435966,chembl_search,,,,
+EC:01811,Nandrolone decanoate,CHEMBL1200946,name,AR,,,Androgen Receptor agonist
+EC:01812,Ibudilast,CHEMBL19449,name,PDE10A;PDE3A;PDE4A;PDE4B;PDE4C;PDE4D;PDE5A,,,Phosphodiesterase 10A inhibitor | Phosphodiesterase 3A inhibitor | Phosphodiesterase 4 inhibitor | Phosphodiesterase 5A inhibitor
+EC:01813,Radotinib,CHEMBL4297524,name,ABL1;BCR,,,Bcr/Abl fusion protein inhibitor
+EC:01814,Pantothenic acid,CHEMBL1594,name,,,,
+EC:01815,Donidalorsen,CHEMBL4650235,chembl_search,,,,
+EC:01816,Imlunestrant,CHEMBL5095183,chembl_search,,,,
+EC:01817,Paltusotine,CHEMBL5267842,name,SSTR2,,,Somatostatin receptor 2 agonist
+EC:01818,Remibrutinib,CHEMBL4483575,chembl_search,,,,
+EC:01819,Ambroxol,CHEMBL153479,chembl_search,,,,
+EC:01820,Riboflavin,CHEMBL1534,name,,,,
+EC:01821,Beta-hydroxybutyrate,CHEMBL1162496,chembl_search,,,,
+EC:01822,Adenine,CHEMBL226345,chembl_search,,,,
+EC:01823,Trehalose,CHEMBL1236395,chembl_search,,,,
+EC:01824,D-ribose,CHEMBL1159662,chembl_search,,,,
+EC:01825,Intravenous fish oil,CHEMBL4297535,synonym,,,,Supplement
+EC:01856,Alpha-ketoglutarate,,none,,,,
+EC:01857,Tranilast,CHEMBL415324,chembl_search,,,,
+EC:01858,Guanabenz,CHEMBL420,name,ADRA2A;ADRA2B;ADRA2C,,,Adrenergic receptor alpha-2 agonist
+EC:01859,Glycine,CHEMBL773,name,,,,
+EC:01860,L-serine,CHEMBL11298,chembl_search,,,,
+EC:01861,L-alanine,CHEMBL279597,chembl_search,,,,
+EC:01862,L-glutamate,CHEMBL575060,name,,,,Nutritional support
+EC:01863,L-aspartate,,none,,,,
+EC:01864,L-asparagine,,none,,,,
+EC:01865,L-citrulline,CHEMBL444814,chembl_search,,,,
+EC:01866,L-ornithine,,none,,,,
+EC:01867,L-methionine,CHEMBL42336,chembl_search,,,,
+EC:01868,L-cysteine,CHEMBL863,name,,,,
+EC:01869,L-tyrosine,CHEMBL925,name,,,,
+EC:01870,L-phenylalanine,CHEMBL301523,chembl_search,,,,
+EC:01871,L-histidine,CHEMBL17962,chembl_search,,,,
+EC:01872,L-isoleucine,CHEMBL1233584,chembl_search,,,,
+EC:01873,L-valine,CHEMBL43068,chembl_search,,,,
+EC:01874,L-proline,CHEMBL54922,chembl_search,,,,
+EC:01875,L-threonine,CHEMBL291747,chembl_search,,,,
+EC:01876,L-cystine,CHEMBL590540,chembl_search,,,,
+EC:01877,Trans-4-hydroxy-l-proline,,none,,,,
+EC:01878,Creatine,CHEMBL283800,chembl_search,,,,
+EC:01879,Choline,CHEMBL920,name,,,,Diagnostic agent
+EC:01880,Phosphatidylcholine,CHEMBL503481,chembl_search,,,,
+EC:01881,Phosphatidylserine,CHEMBL4297669,chembl_search,,,,
+EC:01882,S-adenosylmethionine,,none,,,,
+EC:01883,Carnosine,CHEMBL242948,chembl_search,,,,
+EC:01884,Anserine,CHEMBL448301,chembl_search,,,,
+EC:01885,Gaba,,none,,,,
+EC:01886,5-htp,,none,,,,
+EC:01887,Beta-alanine,CHEMBL297569,chembl_search,,,,
+EC:01888,Agmatine,CHEMBL58343,chembl_search,,,,
+EC:01889,Dimethylglycine,,none,,,,
+EC:01890,Sarcosine,CHEMBL304383,chembl_search,,,,
+EC:01891,Ergothioneine,,none,,,,
+EC:01892,L-alpha-glycerophosphocholine,,none,,,,
+EC:01893,Guanidinoacetate,CHEMBL281593,chembl_search,,,,
+EC:01894,L-theanine,CHEMBL3039113,chembl_search,,,,
+EC:01895,Spermidine,CHEMBL19612,chembl_search,,,,
+EC:01896,Spermine,,none,,,,
+EC:01897,Putrescine,CHEMBL46257,chembl_search,,,,
+EC:01898,Malate,,none,,,,
+EC:01899,Fumarate,,none,,,,
+EC:01900,Succinate,,none,,,,
+EC:01901,Oxaloacetate,CHEMBL1794791,chembl_search,,,,
+EC:01902,Pyruvate,CHEMBL1162144,chembl_search,,,,
+EC:01903,Lactate,,none,,,,
+EC:01904,Acetate,CHEMBL539,synonym,,,,
+EC:01905,Ornithine alpha-ketoglutarate,CHEMBL446143,chembl_search,,,,
+EC:01906,Glucose,CHEMBL1222250,name,,,,
+EC:01907,Fructose,CHEMBL1232863,chembl_search,,,,
+EC:01908,Inositol,CHEMBL1222251,chembl_search,,,,
+EC:01909,D-chiro-inositol,,none,,,,
+EC:01910,Glucosamine,CHEMBL493287,name,,,,Supplement
+EC:01911,N-acetylglucosamine,CHEMBL447878,chembl_search,,,,
+EC:01912,Galactose,CHEMBL6067641,chembl_search,,,,
+EC:01913,Mannose,CHEMBL469448,chembl_search,,,,
+EC:01914,Xylitol,CHEMBL96783,chembl_search,,,,
+EC:01915,D-pinitol,CHEMBL493737,chembl_search,,,,
+EC:01916,Glucuronolactone,CHEMBL2107425,chembl_search,,,,
+EC:01917,L-arabinose,CHEMBL505348,chembl_search,,,,
+EC:01918,Uridine monophosphate,,none,,,,
+EC:01919,Cytidine,,none,,,,
+EC:01920,Citicoline,CHEMBL1231700,chembl_search,,,,
+EC:01921,Inosine,CHEMBL1556,chembl_search,,,,
+EC:01922,Nadh,,none,,,,
+EC:01923,Nad+,CHEMBL1234613,chembl_search,,,,
+EC:01924,Nmn,,none,,,,
+EC:01925,Nicotinamide riboside,CHEMBL438497,chembl_search,,,,
+EC:01926,Orotate,,none,,,,
+EC:01927,Guanosine,,none,,,,
+EC:01928,Fmn,CHEMBL1201794,synonym,,,,Unknown
+EC:01929,Benfotiamine,CHEMBL4303665,chembl_search,,,,
+EC:01930,Biotin,CHEMBL857,name,,,,
+EC:01931,Pyrroloquinoline quinone,CHEMBL1235421,chembl_search,,,,
+EC:01932,Selenomethionine,CHEMBL113178,name,,,,
+EC:01933,Glutathione,CHEMBL1543,chembl_search,,,,
+EC:01934,S-acetyl-glutathione,,none,,,,
+EC:01935,Alpha-lipoic acid,CHEMBL33864,chembl_search,,,,
+EC:01936,Coenzyme q10,CHEMBL454801,name,,,,Supplement
+EC:01937,Ubiquinol,,none,,,,
+EC:01938,Medium chain triglycerides,CHEMBL2108659,name,,,,
+EC:01939,Caprylic acid,CHEMBL324846,chembl_search,,,,
+EC:01940,Capric acid,,none,,,,
+EC:01941,Butyrate,,none,,,,
+EC:01942,Tributyrin,CHEMBL118722,chembl_search,,,,
+EC:01943,Propionate,,none,,,,
+EC:01944,Palmitoylethanolamide,CHEMBL417675,chembl_search,,,,
+EC:01945,Oleoylethanolamide,CHEMBL280065,chembl_search,,,,
+EC:01946,"1,3-butanediol",CHEMBL1231501,chembl_search,,,,
+EC:01947,Bhb ketone esters,,none,,,,
+EC:01948,Lauric acid,,none,,,,
+EC:01949,Linoleic acid,CHEMBL267476,chembl_search,,,,
+EC:01950,Alpha-linolenic acid,,none,,,,
+EC:01951,Epa,CHEMBL460026,synonym,,,,Unknown
+EC:01952,Dha,,none,,,,
+EC:01953,Arachidonic acid,CHEMBL15594,chembl_search,,,,
+EC:01954,Phosphatidic acid,,none,,,,
+EC:01955,Gamma-linolenic acid,CHEMBL464982,chembl_search,,,,
+EC:01956,Conjugated linoleic acid,,none,,,,
+EC:01957,Docosapentaenoic acid,CHEMBL496634,chembl_search,,,,
+EC:01958,Phosphatidylinositol,,none,,,,
+EC:01959,Plasmalogens,,none,,,,
+EC:01960,Sphingomyelin,,none,,,,
+EC:01961,Tudca,CHEMBL272427,synonym,,,,Unknown
+EC:01962,Squalene,CHEMBL458402,chembl_search,,,,
+EC:01963,Pregnenolone,CHEMBL2105373,chembl_search,,,,
+EC:01964,7-keto-dhea,,none,,,,
+EC:01965,Phytosterols,,none,,,,
+EC:01966,Fasudil,CHEMBL38380,name,ROCK1;ROCK2,,,Rho-associated protein kinase inhibitor

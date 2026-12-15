@@ -1,0 +1,119 @@
+{
+  "disease": "cln14",
+  "extract": "EVERYCURE_2026-11-09_matrix-scores_CLN14_MONDO-0012721.csv",
+  "n_scored": 1748,
+  "n_scored_with_human_gene": 1172,
+  "expected_median_if_random": 874.5,
+  "n_pathway_genes": 14,
+  "n_drug_informed_rows": 0,
+  "n_evidence_rows": 0,
+  "n_evidence_drugs": 0,
+  "everycure_labeled_drugs": [],
+  "views": {
+    "tested_drugs": {
+      "n": 0
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 0
+    },
+    "tested_drugs_patient_level": {
+      "n": 0
+    },
+    "view_a_all": {
+      "n": 8,
+      "median_rank": 1089.0,
+      "best_rank": 106,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 5
+    },
+    "view_b_no_drug_informed": {
+      "n": 8,
+      "median_rank": 1089.0,
+      "best_rank": 106,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 5
+    },
+    "view_c_disease_evidence": {
+      "n": 3,
+      "median_rank": 816,
+      "best_rank": 106,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 1
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 8,
+      "median_rank": 1089.0,
+      "best_rank": 106,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 5
+    }
+  },
+  "own_gene_drugs": [],
+  "positive_control_drug_informed_genes": {},
+  "pathway_genes_with_no_scored_drug": [
+    "CAPN1",
+    "CAPN2",
+    "CASP3",
+    "CLN5",
+    "CLN6",
+    "CLN8",
+    "CTSB",
+    "CTSD",
+    "CUL3",
+    "KCTD7",
+    "SLC38A2",
+    "TPP1"
+  ],
+  "only_via_drug_informed": 0,
+  "top_tested": [],
+  "top_view_b_untested": [
+    "Thalidomide (106; RBX1)",
+    "Fenofibrate (424; PPARA)",
+    "Lenalidomide (816; RBX1)",
+    "Gemfibrozil (1030; PPARA)",
+    "Elafibranor (1148; PPARA)",
+    "Bezafibrate (1168; PPARA)",
+    "Pomalidomide (1197; RBX1)",
+    "Ciprofibrate (1684; PPARA)"
+  ],
+  "evidence_names_not_in_scores": [],
+  "tests": {
+    "tested_drugs": {
+      "n": 0
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 0
+    },
+    "tested_drugs_patient_level": {
+      "n": 0
+    },
+    "view_a_all": {
+      "n": 8,
+      "median": 1089.0,
+      "p_better_or_equal": 0.77985,
+      "p_worse_or_equal": 0.2205
+    },
+    "view_b_no_drug_informed": {
+      "n": 8,
+      "median": 1089.0,
+      "p_better_or_equal": 0.7798,
+      "p_worse_or_equal": 0.2208
+    },
+    "view_c_disease_evidence": {
+      "n": 3,
+      "median": 816,
+      "p_better_or_equal": 0.457,
+      "p_worse_or_equal": 0.5438
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 8,
+      "median": 1089.0,
+      "p_better_or_equal": 0.7795,
+      "p_worse_or_equal": 0.22095
+    }
+  }
+}

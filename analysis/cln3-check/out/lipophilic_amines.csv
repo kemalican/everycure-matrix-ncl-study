@@ -1,0 +1,1414 @@
+rank,drug,drug_class,chembl_id,mw,logp,basic_amine,lipophilic_amine,cln3_percentile,brain_median_percentile,cln3_minus_brain,soldati_hit,petcherski_hit
+1,Valproic acid,Fatty acid derivative antiepileptic,CHEMBL109,144.2,2.29,False,False,0.0006,0.0046,-0.004,False,False
+2,Bromocriptine,Dopamine agonist,CHEMBL493,654.6,3.19,True,True,0.0011,0.0326,-0.0315,False,False
+3,Prednisone,Glucocorticoid,CHEMBL635,358.4,1.77,False,False,0.0017,0.0423,-0.0406,False,False
+4,Selegiline,MAO-B inhibitor,CHEMBL972,187.3,2.18,True,False,0.0023,0.012,-0.0097,False,False
+5,Carbamazepine,Dibenzazepine antiepileptic,CHEMBL108,236.3,3.39,False,False,0.0029,0.0489,-0.046,False,False
+6,Riluzole,Glutamate inhibitor,CHEMBL744,234.2,2.78,False,False,0.0034,0.0233,-0.0199,False,False
+7,Thalidomide,Immunomodulatory imide drug (IMiD),CHEMBL468,258.2,0.09,False,False,0.004,0.0435,-0.0395,False,False
+8,Lorazepam,Benzodiazepine,CHEMBL580,321.2,3.1,False,False,0.0046,0.201,-0.1964,False,False
+9,Risperidone,Atypical antipsychotic,CHEMBL85,410.5,3.59,True,True,0.0051,0.0195,-0.0143,False,False
+10,Clonidine,Centrally acting alpha-2 adrenergic agonists,CHEMBL134,230.1,2.36,False,False,0.0057,0.0183,-0.0126,False,False
+11,Lamotrigine,Triazine anticonvulsants,CHEMBL741,256.1,2.01,False,False,0.0063,0.0382,-0.0319,False,False
+12,Clozapine,Atypical antipsychotic,CHEMBL42,326.8,3.72,True,True,0.0069,0.0194,-0.0125,False,False
+13,Acetazolamide,Carbonic anhydrase inhibitor,CHEMBL20,222.3,-0.86,False,False,0.0074,0.0447,-0.0373,False,False
+14,Hydrocortisone,Glucocorticoid,CHEMBL389621,362.5,1.78,False,False,0.008,0.0269,-0.0189,False,False
+15,Dexamethasone,Glucocorticoid,CHEMBL384467,392.5,1.9,False,False,0.0086,0.0252,-0.0166,False,False
+16,Memantine,NMDA receptor antagonist,CHEMBL807,179.3,2.69,True,False,0.0092,0.016,-0.0069,False,False
+17,Olanzapine,Atypical antipsychotic,CHEMBL715,312.4,3.44,True,True,0.0097,0.0492,-0.0395,False,False
+19,Clonazepam,Benzodiazepine,CHEMBL452,315.7,3.04,False,False,0.0109,0.0242,-0.0133,False,False
+20,Topiramate,Topiramate,CHEMBL220492,339.4,-0.4,False,False,0.0114,0.0238,-0.0124,False,False
+22,Amantadine,Amantadine,CHEMBL660,151.3,1.91,True,False,0.0126,0.0172,-0.0046,False,False
+23,Aripiprazole,Atypical antipsychotic,CHEMBL1112,448.4,4.86,True,True,0.0132,0.0138,-0.0007,True,False
+24,Primidone,Barbiturate,CHEMBL856,218.3,0.54,False,False,0.0137,0.0528,-0.0391,False,False
+25,Prasterone,DHEA analog,CHEMBL90593,288.4,3.88,False,False,0.0143,0.0383,-0.024,False,False
+26,Melatonin,Melatonin receptor agonist,CHEMBL45,232.3,1.86,False,False,0.0149,0.0297,-0.0149,False,False
+27,Cycloserine,Cycloserine,CHEMBL771,102.1,-1.62,True,False,0.0154,0.1047,-0.0892,False,False
+28,Nortriptyline,Tricyclic antidepressant,CHEMBL445,263.4,3.83,True,True,0.016,0.0709,-0.0549,False,False
+29,Triamcinolone,Glucocorticoid,CHEMBL1451,394.4,0.62,False,False,0.0166,0.0758,-0.0592,False,False
+30,Vigabatrin,GABA transaminase inhibitor,CHEMBL89598,129.2,0.36,True,False,0.0172,0.1412,-0.124,False,False
+31,Sodium oxybate,CNS depressant,CHEMBL1342,104.1,-0.16,False,False,0.0177,0.1061,-0.0884,False,False
+32,Ribavirin,RNA Polymerase / Chain Terminator,CHEMBL1643,244.2,-3.01,False,False,0.0183,0.0914,-0.0731,False,False
+33,Orphenadrine,Centrally-acting skeletal muscle relaxant,CHEMBL900,269.4,3.66,True,True,0.0189,0.095,-0.0762,False,False
+34,Gabapentin,Gabapentinoid,CHEMBL940,171.2,1.37,True,False,0.0195,0.0103,0.0091,False,False
+35,Diazepam,Benzodiazepine,CHEMBL12,284.7,3.15,False,False,0.02,0.0681,-0.0481,False,False
+36,Ziprasidone,Atypical antipsychotic,CHEMBL708,412.9,3.81,True,True,0.0206,0.0527,-0.0321,False,False
+37,Chlorpromazine,Typical antipsychotic,CHEMBL71,318.9,4.89,True,True,0.0212,0.0339,-0.0127,False,False
+38,Zonisamide,Sulfonamide antiepileptic,CHEMBL750,212.2,0.62,False,False,0.0217,0.1275,-0.1057,False,False
+39,Cortisone acetate,Glucocorticoid,CHEMBL1650,402.5,2.56,False,False,0.0223,0.0886,-0.0663,False,False
+40,Levodopa,Dopamine agonist,CHEMBL1009,197.2,0.05,True,False,0.0229,0.028,-0.0052,False,False
+41,Donepezil,Acetylcholinesterase Inhibitor,CHEMBL502,379.5,4.36,True,True,0.0235,0.0441,-0.0206,True,False
+42,Methylprednisolone,Glucocorticoid,CHEMBL650,374.5,1.8,False,False,0.024,0.0433,-0.0192,False,False
+43,Paroxetine,SSRI antidepressant,CHEMBL490,329.4,3.33,True,True,0.0246,0.0922,-0.0676,False,False
+44,Pregabalin,Gabapentinoid,CHEMBL1059,159.2,1.08,True,False,0.0252,0.0602,-0.035,False,False
+45,Folic acid,Folate analog,CHEMBL1622,441.4,-0.04,False,False,0.0257,0.043,-0.0173,False,False
+46,Quetiapine,Atypical antipsychotic,CHEMBL716,383.5,2.86,True,False,0.0263,0.0246,0.0017,False,False
+47,Baclofen,GABA-B receptor agonist,CHEMBL701,213.7,1.86,True,False,0.0269,0.0212,0.0057,False,False
+48,Isotretinoin,Retinoid,CHEMBL547,300.4,5.6,False,False,0.0275,0.0875,-0.0601,False,False
+49,Phenytoin,Hydantoin antiepileptic,CHEMBL16,252.3,1.77,False,False,0.028,0.0851,-0.057,False,False
+50,Tizanidine,Centrally acting alpha-2 adrenergic agonists,CHEMBL1079,253.7,1.72,False,False,0.0286,0.0961,-0.0675,False,False
+52,Haloperidol,Typical antipsychotic,CHEMBL54,375.9,4.43,True,True,0.0297,0.0515,-0.0217,False,False
+53,Prednisolone,Glucocorticoid,CHEMBL131,360.5,1.56,False,False,0.0303,0.1213,-0.091,False,False
+55,Methotrexate,Folate antimetabolite,CHEMBL34259,454.4,0.27,False,False,0.0315,0.0756,-0.0441,False,False
+56,Propranolol,Beta blocker,CHEMBL27,259.3,2.58,True,False,0.032,0.0225,0.0095,False,False
+57,Modafinil,CNS stimulant,CHEMBL1373,273.4,2.01,False,False,0.0326,0.0385,-0.0059,False,False
+58,Rivastigmine,Acetylcholinesterase Inhibitor,CHEMBL636,250.3,2.76,True,False,0.0332,0.0384,-0.0052,False,False
+59,Minocycline,Tetracycline antibiotic,CHEMBL1434,457.5,0.19,True,False,0.0338,0.0256,0.0082,False,False
+60,Agomelatine,Atypical antidepressant,CHEMBL10878,243.3,2.53,False,False,0.0343,0.0763,-0.042,False,False
+61,Brimonidine,Alpha-adrenergic agonist,CHEMBL844,292.1,1.76,False,False,0.0349,0.2646,-0.2297,False,False
+62,Galantamine,Acetylcholinesterase Inhibitor,CHEMBL659,287.4,1.85,True,False,0.0355,0.0206,0.0149,False,False
+64,Physostigmine,Acetylcholinesterase Inhibitor,CHEMBL94,275.4,1.77,True,False,0.0366,0.0851,-0.0485,False,False
+65,Cyproheptadine,Histamine H1 antagonist,CHEMBL516,287.4,4.7,True,True,0.0372,0.0773,-0.0402,False,False
+66,Hydroxychloroquine,Quinoline antimalarial,CHEMBL1535,335.9,3.78,True,True,0.0378,0.0492,-0.0115,False,False
+68,Minoxidil,K-ATP channel agonist,CHEMBL802,209.3,-0.13,False,False,0.0389,0.092,-0.0531,False,False
+69,Lidocaine,Amide local anesthetic,CHEMBL79,234.3,2.58,True,False,0.0395,0.0671,-0.0276,False,False
+70,Doxepin,Tricyclic antidepressant,CHEMBL1628227,279.4,3.96,True,True,0.04,0.0442,-0.0042,False,False
+71,Betamethasone,Glucocorticoid,CHEMBL632,392.5,1.9,False,False,0.0406,0.1492,-0.1086,False,False
+72,Iobenguane i-131,Targeted radiopharmaceutical,CHEMBL818,275.1,1.27,False,False,0.0412,0.0982,-0.057,False,False
+73,Venlafaxine,SNRI antidepressant,CHEMBL637,277.4,3.04,True,True,0.0418,0.0733,-0.0315,False,False
+74,Perphenazine,Typical antipsychotic,CHEMBL567,404.0,3.94,True,True,0.0423,0.0469,-0.0046,False,False
+75,Levothyroxine,Thyroid hormone replacement,CHEMBL1624,776.9,4.56,True,True,0.0429,0.2686,-0.2257,False,False
+76,Aspirin,NSAID,CHEMBL25,180.2,1.31,False,False,0.0435,0.0315,0.012,False,False
+77,Timolol,Beta blocker,CHEMBL499,316.4,0.5,True,False,0.0441,0.2425,-0.1984,False,False
+78,Magnesium oxide,Antacid,CHEMBL1200572,40.3,-0.5,False,False,0.0446,0.1613,-0.1167,False,False
+79,Lurasidone,Atypical antipsychotic,CHEMBL1237021,492.7,4.26,True,True,0.0452,0.257,-0.2118,False,False
+80,Clomipramine,Tricyclic antidepressant,CHEMBL415,314.9,4.53,True,True,0.0458,0.2163,-0.1706,False,False
+81,Duloxetine,SNRI antidepressant,CHEMBL1175,297.4,4.63,True,True,0.0463,0.0511,-0.0048,False,False
+82,Verapamil,Non-dihydropyridine calcium channel blocker,CHEMBL6966,454.6,5.09,True,True,0.0469,0.0581,-0.0112,False,True
+83,Loxapine,Typical antipsychotic,CHEMBL831,327.8,3.77,True,True,0.0475,0.1252,-0.0777,False,False
+84,Mesalazine,5-Aminosalicylic Acid Derivative,CHEMBL704,153.1,0.67,False,False,0.0481,0.167,-0.119,False,False
+85,Oxcarbazepine,Dibenzazepine antiepileptic,CHEMBL1068,252.3,2.64,False,False,0.0486,0.1693,-0.1207,False,False
+86,Lithium carbonate,Mood stabiliser,CHEMBL1200826,60.0,-2.45,False,False,0.0492,0.0835,-0.0343,False,False
+87,Cabergoline,Dopamine agonist,CHEMBL1201087,451.6,3.19,True,True,0.0498,0.2088,-0.159,False,False
+88,Voriconazole,Triazole antifungal,CHEMBL638,349.3,2.18,False,False,0.0503,0.146,-0.0957,False,False
+89,Paclitaxel,Taxane,CHEMBL428647,853.9,3.74,False,False,0.0509,0.1367,-0.0858,False,False
+91,Chloroquine,Quinoline antimalarial,CHEMBL76,319.9,4.81,True,True,0.0521,0.081,-0.0289,False,False
+92,Amitriptyline,Tricyclic antidepressant,CHEMBL629,277.4,4.17,True,True,0.0526,0.0747,-0.022,False,False
+93,Ascorbic acid,Vitamin C,CHEMBL196,176.1,-1.41,False,False,0.0532,0.0629,-0.0097,False,False
+94,Metaxalone,Centrally-acting skeletal muscle relaxant,CHEMBL1079604,221.3,1.79,False,False,0.0538,0.0807,-0.0269,False,False
+95,Mitomycin,Antitumor antibiotic,CHEMBL105,334.3,-1.65,True,False,0.0543,0.1791,-0.1248,False,False
+96,Sulfadiazine,Sulfonamide antibiotic,CHEMBL439,250.3,0.86,False,False,0.0549,0.2498,-0.1948,False,False
+97,Trifluoperazine,Typical antipsychotic,CHEMBL422,407.5,4.95,True,True,0.0555,0.1288,-0.0733,False,False
+98,Acetylcysteine,Mucolytic agent,CHEMBL600,163.2,-0.49,False,False,0.0561,0.0178,0.0382,False,False
+99,Everolimus,mTOR inhibitor,CHEMBL1908360,958.2,6.2,False,False,0.0566,0.2862,-0.2296,False,False
+100,Zoledronic acid,Bisphosphonate,CHEMBL924,272.1,-1.12,False,False,0.0572,0.1882,-0.131,False,False
+101,Indomethacin,NSAID,CHEMBL6,357.8,3.93,False,False,0.0578,0.055,0.0028,False,False
+102,Mirtazapine,Tetracyclic antidepressant,CHEMBL654,265.4,2.48,True,False,0.0584,0.0496,0.0088,False,False
+103,Diclofenamide,Carbonic anhydrase inhibitor,CHEMBL17,305.2,0.29,False,False,0.0589,0.2905,-0.2316,False,False
+104,Meprobamate,Carbamate anxiolytic,CHEMBL979,218.3,0.98,False,False,0.0595,0.1562,-0.0967,False,False
+105,Pramipexole,Dopamine agonist,CHEMBL301265,211.3,1.58,True,False,0.0601,0.3004,-0.2403,False,False
+106,Methocarbamol,Centrally-acting skeletal muscle relaxant,CHEMBL1201117,241.2,0.53,False,False,0.0606,0.1091,-0.0485,False,False
+107,Dopamine,Dopamine agonist,CHEMBL59,153.2,0.6,True,False,0.0612,0.0308,0.0304,False,False
+108,Doxycycline,Tetracycline antibiotic,CHEMBL1433,444.4,-0.35,True,False,0.0618,0.1319,-0.0701,False,False
+109,Guanfacine,Centrally acting alpha-2 adrenergic agonists,CHEMBL862,246.1,1.55,False,False,0.0624,0.2229,-0.1605,False,False
+110,Tropicamide,Antimuscarinic,CHEMBL1200604,284.4,2.21,False,False,0.0629,0.3001,-0.2372,False,False
+111,Edaravone,Neuroprotective antioxidant,CHEMBL290916,174.2,1.8,False,False,0.0635,0.0236,0.0399,False,False
+112,Fluphenazine,Typical antipsychotic,CHEMBL726,437.5,4.31,True,True,0.0641,0.0821,-0.018,False,False
+113,Sorafenib,VEGFR multikinase inhibitor,CHEMBL1336,464.8,5.55,False,False,0.0646,0.2216,-0.1569,False,False
+114,Docetaxel,Taxane,CHEMBL92,807.9,3.26,False,False,0.0652,0.1636,-0.0984,False,False
+115,Pramocaine,Ester local anesthetic,CHEMBL1198,293.4,2.97,True,False,0.0658,0.1856,-0.1198,False,False
+116,Naltrexone,Opioid antagonist,CHEMBL19019,341.4,1.53,True,False,0.0664,0.0615,0.0049,False,False
+117,Caffeine,Methylxanthine,CHEMBL113,194.2,-1.03,False,False,0.0669,0.0195,0.0474,False,False
+118,Cyclosporine,Calcineurin inhibitor,CHEMBL160,1202.6,3.27,False,False,0.0675,0.0648,0.0027,False,False
+119,Phenelzine,MAO inhibitor antidepressant,CHEMBL1089,136.2,0.69,False,False,0.0681,0.2191,-0.151,False,False
+120,Morphine,Opioid,CHEMBL70,285.3,1.2,True,False,0.0686,0.1002,-0.0315,False,False
+121,Atropine,Antimuscarinic,CHEMBL517712,289.4,1.93,True,False,0.0692,0.0642,0.005,False,False
+122,Bupropion,Norepinephrine-dopamine reuptake inhibitor (NDRI),CHEMBL894,239.7,3.3,True,True,0.0698,0.0666,0.0032,False,False
+123,Aminocaproic acid,Antifibrinolytic,CHEMBL1046,131.2,0.59,True,False,0.0704,0.1912,-0.1208,False,False
+124,Amphetamine,Amphetamine and derivatives,CHEMBL405,135.2,1.58,True,False,0.0709,0.1579,-0.087,False,False
+125,Carisoprodol,Centrally-acting skeletal muscle relaxant,CHEMBL1233,260.3,2.02,False,False,0.0715,0.0566,0.015,False,False
+126,Ropinirole,Dopamine agonist,CHEMBL589,260.4,2.85,True,False,0.0721,0.2705,-0.1984,False,False
+127,Cyclobenzaprine,Centrally-acting skeletal muscle relaxant,CHEMBL669,275.4,4.55,True,True,0.0727,0.0963,-0.0237,False,False
+128,Echothiophate,Irreversible AChE inhibitor,CHEMBL1201341,256.3,2.61,False,False,0.0732,0.2265,-0.1533,False,False
+129,Pamidronic acid,Bisphosphonate,CHEMBL834,235.1,-1.66,True,False,0.0738,0.1691,-0.0953,False,False
+130,Azathioprine,Purine synthesis inhibitor,CHEMBL1542,277.3,1.15,False,False,0.0744,0.2232,-0.1489,False,False
+131,Fluoxetine,SSRI antidepressant,CHEMBL41,309.3,4.44,True,True,0.0749,0.0853,-0.0103,False,False
+132,Propafenone,Class Ic antiarrhythmic,CHEMBL631,341.5,3.24,True,True,0.0755,0.3212,-0.2456,False,False
+133,Thiamine,Vitamin B1,CHEMBL1547,265.4,0.61,False,False,0.0761,0.1522,-0.0761,False,False
+134,Trihexyphenidyl,Antimuscarinic,CHEMBL1490,301.5,4.33,True,True,0.0767,0.1018,-0.0252,False,False
+135,Phenobarbital,Barbiturate,CHEMBL40,232.2,0.7,False,False,0.0772,0.0735,0.0037,False,False
+136,Midazolam,Benzodiazepine,CHEMBL655,325.8,4.32,False,False,0.0778,0.0763,0.0015,False,False
+137,Pimozide,Typical antipsychotic,CHEMBL1423,461.6,5.86,True,True,0.0784,0.26,-0.1816,False,False
+138,Alprazolam,Benzodiazepine,CHEMBL661,308.8,3.58,False,False,0.0789,0.3107,-0.2318,False,False
+139,Amiodarone,Class III antiarrhythmic,CHEMBL633,645.3,6.94,True,True,0.0795,0.0225,0.057,False,False
+140,Axitinib,VEGFR multikinase inhibitor,CHEMBL1289926,386.5,4.64,False,False,0.0801,0.3957,-0.3156,False,False
+141,Methylphenidate,CNS stimulant,CHEMBL796,233.3,2.09,True,False,0.0807,0.0309,0.0498,False,False
+142,Thiothixene,Typical antipsychotic,CHEMBL1201,443.6,3.47,True,True,0.0812,0.1344,-0.0532,False,False
+143,Hydroxyurea,Ribonucleotide reductase inhibitor,CHEMBL467,76.1,-0.96,False,False,0.0818,0.2855,-0.2037,False,False
+144,Imipramine,Tricyclic antidepressant,CHEMBL11,280.4,3.88,True,True,0.0824,0.0973,-0.0149,False,False
+145,Fluorouracil,Fluoropyrimidine antimetabolite,CHEMBL185,130.1,-0.8,False,False,0.083,0.1931,-0.1101,False,False
+146,Entacapone,COMT inhibitor,CHEMBL953,305.3,1.78,False,False,0.0835,0.0848,-0.0013,False,False
+147,Danazol,Androgen-anabolic steroid,CHEMBL1479,337.5,4.22,False,False,0.0841,0.2071,-0.123,False,False
+148,Procyclidine,Antimuscarinic,CHEMBL86715,287.4,3.94,True,True,0.0847,0.2265,-0.1419,False,False
+149,Tolcapone,COMT inhibitor,CHEMBL1324,273.2,2.55,False,False,0.0852,0.0841,0.0011,False,False
+150,Progesterone,Progestin analog,CHEMBL103,314.5,4.72,False,False,0.0858,0.2073,-0.1215,False,False
+151,Propofol,Non-barbiturate hypnotic,CHEMBL526,178.3,3.64,False,False,0.0864,0.0326,0.0538,False,False
+152,Lovastatin,Statin,CHEMBL503,404.5,4.2,False,False,0.087,0.4778,-0.3908,False,True
+153,Prochlorperazine,Typical antipsychotic,CHEMBL728,374.0,4.58,True,True,0.0875,0.1208,-0.0332,False,False
+154,Oxybutynin,Antimuscarinic,CHEMBL1231,357.5,3.34,True,True,0.0881,0.2252,-0.1371,False,False
+155,Sodium chloride,Sodium salt,CHEMBL1200574,35.5,-3.0,False,False,0.0887,0.055,0.0336,False,False
+156,Megestrol acetate,Progestin analog,CHEMBL1201139,384.5,4.58,False,False,0.0892,0.1985,-0.1093,False,False
+157,Pentoxifylline,Methylxanthine,CHEMBL628,278.3,0.19,False,False,0.0898,0.0281,0.0617,False,False
+158,Teriparatide,Parathyroid hormone analog,CHEMBL525610,4117.8,-15.24,True,False,0.0904,0.2799,-0.1895,False,False
+159,Buspirone,Non-benzodiazepine anxiolytic,CHEMBL49,385.5,2.09,True,False,0.091,0.0916,-0.0006,False,False
+160,Ofloxacin,Fluoroquinolone antibiotic,CHEMBL4,361.4,1.54,True,False,0.0915,0.274,-0.1825,False,False
+161,Colchicine,Microtubule polymerization inhibitor,CHEMBL107,399.4,2.87,False,False,0.0921,0.1569,-0.0648,False,False
+163,Carbidopa,Dopa decarboxylase inhibitor,CHEMBL1201236,226.2,-0.05,False,False,0.0932,0.1914,-0.0981,False,False
+164,Thiopental,Barbiturate,CHEMBL441,242.3,1.35,False,False,0.0938,0.2088,-0.1149,False,False
+165,Quinine,Quinoline antimalarial,CHEMBL170,324.4,3.17,True,True,0.0944,0.1943,-0.1,False,False
+166,Apraclonidine,Alpha-adrenergic agonist,CHEMBL647,245.1,1.76,False,False,0.095,0.3309,-0.236,False,False
+167,Oxytocin,Oxytocin analog,CHEMBL395429,1007.2,-3.61,True,False,0.0955,0.1714,-0.0759,False,False
+168,Levetiracetam,Racetam antiepileptic,CHEMBL1286,170.2,-0.13,False,False,0.0961,0.0292,0.0669,False,False
+169,Levocarnitine,Carnitine,CHEMBL1149,161.2,-1.81,False,False,0.0967,0.1125,-0.0159,False,False
+170,Oxycodone,Opioid,CHEMBL656,315.4,1.05,True,False,0.0973,0.2529,-0.1556,False,False
+171,Liothyronine,Thyroid hormone replacement,CHEMBL1544,651.0,3.95,True,True,0.0978,0.2214,-0.1236,False,False
+172,Carmustine,Nitrosourea,CHEMBL513,214.1,1.16,False,False,0.0984,0.1411,-0.0427,False,False
+173,Magnesium carbonate,Magnesium salt,CHEMBL1200736,60.0,-2.45,False,False,0.099,0.4598,-0.3608,False,False
+175,Imiquimod,TLR7 agonist,CHEMBL1282,240.3,2.82,False,False,0.1001,0.1816,-0.0815,False,False
+176,Epinephrine,Epinephrine,CHEMBL679,183.2,0.35,True,False,0.1007,0.0914,0.0093,False,False
+177,Molindone,Typical antipsychotic,CHEMBL460,276.4,1.96,True,False,0.1013,0.1642,-0.063,False,False
+178,Asenapine,Atypical antipsychotic,CHEMBL3187365,285.8,4.26,True,True,0.1018,0.1832,-0.0813,False,False
+179,Tiagabine,GABA reuptake inhibitor antiepileptic,CHEMBL1027,375.6,5.04,True,True,0.1024,0.1109,-0.0085,False,False
+180,Viloxazine,Norepinephrine reuptake inhibitor (NRI),CHEMBL306700,237.3,1.45,True,False,0.103,0.4761,-0.3731,False,False
+181,Enalaprilat,ACE inhibitor,CHEMBL577,348.4,1.13,True,False,0.1035,0.2186,-0.115,False,False
+182,Neostigmine,Acetylcholinesterase Inhibitor,CHEMBL278020,223.3,1.94,False,False,0.1041,0.0767,0.0274,False,False
+183,Norepinephrine,Norepinephrine analog,CHEMBL1437,169.2,0.09,True,False,0.1047,0.0483,0.0564,False,False
+184,Piracetam,Nootropic agent,CHEMBL36715,142.2,-0.91,False,False,0.1053,0.0582,0.0471,False,False
+185,Paliperidone,Atypical antipsychotic,CHEMBL1621,426.5,3.08,True,True,0.1058,0.2129,-0.107,False,False
+186,Flumazenil,Benzodiazepine antagonist,CHEMBL407,303.3,1.77,False,False,0.1064,0.1001,0.0063,False,False
+187,Apomorphine,Dopamine agonist,CHEMBL53,267.3,2.85,True,False,0.107,0.1815,-0.0745,True,False
+188,Dexmedetomidine,Centrally acting alpha-2 adrenergic agonists,CHEMBL778,200.3,3.18,False,False,0.1076,0.0242,0.0834,False,False
+190,Levamisole,Antihelminthic,CHEMBL1454,204.3,2.15,False,False,0.1087,0.0706,0.0381,False,False
+191,Tranexamic acid,Antifibrinolytic,CHEMBL877,157.2,0.84,True,False,0.1093,0.2462,-0.1369,False,False
+192,Trientine,Copper chelating agent,CHEMBL609,146.2,-1.92,True,False,0.1098,0.3612,-0.2513,False,False
+193,Finasteride,5 Alpha-Reductase inhibitor,CHEMBL710,372.6,3.81,False,False,0.1104,0.3247,-0.2143,False,False
+194,Thioridazine,Typical antipsychotic,CHEMBL479,370.6,5.89,True,True,0.111,0.1423,-0.0313,False,False
+195,Norfloxacin,Fluoroquinolone antibiotic,CHEMBL9,319.3,1.27,True,False,0.1116,0.3716,-0.2601,False,False
+196,Bumetanide,Loop diuretic,CHEMBL1072,364.4,3.04,False,False,0.1121,0.1289,-0.0168,False,False
+197,Doxorubicin,Topoisomerase II inhibitor,CHEMBL53463,543.5,0.0,True,False,0.1127,0.1231,-0.0104,False,False
+198,Desmopressin,Vasopressin analog,CHEMBL1429,1069.2,-4.13,False,False,0.1133,0.2267,-0.1134,False,False
+199,Amisulpride,Dopamine antagonist,CHEMBL243712,369.5,1.29,True,False,0.1138,0.4979,-0.3841,False,False
+200,Nicotine,Nicotinic receptor agonist,CHEMBL3,162.2,1.85,True,False,0.1144,0.0498,0.0646,False,False
+201,Atomoxetine,Norepinephrine reuptake inhibitor (NRI),CHEMBL641,255.4,3.72,True,True,0.115,0.2483,-0.1333,False,False
+202,Etoposide,Topoisomerase II inhibitor,CHEMBL44657,588.6,1.34,False,False,0.1156,0.1975,-0.082,False,False
+203,Medroxyprogesterone acetate,Progestin analog,CHEMBL717,386.5,4.66,False,False,0.1161,0.1872,-0.071,False,False
+205,Naloxone,Opioid antagonist,CHEMBL80,327.4,1.3,True,False,0.1173,0.0422,0.0751,False,False
+206,Vincristine,Vinca alkaloid microtubule inhibitor,CHEMBL90555,825.0,3.52,True,True,0.1178,0.1121,0.0058,False,False
+207,Sertraline,SSRI antidepressant,CHEMBL809,306.2,5.18,True,True,0.1184,0.2089,-0.0905,False,False
+208,Escitalopram,SSRI antidepressant,CHEMBL1508,324.4,3.81,True,True,0.119,0.1104,0.0086,False,False
+209,Pyrimethamine,DHFR inhibitor,CHEMBL36,248.7,2.52,False,False,0.1196,0.2444,-0.1249,False,False
+210,Sodium benzoate,Hyperammonemia Agent,CHEMBL1356,121.1,0.05,False,False,0.1201,0.1988,-0.0787,False,False
+211,Praziquantel,Antihelminthic,CHEMBL976,312.4,2.53,False,False,0.1207,0.1497,-0.029,False,False
+212,Cyclophosphamide,Nitrogen mustard,CHEMBL88,261.1,1.88,False,False,0.1213,0.0543,0.067,False,False
+213,Methsuximide,Succinamide antiepileptic,CHEMBL697,203.2,1.33,False,False,0.1219,0.4006,-0.2787,False,False
+214,Theophylline,Methylxanthine,CHEMBL190,180.2,-1.04,False,False,0.1224,0.0947,0.0277,False,False
+215,Nitroglycerin,Nitrate vasodilator,CHEMBL730,227.1,-1.02,False,False,0.123,0.1777,-0.0547,False,False
+216,Amobarbital,Barbiturate,CHEMBL267894,226.3,1.18,False,False,0.1236,0.1207,0.0029,False,False
+217,Dactinomycin,Antitumor antibiotic,CHEMBL1554,1255.4,0.73,False,False,0.1241,0.2249,-0.1007,False,False
+218,Oxytetracycline,Tetracycline antibiotic,CHEMBL1517,460.4,-1.24,True,False,0.1247,0.2986,-0.1739,False,False
+219,Chlorzoxazone,Centrally-acting skeletal muscle relaxant,CHEMBL1371,169.6,1.77,False,False,0.1253,0.0826,0.0426,False,False
+220,Citalopram,SSRI antidepressant,CHEMBL549,324.4,3.81,True,True,0.1259,0.209,-0.0831,False,False
+221,Desipramine,Tricyclic antidepressant,CHEMBL72,266.4,3.53,True,True,0.1264,0.183,-0.0566,False,False
+222,Triprolidine,Histamine H1 antagonist,CHEMBL855,278.4,3.92,True,True,0.127,0.295,-0.168,False,False
+223,Adenosine,Class V antiarrhythmic,CHEMBL477,267.2,-1.98,False,False,0.1276,0.0856,0.042,False,False
+224,Probenecid,Uricosuric Agent,CHEMBL897,285.4,2.2,False,False,0.1281,0.1503,-0.0221,False,False
+225,Pilocarpine,Antimuscarinic,CHEMBL550,208.3,1.16,False,False,0.1287,0.1095,0.0192,False,False
+226,Scopolamine,Antimuscarinic,CHEMBL569713,303.4,0.92,True,False,0.1293,0.3056,-0.1763,False,False
+227,Rifampin,Rifamycin,CHEMBL374478,823.0,4.34,True,True,0.1299,0.2247,-0.0949,False,False
+228,Temozolomide,Triazene alkylating agent,CHEMBL810,194.2,-2.08,False,False,0.1304,0.2237,-0.0933,False,False
+229,Diclofenac,NSAID,CHEMBL139,296.2,4.36,False,False,0.131,0.0904,0.0406,False,False
+230,Tobramycin,Aminoglycoside antibiotic,CHEMBL1747,467.5,-6.3,True,False,0.1316,0.3966,-0.265,False,False
+231,Gefitinib,EGFR inhibitor,CHEMBL939,446.9,4.28,True,True,0.1322,0.2396,-0.1075,False,False
+232,Acyclovir,Viral DNA synthesis inhibitor,CHEMBL184,225.2,-1.33,False,False,0.1327,0.1877,-0.055,False,False
+233,Rasagiline,MAO-B inhibitor,CHEMBL887,171.2,1.9,True,False,0.1333,0.1544,-0.0211,False,False
+234,Calcium carbonate,Phosphate binder,CHEMBL1200539,60.0,-2.45,False,False,0.1339,0.6263,-0.4924,False,False
+235,Dorzolamide,Carbonic anhydrase inhibitor,CHEMBL218490,324.4,0.61,True,False,0.1344,0.3914,-0.2569,False,False
+236,Clidinium,Antimuscarinic,CHEMBL620,352.5,2.7,False,False,0.135,0.2025,-0.0675,False,False
+237,Flecainide,Class Ic antiarrhythmic,CHEMBL652,414.3,3.44,True,True,0.1356,0.1475,-0.0119,False,False
+238,Tadalafil,PDE-5 inhibitor,CHEMBL779,389.4,2.21,False,False,0.1362,0.1922,-0.0561,False,False
+239,Niacin,Vitamin B3,CHEMBL573,123.1,0.78,False,False,0.1367,0.0575,0.0792,False,False
+240,Ketoconazole,Steroid 17α-hydroxylase inhibitor,CHEMBL157101,531.4,4.21,False,False,0.1373,0.1318,0.0055,True,False
+241,Methenamine,Methanamine,CHEMBL1201270,140.2,-1.02,True,False,0.1379,0.4192,-0.2813,False,False
+242,Levomepromazine,Typical antipsychotic,CHEMBL1764,328.5,4.5,True,True,0.1384,0.2071,-0.0687,False,False
+243,Clobetasol,Glucocorticoid,CHEMBL1159650,467.0,4.1,False,False,0.139,0.5638,-0.4248,False,False
+244,Granisetron,Serotonin 5-HT3 antagonist antiemetic,CHEMBL289469,312.4,2.32,True,False,0.1396,0.1708,-0.0312,False,False
+245,Hydrochlorothiazide,Thiazide diuretic,CHEMBL435,297.7,-0.35,False,False,0.1402,0.2332,-0.093,False,False
+246,Ethambutol,Arabinosyl transferase inhibitor,CHEMBL44884,204.3,-0.29,True,False,0.1407,0.2468,-0.106,False,False
+247,Difenoxin,Peripheral opioid receptor agonist,CHEMBL1201321,424.5,5.0,True,True,0.1413,0.2061,-0.0648,False,False
+248,Eszopiclone,Nonbenzodiazepine sedative (Z-drug),CHEMBL1522,388.8,1.57,True,False,0.1419,0.2416,-0.0997,False,False
+249,Pimavanserin,Atypical antipsychotic,CHEMBL2111101,427.6,4.67,True,True,0.1424,0.2828,-0.1403,False,False
+250,Pitolisant,Histamine H3 antagonist,CHEMBL462605,295.9,4.17,True,True,0.143,0.2444,-0.1014,False,False
+251,Fenfluramine,Fenfluramine antiepileptic,CHEMBL87493,231.3,3.25,True,True,0.1436,0.1539,-0.0103,False,False
+252,Pyrantel pamoate,Antihelminthic,CHEMBL1626223,206.3,2.5,False,False,0.1442,0.2419,-0.0977,False,False
+253,Calcium gluconate,Calcium salt,CHEMBL2106119,195.1,-4.83,False,False,0.1447,0.2763,-0.1316,False,False
+254,Ibuprofen,NSAID,CHEMBL521,206.3,3.07,False,False,0.1453,0.0641,0.0812,False,False
+255,Trazodone,Serotonin antagonist and reputake inhibitor,CHEMBL621,371.9,2.36,True,False,0.1459,0.2014,-0.0555,False,False
+256,Fluconazole,Triazole antifungal,CHEMBL106,306.3,0.74,False,False,0.1465,0.2081,-0.0617,False,False
+257,Allopurinol,Xanthine Oxidase Inhibitor,CHEMBL1467,136.1,0.06,False,False,0.147,0.0499,0.0971,False,False
+258,Capecitabine,Fluoropyrimidine antimetabolite,CHEMBL1773,359.4,0.76,False,False,0.1476,0.2323,-0.0847,False,False
+259,Isoniazid,Mycolic acid synthesis inhibitor antibiotic,CHEMBL64,137.1,-0.31,False,False,0.1482,0.2064,-0.0582,False,False
+260,Azithromycin,Macrolide antibiotic,CHEMBL529,749.0,1.9,True,False,0.1487,0.1462,0.0025,False,False
+261,Ethosuximide,Succinamide antiepileptic,CHEMBL696,141.2,0.45,False,False,0.1493,0.2547,-0.1054,False,False
+262,Levofloxacin,Fluoroquinolone antibiotic,CHEMBL33,361.4,1.54,True,False,0.1499,0.2417,-0.0918,False,False
+263,Betaine,Glycine derivative,CHEMBL95889,118.2,-0.22,False,False,0.1505,0.1314,0.0191,False,False
+264,Ibandronate,Bisphosphonate,CHEMBL997,319.2,0.5,True,False,0.151,0.3362,-0.1851,False,False
+265,Dextromethorphan,Non-opioid centrally acting antitussive,CHEMBL52440,271.4,3.38,True,True,0.1516,0.1128,0.0388,False,False
+266,Fusidic acid,Fusidic acid antibiotic,CHEMBL374975,516.7,5.67,False,False,0.1522,0.3629,-0.2107,False,False
+267,Flurbiprofen,NSAID,CHEMBL563,244.3,3.68,False,False,0.1527,0.253,-0.1003,False,False
+268,Dexmethylphenidate,CNS stimulant,CHEMBL827,233.3,2.09,True,False,0.1533,0.2014,-0.0481,False,False
+269,Tetrabenazine,VMAT2 inhibitor,CHEMBL117785,317.4,3.24,True,True,0.1539,0.4317,-0.2778,False,False
+270,Loteprednol,Glucocorticoid,CHEMBL1200865,467.0,3.92,False,False,0.1545,0.4611,-0.3067,False,False
+271,Apalutamide,Androgen receptor inhibitor,CHEMBL3183409,477.4,3.53,False,False,0.155,0.3159,-0.1609,False,False
+273,Armodafinil,CNS stimulant,CHEMBL1201192,273.4,2.01,False,False,0.1562,0.1411,0.0151,False,False
+274,Loperamide,Peripheral opioid receptor agonist,CHEMBL841,477.0,5.09,True,True,0.1568,0.4115,-0.2547,False,True
+276,Alprostadil,Prostaglandin analog,CHEMBL495,354.5,3.48,False,False,0.1579,0.3518,-0.1939,False,False
+277,Felbamate,Carbamate antiepileptic,CHEMBL1094,238.2,0.96,False,False,0.1585,0.1655,-0.0071,False,False
+278,Mitoxantrone,Topoisomerase II inhibitor,CHEMBL58,444.5,-0.14,True,False,0.159,0.2952,-0.1362,False,False
+279,Amphotericin b,Polyene antifungal,CHEMBL267345,924.1,0.71,True,False,0.1596,0.118,0.0417,False,False
+280,Cevimeline,Muscarinic receptor agonist,CHEMBL168815,199.3,1.56,True,False,0.1602,0.3852,-0.225,False,False
+281,Protriptyline,Tricyclic antidepressant,CHEMBL668,263.4,4.3,True,True,0.1608,0.2008,-0.04,False,False
+282,Flurazepam,Benzodiazepine,CHEMBL968,387.9,4.0,True,True,0.1613,0.3947,-0.2333,False,False
+283,Maprotiline,Tetracyclic antidepressant,CHEMBL21731,277.4,4.21,True,True,0.1619,0.1201,0.0418,False,False
+284,Carvedilol,Beta blocker,CHEMBL723,406.5,3.74,True,True,0.1625,0.1493,0.0132,False,False
+285,Oxaprozin,NSAID,CHEMBL1071,293.3,4.03,False,False,0.163,0.3094,-0.1463,False,False
+286,Leucovorin,Folate analog,CHEMBL1679,473.4,-0.73,False,False,0.1636,0.1724,-0.0088,False,False
+287,Sulfamethoxazole,Sulfonamide antibiotic,CHEMBL443,253.3,1.37,False,False,0.1642,0.4731,-0.3089,False,False
+289,Terazosin,Alpha blocker,CHEMBL611,387.4,1.06,False,False,0.1653,0.3858,-0.2205,False,False
+290,Captopril,ACE inhibitor,CHEMBL1560,217.3,0.63,False,False,0.1659,0.1525,0.0134,False,False
+291,Tolterodine,Antimuscarinic,CHEMBL1382,325.5,5.34,True,True,0.1665,0.33,-0.1635,False,False
+292,Naproxen,NSAID,CHEMBL154,230.3,3.04,False,False,0.167,0.2076,-0.0405,False,False
+293,Ethionamide,Mycolic acid synthesis inhibitor antibiotic,CHEMBL1441,166.2,1.28,False,False,0.1676,0.37,-0.2024,False,False
+294,Vamorolone,Glucocorticoid,CHEMBL2348780,356.5,2.75,False,False,0.1682,0.3848,-0.2166,False,False
+296,Clocortolone,Glucocorticoid,CHEMBL2106011,453.0,3.57,False,False,0.1693,0.4301,-0.2608,False,False
+297,Arginine,Arginine,CHEMBL1200381,174.2,-1.34,True,False,0.1699,0.067,0.1029,False,False
+298,Fludarabine,Purine analog,CHEMBL1096882,365.2,-1.72,False,False,0.1705,0.4286,-0.2581,False,False
+299,Chlorambucil,Nitrogen mustard,CHEMBL515,304.2,3.38,False,False,0.1711,0.3714,-0.2004,False,False
+300,Esmolol,Beta blocker,CHEMBL768,295.4,1.53,True,False,0.1716,0.223,-0.0513,False,False
+302,Betaxolol,Beta blocker,CHEMBL423,307.4,2.39,True,False,0.1728,0.3807,-0.2079,False,False
+303,Docusate,Emollient laxative,CHEMBL1477036,422.6,4.15,False,False,0.1733,0.5307,-0.3574,False,False
+304,Warfarin,Vitamin K antagonist,CHEMBL1464,308.3,3.61,False,False,0.1739,0.3104,-0.1365,False,False
+305,Nifedipine,Dihydropyridine calcium channel blocker,CHEMBL193,346.3,2.18,False,False,0.1745,0.1305,0.044,False,False
+306,Droperidol,Typical antipsychotic,CHEMBL1108,379.4,3.68,True,True,0.1751,0.3904,-0.2153,False,False
+307,Cloxacillin,Penicillin,CHEMBL891,435.9,2.55,False,False,0.1756,0.4994,-0.3238,False,False
+308,Mitotane,Steroidogenesis inhibitor,CHEMBL1670,320.0,5.93,False,False,0.1762,0.2299,-0.0537,False,False
+309,Ifosfamide,Nitrogen mustard,CHEMBL1024,261.1,1.88,False,False,0.1768,0.2638,-0.087,False,False
+310,Brinzolamide,Carbonic anhydrase inhibitor,CHEMBL220491,383.5,0.09,True,False,0.1773,0.4683,-0.2909,False,False
+311,Loratadine,Histamine H1 antagonist,CHEMBL998,382.9,4.89,False,False,0.1779,0.1601,0.0178,False,False
+312,Phentolamine,Alpha blocker,CHEMBL597,281.4,2.84,False,False,0.1785,0.4066,-0.2281,False,False
+313,Letrozole,Aromatase inhibitor,CHEMBL1444,285.3,2.66,False,False,0.1791,0.3651,-0.1861,False,False
+314,Imatinib,BCR-ABL inhibitor,CHEMBL941,493.6,4.59,True,True,0.1796,0.2586,-0.0789,False,False
+315,Nimodipine,Dihydropyridine calcium channel blocker,CHEMBL1428,418.4,2.97,False,False,0.1802,0.1917,-0.0115,False,False
+316,Phendimetrazine,CNS stimulant,CHEMBL1615439,191.3,2.08,True,False,0.1808,0.3016,-0.1208,False,False
+317,Desvenlafaxine,SNRI antidepressant,CHEMBL1118,263.4,2.73,True,False,0.1814,0.3016,-0.1202,False,False
+318,Misoprostol,Prostaglandin analog,CHEMBL606,382.5,3.95,False,False,0.1819,0.2583,-0.0763,False,False
+319,Terbutaline,Short acting beta-2 agonist,CHEMBL1760,225.3,1.52,True,False,0.1825,0.1974,-0.0149,False,False
+320,Topotecan,Topoisomerase I inhibitor,CHEMBL84,421.5,1.85,True,False,0.1831,0.3046,-0.1215,False,False
+322,Dipyridamole,Non-selective PDE inhibitor,CHEMBL932,504.6,-0.02,False,False,0.1842,0.1977,-0.0135,False,False
+323,Dinoprostone,Prostaglandin analog,CHEMBL548,352.5,3.25,False,False,0.1848,0.1055,0.0792,False,False
+324,Phenylephrine,Alpha-adrenergic agonist,CHEMBL1215,167.2,0.65,True,False,0.1854,0.1275,0.0578,False,False
+325,Atorvastatin,Statin,CHEMBL1487,558.7,6.31,False,False,0.1859,0.1563,0.0296,False,False
+326,Spironolactone,Mineralocorticoid Receptor Antagonist,CHEMBL1393,416.6,4.85,False,False,0.1865,0.2125,-0.026,False,False
+327,Tretinoin,Retinoid,CHEMBL38,300.4,5.6,False,False,0.1871,0.2342,-0.0471,False,False
+328,Lindane,Pediculicide / Scabicide,CHEMBL15891,290.8,3.64,False,False,0.1876,0.2158,-0.0281,False,False
+329,Domperidone,Dopamine antagonist,CHEMBL219916,425.9,3.35,True,True,0.1882,0.1837,0.0045,False,False
+330,Nizatidine,Histamine H2 antagonist,CHEMBL3183075,331.5,1.32,True,False,0.1888,0.3644,-0.1756,False,False
+331,Testosterone,Androgen,CHEMBL386630,288.4,3.88,False,False,0.1894,0.1744,0.015,False,False
+334,Isoflurane,Inhaled general anesthetic,CHEMBL1256,184.5,2.35,False,False,0.1911,0.0881,0.103,False,False
+335,Rizatriptan,Triptan antimigraine,CHEMBL905,269.4,1.91,True,False,0.1916,0.383,-0.1914,False,False
+336,Capsaicin,TRPV1 agonist,CHEMBL294199,305.4,3.79,False,False,0.1922,0.0936,0.0986,False,False
+337,Fluticasone,Glucocorticoid,CHEMBL1201396,444.5,3.47,False,False,0.1928,0.179,0.0138,False,False
+338,Cefradine,Cephalosporin,CHEMBL1604,349.4,0.35,True,False,0.1934,0.3184,-0.1251,False,False
+339,Abiraterone,Androgen synthesis inhibitor,CHEMBL254328,349.5,5.4,False,False,0.1939,0.3992,-0.2053,False,False
+340,Tamoxifen,SERM,CHEMBL83,371.5,6.0,True,True,0.1945,0.1465,0.048,True,False
+342,Dapsone,Dapsone,CHEMBL1043,248.3,1.68,False,False,0.1957,0.3517,-0.156,False,False
+343,Hydrocodone,Opioid,CHEMBL1457,299.4,1.93,True,False,0.1962,0.2051,-0.0088,False,False
+345,Estramustine,Estradiol–nitrogen mustard conjugate,CHEMBL1756,520.4,5.3,False,False,0.1974,0.4805,-0.2832,False,False
+346,Ezetimibe,NPC1L1 transporter inhibitor,CHEMBL1138,409.4,4.89,False,False,0.1979,0.3296,-0.1316,False,False
+347,Dalfampridine,Neuronal potassium channel blocker,CHEMBL284348,94.1,0.66,False,False,0.1985,0.1235,0.075,False,False
+349,Enzalutamide,Androgen receptor inhibitor,CHEMBL1082407,464.4,3.99,False,False,0.1997,0.3461,-0.1464,False,False
+350,Diflunisal,NSAID,CHEMBL898,250.2,3.04,False,False,0.2002,0.2755,-0.0753,False,False
+351,Dronabinol,Cannabinoid,CHEMBL465,314.5,5.74,False,False,0.2008,0.14,0.0608,False,False
+352,Dihydrocodeine,Opioid,CHEMBL1595,301.4,1.73,True,False,0.2014,0.2233,-0.022,False,False
+353,Erythromycin,Macrolide antibiotic,CHEMBL532,733.9,1.79,True,False,0.2019,0.1315,0.0704,False,False
+354,Streptomycin,Aminoglycoside antibiotic,CHEMBL372795,581.6,-8.16,True,False,0.2025,0.1531,0.0494,False,False
+355,Simvastatin,Statin,CHEMBL1064,418.6,4.59,False,False,0.2031,0.1441,0.059,False,True
+356,Tetracycline,Tetracycline antibiotic,CHEMBL1440,444.4,-0.21,True,False,0.2037,0.2461,-0.0424,False,False
+357,Isoxsuprine,Beta-adrenergic agonist,CHEMBL1197051,301.4,2.87,True,False,0.2042,0.3728,-0.1686,False,False
+358,Cholic acid,Bile acid,CHEMBL205596,408.6,3.45,False,False,0.2048,0.3256,-0.1207,False,False
+359,Metoclopramide,Dopamine antagonist,CHEMBL86,299.8,2.0,True,False,0.2054,0.143,0.0624,False,False
+360,Trimipramine,Tricyclic antidepressant,CHEMBL644,294.4,4.12,True,True,0.2059,0.4056,-0.1997,False,False
+361,Brexpiprazole,Atypical antipsychotic,CHEMBL2105760,433.6,4.72,True,True,0.2065,0.1156,0.0909,False,False
+362,Anagrelide,PDE-3 inhibitor,CHEMBL760,256.1,1.93,False,False,0.2071,0.264,-0.0569,False,False
+363,Solifenacin,M3 antimuscarinic,CHEMBL1734,362.5,3.86,True,True,0.2077,0.2702,-0.0625,False,False
+365,Papaverine,PDE-4 inhibitor,CHEMBL19224,339.4,3.86,False,False,0.2088,0.1894,0.0194,False,False
+366,Clomethiazole,Non-benzodiazepine sedative,CHEMBL315795,161.7,2.23,False,False,0.2094,0.0857,0.1236,False,False
+367,Ramelteon,Melatonin receptor agonist,CHEMBL1218,259.3,2.57,False,False,0.21,0.1727,0.0372,False,False
+368,Aceclofenac,NSAID,CHEMBL93645,354.2,3.91,False,False,0.2105,0.1842,0.0263,False,False
+370,Tazarotene,Retinoid,CHEMBL1657,351.5,4.43,False,False,0.2117,0.3436,-0.132,False,False
+371,Prazosin,Alpha blocker,CHEMBL2,383.4,1.78,False,False,0.2122,0.1207,0.0915,False,False
+372,Chlorthalidone,Thiazide diuretic,CHEMBL1055,338.8,0.92,False,False,0.2128,0.2684,-0.0556,False,False
+373,Albuterol,Short acting beta-2 agonist,CHEMBL714,239.3,1.31,True,False,0.2134,0.2754,-0.0621,False,False
+374,Floxuridine,Fluoropyrimidine antimetabolite,CHEMBL917,246.2,-1.68,False,False,0.214,0.4591,-0.2451,False,False
+376,Vandetanib,VEGFR multikinase inhibitor,CHEMBL24828,475.4,4.43,True,True,0.2151,0.4169,-0.2018,False,False
+377,Hydroxyzine,Histamine H1 antagonist,CHEMBL896,374.9,3.06,True,True,0.2157,0.1073,0.1084,False,False
+378,Tacrolimus,Calcineurin inhibitor,CHEMBL269732,804.0,4.64,False,False,0.2162,0.2377,-0.0215,False,False
+379,Nonoxynol-9,Spermicide,CHEMBL1410,616.8,4.48,False,False,0.2168,0.4113,-0.1945,False,False
+380,Iloperidone,Atypical antipsychotic,CHEMBL14376,426.5,4.83,True,True,0.2174,0.1599,0.0575,False,False
+381,Oxymetholone,Androgen-anabolic steroid,CHEMBL1200585,332.5,4.4,False,False,0.218,0.3918,-0.1739,False,False
+382,Etomidate,Non-barbiturate hypnotic,CHEMBL681,244.3,2.67,False,False,0.2185,0.1086,0.1099,False,False
+383,Carteolol,Beta blocker,CHEMBL839,292.4,1.7,True,False,0.2191,0.212,0.0071,False,False
+384,Ropivacaine,Amide local anesthetic,CHEMBL1077896,274.4,3.51,True,True,0.2197,0.1728,0.0469,False,False
+385,Sildenafil,PDE-5 inhibitor,CHEMBL192,474.6,1.61,True,False,0.2203,0.1081,0.1121,False,False
+386,Nitrazepam,Benzodiazepine,CHEMBL13209,281.3,2.38,False,False,0.2208,0.1898,0.0311,False,False
+387,Rotigotine,Dopamine agonist,CHEMBL1303,315.5,4.27,True,True,0.2214,0.2203,0.0011,False,False
+388,Midodrine,Alpha-adrenergic agonist,CHEMBL1201212,254.3,-0.19,True,False,0.222,0.3203,-0.0984,False,False
+389,Nicotinamide,Vitamin B3,CHEMBL1140,122.1,0.18,False,False,0.2225,0.1976,0.025,False,False
+390,Dofetilide,Class III antiarrhythmic,CHEMBL473,441.6,1.98,True,False,0.2231,0.4531,-0.23,False,False
+391,Frovatriptan,Triptan antimigraine,CHEMBL1279,243.3,1.34,True,False,0.2237,0.5727,-0.349,False,False
+393,Carbetocin,Oxytocin analog,CHEMBL3301668,988.2,-2.5,False,False,0.2248,0.6713,-0.4464,False,False
+395,Meloxicam,NSAID,CHEMBL599,351.4,1.95,False,False,0.226,0.2703,-0.0443,False,False
+396,Naratriptan,Triptan antimigraine,CHEMBL1278,335.5,2.07,True,False,0.2265,0.3942,-0.1676,False,False
+397,Fludrocortisone,Mineralocorticoid,CHEMBL1201010,422.5,2.44,False,False,0.2271,0.3999,-0.1728,False,False
+398,Bortezomib,Proteasome inhibitor,CHEMBL325041,384.2,0.36,False,False,0.2277,0.324,-0.0963,False,False
+399,Tramadol,Opioid,CHEMBL1237044,263.4,2.63,True,False,0.2283,0.1017,0.1266,False,False
+400,Prilocaine,Amide local anesthetic,CHEMBL1194,220.3,2.32,True,False,0.2288,0.3357,-0.1068,False,False
+401,Acebutolol,Beta blocker,CHEMBL642,336.4,2.37,True,False,0.2294,0.211,0.0184,False,False
+402,Mechlorethamine,Nitrogen mustard,CHEMBL427,156.1,1.4,True,False,0.23,0.2342,-0.0042,False,False
+403,Raloxifene,SERM,CHEMBL81,473.6,6.08,True,True,0.2305,0.2571,-0.0265,False,False
+404,Carbimazole,Thyroperoxidase inhibitor,CHEMBL508102,186.2,1.56,False,False,0.2311,0.6489,-0.4178,False,False
+405,Trabectedin,Alkylating agent,CHEMBL450449,761.9,3.41,True,True,0.2317,0.3456,-0.1139,False,False
+406,Lisdexamfetamine,Amphetamine and derivatives,CHEMBL1201222,263.4,1.19,True,False,0.2323,0.2071,0.0252,False,False
+407,Pentobarbital,Barbiturate,CHEMBL448,226.3,1.18,False,False,0.2328,0.2441,-0.0112,False,False
+409,Piroxicam,NSAID,CHEMBL527,331.4,1.58,False,False,0.234,0.1104,0.1235,False,False
+410,Budesonide,Glucocorticoid,CHEMBL1370,430.5,2.72,False,False,0.2346,0.1895,0.045,False,True
+411,Sulindac,NSAID,CHEMBL15770,356.4,4.37,False,False,0.2351,0.1828,0.0524,False,False
+413,Gepirone,Azapirone antidepressant,CHEMBL284092,359.5,1.55,True,False,0.2363,0.2681,-0.0318,False,False
+414,Methadone,Opioid,CHEMBL651,309.5,4.29,True,True,0.2368,0.3557,-0.1188,False,False
+415,Halcinonide,Glucocorticoid,CHEMBL1200845,455.0,3.89,False,False,0.2374,0.3804,-0.143,False,False
+416,Benzphetamine,Amphetamine and derivatives,CHEMBL3545985,239.4,3.75,True,True,0.238,0.2381,-0.0001,False,False
+417,Sotalol,Class III antiarrhythmic,CHEMBL471,272.4,1.09,True,False,0.2386,0.2726,-0.034,False,False
+418,Buprenorphine,Opioid,CHEMBL511142,467.7,4.41,True,True,0.2391,0.3329,-0.0938,False,False
+419,Pindolol,Beta blocker,CHEMBL500,248.3,1.91,True,False,0.2397,0.2954,-0.0557,False,False
+420,Phenoxybenzamine,Alpha blocker,CHEMBL753,303.8,4.19,True,True,0.2403,0.3704,-0.1302,False,False
+421,Desonide,Glucocorticoid,CHEMBL1201109,416.5,2.33,False,False,0.2408,0.3125,-0.0716,False,False
+422,Diphenhydramine,Histamine H1 antagonist,CHEMBL657,255.4,3.35,True,True,0.2414,0.2462,-0.0048,False,False
+423,Zinc acetate,Copper chelating agent,CHEMBL1200928,59.0,-1.24,False,False,0.242,0.2548,-0.0128,False,False
+424,Remimazolam,Benzodiazepine,CHEMBL4297526,439.3,4.18,False,False,0.2426,0.2031,0.0395,False,False
+425,Alendronic acid,Bisphosphonate,CHEMBL870,249.1,-1.27,True,False,0.2431,0.3627,-0.1196,False,False
+426,Dolasetron,Serotonin 5-HT3 antagonist antiemetic,CHEMBL2368925,324.4,2.52,True,False,0.2437,0.2864,-0.0427,False,False
+427,Clarithromycin,Macrolide antibiotic,CHEMBL1741,748.0,2.44,True,False,0.2443,0.1379,0.1064,False,False
+428,Tromethamine,Alkalizing agent,CHEMBL1200391,121.1,-2.34,True,False,0.2449,0.3086,-0.0637,False,False
+429,Bimatoprost,Prostaglandin analog,CHEMBL1200963,415.6,3.15,False,False,0.2454,0.6282,-0.3828,False,False
+430,Dicyclomine,Antimuscarinic,CHEMBL1123,309.5,4.4,True,True,0.246,0.4455,-0.1995,False,False
+431,Amikacin,Aminoglycoside antibiotic,CHEMBL177,585.6,-8.42,True,False,0.2466,0.23,0.0166,False,False
+432,Fluvoxamine,SSRI antidepressant,CHEMBL814,318.3,3.2,True,True,0.2471,0.1768,0.0704,False,False
+433,Procarbazine,Alkylating agent,CHEMBL1321,221.3,1.05,False,False,0.2477,0.3286,-0.0809,False,False
+434,Tenoxicam,NSAID,CHEMBL302795,337.4,1.64,False,False,0.2483,0.3513,-0.103,False,False
+435,Gemcitabine,Pyrimidine analog,CHEMBL888,263.2,-1.29,False,False,0.2489,0.3971,-0.1482,False,False
+436,Darifenacin,M3 antimuscarinic,CHEMBL1346,426.6,3.96,True,True,0.2494,0.4084,-0.159,False,False
+437,Potassium iodide,Thyroid hormone synthesis inhibitor,CHEMBL1141,126.9,-3.0,False,False,0.25,0.344,-0.094,False,False
+438,Ergotamine,Ergot alkaloid,CHEMBL442,581.7,1.99,True,False,0.2506,0.3248,-0.0742,False,False
+439,Cytarabine,Pyrimidine analog,CHEMBL803,243.2,-2.56,False,False,0.2511,0.3272,-0.076,False,False
+440,Mecamylamine,nAChR antagonist (neuronal),CHEMBL267936,167.3,2.42,True,False,0.2517,0.3093,-0.0576,False,False
+441,Amoxicillin,Penicillin,CHEMBL1082,365.4,0.02,True,False,0.2523,0.3929,-0.1406,False,False
+442,Enalapril,ACE inhibitor,CHEMBL578,376.5,1.6,True,False,0.2529,0.2794,-0.0265,False,False
+443,Nelarabine,Purine analog,CHEMBL1201112,297.3,-1.97,False,False,0.2534,0.5015,-0.248,False,False
+444,Melphalan,Nitrogen mustard,CHEMBL852,305.2,1.93,True,False,0.254,0.4654,-0.2114,False,False
+446,Cimetidine,Histamine H2 antagonist,CHEMBL30,252.3,0.6,False,False,0.2551,0.1344,0.1207,False,False
+447,Acetaminophen,Other analgesic,CHEMBL112,151.2,1.35,False,False,0.2557,0.0349,0.2208,False,False
+448,Zolpidem,Nonbenzodiazepine sedative (Z-drug),CHEMBL911,307.4,3.25,False,False,0.2563,0.2533,0.003,False,False
+449,Levobunolol,Beta blocker,CHEMBL1201237,291.4,2.33,True,False,0.2569,0.5577,-0.3009,False,False
+450,Lodoxamide,Other antiallergic,CHEMBL1201266,311.6,0.26,False,False,0.2574,0.5969,-0.3395,False,False
+451,Chlordiazepoxide,Benzodiazepine,CHEMBL451,299.8,2.95,False,False,0.258,0.1545,0.1035,False,False
+452,Tolbutamide,Sulfonylurea,CHEMBL782,270.4,1.78,False,False,0.2586,0.1561,0.1025,False,False
+453,Erlotinib,EGFR inhibitor,CHEMBL553,393.4,3.41,False,False,0.2592,0.3574,-0.0982,False,False
+454,Celecoxib,NSAID,CHEMBL118,381.4,3.51,False,False,0.2597,0.143,0.1167,False,False
+456,Meperidine,Opioid,CHEMBL607,247.3,2.21,True,False,0.2609,0.1708,0.09,False,False
+457,Bacitracin,Bacitracin,CHEMBL1200558,1422.7,-1.68,True,False,0.2614,0.6323,-0.3708,False,False
+458,Fenofibrate,Fibrate,CHEMBL672,360.8,4.68,False,False,0.262,0.2061,0.0559,False,False
+459,Thiotepa,Aziridine,CHEMBL671,189.2,0.16,False,False,0.2626,0.3039,-0.0413,False,False
+460,Terlipressin,Vasopressin analog,CHEMBL2135460,1227.4,-6.98,True,False,0.2632,0.2986,-0.0355,False,False
+461,Dacomitinib,EGFR inhibitor,CHEMBL2110732,469.9,5.16,True,True,0.2637,0.2902,-0.0264,False,False
+462,Estradiol,Estrogen agonist,CHEMBL135,272.4,3.61,False,False,0.2643,0.2535,0.0108,False,False
+463,Oliceridine,Opioid,CHEMBL2443262,386.6,4.69,True,True,0.2649,0.1712,0.0937,False,False
+464,Clopidogrel,P2Y12 antagonist,CHEMBL1771,321.8,3.67,True,True,0.2654,0.1687,0.0968,False,False
+467,Nadolol,Beta blocker,CHEMBL521606,309.4,0.63,True,False,0.2672,0.4423,-0.1751,False,False
+468,Chlorothiazide,Thiazide diuretic,CHEMBL842,295.7,-0.06,False,False,0.2677,0.2491,0.0186,False,False
+469,Diazoxide,K-ATP channel agonist,CHEMBL181,230.7,1.68,False,False,0.2683,0.1084,0.1599,False,False
+470,Risedronic acid,Bisphosphonate,CHEMBL923,283.1,-0.37,False,False,0.2689,0.4594,-0.1905,False,False
+471,Doxapram,Respiratory stimulant,CHEMBL1754,378.5,3.17,True,True,0.2695,0.1773,0.0922,False,False
+472,Oxazepam,Benzodiazepine,CHEMBL568,286.7,2.45,False,False,0.27,0.2792,-0.0091,False,False
+473,Midostaurin,FLT3 inhibitor,CHEMBL608533,570.6,5.91,False,False,0.2706,0.4355,-0.1649,False,False
+474,Ivabradine,If-channel inhibitor,CHEMBL471737,468.6,3.31,True,True,0.2712,0.351,-0.0798,False,False
+475,Levamlodipine,Dihydropyridine calcium channel blocker,CHEMBL2111097,408.9,2.27,True,False,0.2717,0.3078,-0.0361,False,False
+476,Deferoxamine,Iron-chelating agent,CHEMBL556,560.7,0.92,True,False,0.2723,0.1422,0.1302,False,False
+477,Sirolimus,mTOR inhibitor,CHEMBL413,914.2,6.18,False,False,0.2729,0.1404,0.1325,False,False
+478,Ibutilide,Class III antiarrhythmic,CHEMBL533,384.6,4.16,True,True,0.2735,0.2855,-0.012,False,False
+479,Lenalidomide,Immunomodulatory imide drug (IMiD),CHEMBL848,259.3,0.03,False,False,0.274,0.2664,0.0077,False,False
+480,Atovaquone,Cytochrome bc1 inhibitor,CHEMBL1450,366.8,5.51,False,False,0.2746,0.285,-0.0104,False,False
+481,Dihydroergotamine,Ergot alkaloid,CHEMBL1732,583.7,2.08,True,False,0.2752,0.3893,-0.1141,False,False
+482,Dutasteride,5 Alpha-Reductase inhibitor,CHEMBL1200969,528.5,6.58,False,False,0.2757,0.4595,-0.1838,False,False
+483,Esomeprazole,Proton pump inhibitor (PPI),CHEMBL1201320,345.4,2.9,False,False,0.2763,0.3097,-0.0334,False,False
+484,Nitisinone,4-Hydroxyphenylpyruvate Dioxygenase inhibitor,CHEMBL1337,329.2,2.73,False,False,0.2769,0.4227,-0.1458,False,False
+485,Zinc oxide,Miscellaneous topical agent,CHEMBL3988900,16.0,-0.12,False,False,0.2775,0.5113,-0.2339,False,False
+486,Pemetrexed,Folate antimetabolite,CHEMBL225072,427.4,0.67,False,False,0.278,0.3961,-0.1181,False,False
+487,Phentermine,CNS stimulant,CHEMBL1574,149.2,1.97,True,False,0.2786,0.1421,0.1366,False,False
+488,Isoprenaline,Beta-adrenergic agonist,CHEMBL434,211.3,1.13,True,False,0.2792,0.1517,0.1274,False,False
+490,Labetalol,Beta blocker,CHEMBL429,328.4,2.14,True,False,0.2803,0.3139,-0.0336,False,False
+491,Pioglitazone,Thiazolidinedione,CHEMBL595,356.4,3.16,False,False,0.2809,0.1424,0.1384,False,False
+493,Amoxapine,Tricyclic antidepressant,CHEMBL1113,313.8,3.43,True,True,0.282,0.4551,-0.173,False,False
+494,Safinamide,MAO-B inhibitor,CHEMBL396778,302.3,2.37,True,False,0.2826,0.1648,0.1178,False,False
+495,Ceftazidime,Cephalosporin,CHEMBL44354,546.6,-1.3,False,False,0.2832,0.3084,-0.0253,False,False
+496,Furosemide,Loop diuretic,CHEMBL35,330.7,1.89,False,False,0.2838,0.1272,0.1566,False,False
+497,Pantoprazole,Proton pump inhibitor (PPI),CHEMBL1502,383.4,2.88,False,False,0.2843,0.3524,-0.0681,False,False
+498,Butorphanol,Opioid,CHEMBL33986,327.5,3.37,True,True,0.2849,0.5324,-0.2475,False,False
+499,Nitrous oxide,Nitrous oxide inhaled anesthetic,CHEMBL1234579,44.0,-0.16,False,False,0.2855,0.2502,0.0353,False,False
+500,Procainamide,Class Ia antiarrhythmic,CHEMBL640,235.3,1.34,True,False,0.286,0.2654,0.0207,False,False
+501,Fentanyl,Opioid,CHEMBL596,336.5,4.14,True,True,0.2866,0.1212,0.1654,False,False
+502,Lactulose,Osmotic laxative,CHEMBL296306,342.3,-5.4,False,False,0.2872,0.3496,-0.0625,False,False
+503,Pentazocine,Opioid,CHEMBL100116,285.4,3.88,True,True,0.2878,0.4037,-0.116,False,False
+504,Metronidazole,Nitroimidazole antibiotic,CHEMBL137,171.2,0.09,False,False,0.2883,0.1906,0.0977,False,False
+505,Vortioxetine,SSRI antidepressant,CHEMBL2104993,298.5,3.86,True,True,0.2889,0.1083,0.1806,False,False
+506,Zopiclone,Nonbenzodiazepine sedative (Z-drug),CHEMBL135400,388.8,1.57,True,False,0.2895,0.5411,-0.2516,False,False
+507,Guaifenesin,Expectorant,CHEMBL980,198.2,0.43,False,False,0.29,0.116,0.174,False,False
+508,Brensocatib,DPP1 inhibitor,CHEMBL3900409,420.5,1.73,True,False,0.2906,0.578,-0.2873,False,False
+510,Tiopronin,Cysteine binding agent,CHEMBL1314,163.2,-0.49,False,False,0.2918,0.3253,-0.0335,False,False
+511,Promethazine,H1 Antihistamine antiemetic,CHEMBL643,284.4,4.24,True,True,0.2923,0.1914,0.1009,False,False
+513,Fenoldopam,Dopamine agonist,CHEMBL588,305.8,2.73,True,False,0.2935,0.3086,-0.0151,False,False
+514,Acamprosate,Alcohol abstinence tool,CHEMBL1201293,181.2,-0.6,False,False,0.2941,0.3931,-0.099,False,False
+515,Prucalopride,Serotonin 5-HT4 receptor agonist,CHEMBL117287,367.9,2.09,True,False,0.2946,0.3279,-0.0333,False,False
+516,Rosuvastatin,Statin,CHEMBL1496,481.5,2.4,False,False,0.2952,0.2676,0.0276,False,False
+517,Levomilnacipran,SNRI antidepressant,CHEMBL99946,246.4,1.77,True,False,0.2958,0.3285,-0.0327,False,False
+518,Varenicline,Partial nicotinic receptor agonist,CHEMBL1076903,211.3,1.8,True,False,0.2963,0.3154,-0.0191,False,False
+519,Bezafibrate,Fibrate,CHEMBL264374,361.8,3.55,False,False,0.2969,0.2909,0.006,False,False
+520,Propantheline,Antimuscarinic,CHEMBL1180725,368.5,4.73,False,False,0.2975,0.2017,0.0958,False,False
+521,Moxifloxacin,Fluoroquinolone antibiotic,CHEMBL32,401.4,2.37,True,False,0.2981,0.2753,0.0227,False,False
+522,Glycopyrronium,Antimuscarinic,CHEMBL1201335,318.4,2.46,False,False,0.2986,0.18,0.1186,False,False
+523,Clobazam,Benzodiazepine,CHEMBL70418,300.7,3.37,False,False,0.2992,0.2157,0.0835,False,False
+524,Vancomycin,Glycopeptide antibiotic,CHEMBL262777,1449.3,0.11,True,False,0.2998,0.2289,0.0709,False,False
+525,Cannabidiol,Cannabinoid,CHEMBL190461,314.5,5.85,False,False,0.3003,0.034,0.2664,False,False
+527,Lenvatinib,VEGFR multikinase inhibitor,CHEMBL1289601,426.9,4.07,False,False,0.3015,0.2686,0.0329,False,False
+528,Nicardipine,Dihydropyridine calcium channel blocker,CHEMBL1484,479.5,3.68,True,True,0.3021,0.2408,0.0613,False,False
+529,Eltrombopag,TPO receptor agonist,CHEMBL461101,442.5,4.56,False,False,0.3026,0.7582,-0.4555,False,False
+530,Mycophenolate mofetil,Purine synthesis inhibitor,CHEMBL1456,433.5,2.52,True,False,0.3032,0.3156,-0.0124,False,False
+531,Mifepristone,Progesterone receptor inhibitor,CHEMBL1276308,429.6,5.41,False,False,0.3038,0.2146,0.0892,False,False
+533,Rimantadine,Viral M2 inhibitor,CHEMBL959,179.3,2.55,True,False,0.3049,0.6134,-0.3085,False,False
+534,Isosorbide mononitrate,Nitrate vasodilator,CHEMBL1311,191.1,-1.28,False,False,0.3055,0.3334,-0.0279,False,False
+535,Larotrectinib,NTRK inhibitor,CHEMBL3889654,428.4,2.95,False,False,0.3061,0.5818,-0.2757,False,False
+536,Phenindione,Vitamin K antagonist,CHEMBL711,222.2,2.85,False,False,0.3066,0.2819,0.0248,False,False
+537,Selenium sulfide,Topical antifungal,CHEMBL1200680,143.1,0.92,False,False,0.3072,0.631,-0.3238,False,False
+538,Hydroxyprogesterone caproate,Progestin analog,CHEMBL1200848,428.6,5.97,False,False,0.3078,0.4865,-0.1788,False,False
+539,Zaleplon,Nonbenzodiazepine sedative (Z-drug),CHEMBL1521,305.3,2.64,False,False,0.3084,0.4585,-0.1501,False,False
+540,Eplerenone,Mineralocorticoid Receptor Antagonist,CHEMBL1095097,414.5,3.12,False,False,0.3089,0.5744,-0.2655,False,False
+541,Nilutamide,Androgen receptor inhibitor,CHEMBL1274,317.2,2.45,False,False,0.3095,0.4552,-0.1457,False,False
+542,Brompheniramine,Histamine H1 antagonist,CHEMBL811,319.2,3.93,True,True,0.3101,0.2986,0.0114,False,False
+543,Mannitol,Osmotic diuretic,CHEMBL689,182.2,-3.59,False,False,0.3106,0.3281,-0.0175,False,False
+544,Irinotecan,Topoisomerase I inhibitor,CHEMBL481,586.7,4.09,True,True,0.3112,0.2546,0.0566,False,False
+545,Daprodustat,Hypoxia-Inducible Factor Prolyl Hydroxylase Inhibitor,CHEMBL3544988,393.4,1.26,False,False,0.3118,0.3601,-0.0484,False,False
+546,Nefazodone,Serotonin antagonist and reputake inhibitor,CHEMBL623,470.0,3.55,True,True,0.3124,0.2929,0.0195,False,False
+547,Lusutrombopag,TPO receptor agonist,CHEMBL2107831,591.6,8.52,False,False,0.3129,0.4466,-0.1336,False,False
+548,Methyltestosterone,Androgen,CHEMBL1395,302.5,4.27,False,False,0.3135,0.4418,-0.1283,False,False
+549,Trifluridine,Viral DNA synthesis inhibitor,CHEMBL1129,296.2,-0.8,False,False,0.3141,0.5503,-0.2362,False,False
+550,Ephedrine,Ephedrine and derivatives,CHEMBL211456,165.2,1.33,True,False,0.3146,0.163,0.1516,False,False
+552,Sitagliptin,DPP-4 inhibitor,CHEMBL1422,407.3,2.02,True,False,0.3158,0.266,0.0498,False,False
+553,Riociguat,sGC stimulator,CHEMBL2107834,422.4,2.44,False,False,0.3164,0.2525,0.0638,False,False
+554,Torsemide,Loop diuretic,CHEMBL1148,348.4,2.53,False,False,0.3169,0.1814,0.1355,False,False
+555,Ranitidine,Histamine H2 antagonist,CHEMBL1790041,314.4,1.46,True,False,0.3175,0.3176,-0.0001,False,False
+556,Methoxsalen,Psorelan (PUVA),CHEMBL416,216.2,2.55,False,False,0.3181,0.3462,-0.0281,False,False
+557,Aminophylline,Methylxanthine,CHEMBL190,180.2,-1.04,False,False,0.3186,0.1661,0.1526,False,False
+558,Articaine,Amide local anesthetic,CHEMBL1093,284.4,2.17,True,False,0.3192,0.3695,-0.0503,False,False
+559,Pizotifen,Pizotifen,CHEMBL294951,295.5,4.37,True,True,0.3198,0.3665,-0.0467,False,False
+560,Pixantrone,Topoisomerase II inhibitor,CHEMBL167731,325.4,0.6,True,False,0.3204,0.6046,-0.2843,False,False
+561,Desloratadine,Histamine H1 antagonist,CHEMBL1172,310.8,4.02,True,True,0.3209,0.3714,-0.0505,False,False
+562,Benzocaine,Ester local anesthetic,CHEMBL278172,165.2,1.45,False,False,0.3215,0.479,-0.1575,False,False
+563,Tetracaine,Ester local anesthetic,CHEMBL698,264.4,2.62,True,False,0.3221,0.4882,-0.1661,False,False
+564,Moxonidine,Imidazoline Receptor Agonist,CHEMBL19236,241.7,0.82,False,False,0.3227,0.2178,0.1048,False,False
+565,Tetryzoline,Alpha-adrenergic agonist,CHEMBL1266,200.3,2.11,False,False,0.3232,0.4427,-0.1195,False,False
+566,Ganciclovir,Viral DNA synthesis inhibitor,CHEMBL182,255.2,-1.97,False,False,0.3238,0.2166,0.1072,False,False
+567,Triazolam,Benzodiazepine,CHEMBL646,343.2,4.23,False,False,0.3244,0.4317,-0.1073,False,False
+568,Bendroflumethiazide,Thiazide diuretic,CHEMBL1684,421.4,1.63,False,False,0.3249,0.3741,-0.0492,False,False
+569,Metformin,Biguanide,CHEMBL1431,129.2,-1.03,False,False,0.3255,0.1321,0.1934,False,False
+570,Propylthiouracil,Thyroid hormone synthesis inhibitor,CHEMBL1518,170.2,1.38,False,False,0.3261,0.3331,-0.007,False,False
+571,Potassium citrate,Calculi Dissolution Agent,CHEMBL1200458,189.1,-5.25,False,False,0.3267,0.419,-0.0923,False,False
+572,Tucatinib,HER2 / ERBB2-selective inhibitor,CHEMBL3989868,480.5,5.09,False,False,0.3272,0.6128,-0.2856,False,False
+573,Aminolevulinic acid,PDT photosensitizer,CHEMBL601,131.1,-0.62,True,False,0.3278,0.4442,-0.1164,False,False
+574,Tryptophan,Tryptophan,CHEMBL54976,204.2,1.12,True,False,0.3284,0.1748,0.1535,False,False
+575,Pyrazinamide,Pyrazinamide antitubercular,CHEMBL614,123.1,-0.42,False,False,0.3289,0.3136,0.0154,False,False
+577,Pyrithione,Metal-chelating antimicrobial,CHEMBL1356238,127.2,0.61,False,False,0.3301,0.4307,-0.1006,False,False
+578,Liraglutide,GLP-1 receptor agonist,CHEMBL4084119,3751.3,-10.16,True,False,0.3307,0.4973,-0.1666,False,False
+579,Netarsudil,Rho kinase inhibitor,CHEMBL4594250,453.5,4.89,True,True,0.3312,0.5486,-0.2173,False,False
+580,Eletriptan,Triptan antimigraine,CHEMBL1510,382.5,3.82,True,True,0.3318,0.4454,-0.1136,False,False
+581,Chloramphenicol,Chloramphenicol,CHEMBL130,323.1,0.91,False,False,0.3324,0.6099,-0.2775,False,False
+582,Diethylcarbamazine,Antihelminthic,CHEMBL684,199.3,0.7,True,False,0.333,0.2349,0.098,False,False
+583,Pseudoephedrine,Ephedrine and derivatives,CHEMBL1590,165.2,1.33,True,False,0.3335,0.2494,0.0841,False,False
+584,Deferiprone,Iron-chelating agent,CHEMBL70927,139.2,0.4,False,False,0.3341,0.3704,-0.0363,False,False
+585,Pentamidine,Trypanosomiasis/Leishmaniasis Agent,CHEMBL55,340.4,2.88,False,False,0.3347,0.277,0.0577,False,False
+587,Rosiglitazone,Thiazolidinedione,CHEMBL121,357.4,2.49,False,False,0.3358,0.3326,0.0032,False,False
+588,Methyldopa,Centrally acting alpha-2 adrenergic agonists,CHEMBL459,211.2,0.44,True,False,0.3364,0.2802,0.0562,False,False
+589,Piperacillin,Penicillin,CHEMBL702,517.6,-0.24,False,False,0.337,0.2843,0.0527,False,False
+590,Diphenoxylate,Opioid,CHEMBL1201294,452.6,5.48,True,True,0.3375,0.384,-0.0465,False,False
+591,Moexipril,ACE inhibitor,CHEMBL1165,498.6,2.58,True,False,0.3381,0.3434,-0.0053,False,False
+592,Lamivudine,Nucleoside reverse transcriptase inhibitor,CHEMBL141,229.3,-0.59,False,False,0.3387,0.3222,0.0165,False,False
+593,Istradefylline,Methylxanthine,CHEMBL431770,384.4,2.12,False,False,0.3392,0.386,-0.0467,False,False
+594,Felodipine,Dihydropyridine calcium channel blocker,CHEMBL1480,384.3,3.96,False,False,0.3398,0.3688,-0.029,False,False
+595,Capreomycin,Aminoglycoside antibiotic,CHEMBL2221250,668.7,-8.03,True,False,0.3404,0.6205,-0.2801,False,False
+596,Mometasone,Glucocorticoid,CHEMBL1161,521.4,4.87,False,False,0.341,0.3165,0.0244,False,False
+597,Albendazole,Antihelminthic,CHEMBL1483,265.3,3.24,False,False,0.3415,0.2169,0.1247,False,False
+598,Epoprostenol,Prostacyclin analog,CHEMBL1139,352.5,3.41,False,False,0.3421,0.1103,0.2318,False,False
+599,Disulfiram,Aldehyde dehydrogenase inhibitor,CHEMBL964,296.6,3.62,False,False,0.3427,0.5364,-0.1938,False,False
+600,Disopyramide,Class Ia antiarrhythmic,CHEMBL517,339.5,3.36,True,True,0.3432,0.4558,-0.1126,False,False
+601,Hydralazine,Hydrazinophthalazine derivatives,CHEMBL276832,160.2,0.92,False,False,0.3438,0.3909,-0.0471,False,False
+602,Cromolyn,Mast cell stabilizer,CHEMBL428880,468.4,2.11,False,False,0.3444,0.1919,0.1525,False,False
+603,Digoxin,Cardiac glycoside,CHEMBL1751,780.9,2.22,False,False,0.345,0.1634,0.1816,False,False
+604,Rifapentine,Rifamycin,CHEMBL1660,877.0,5.65,True,True,0.3455,0.585,-0.2394,False,False
+605,Metoprolol,Beta blocker,CHEMBL13,267.4,1.61,True,False,0.3461,0.1969,0.1493,False,False
+606,Candesartan,Angiotensin-II receptor blocker,CHEMBL1016,440.5,4.03,False,False,0.3467,0.3383,0.0084,False,False
+607,Ketorolac,NSAID,CHEMBL469,255.3,2.29,False,False,0.3473,0.4783,-0.1311,False,False
+608,Estazolam,Benzodiazepine,CHEMBL285674,294.7,3.27,False,False,0.3478,0.7244,-0.3766,False,False
+609,Mavorixafor,CXCR4 antagonist,CHEMBL518924,349.5,3.58,True,True,0.3484,0.5409,-0.1925,False,False
+610,Methscopolamine,Antimuscarinic,CHEMBL376897,318.4,1.06,False,False,0.349,0.1899,0.1591,False,False
+611,Nisoldipine,Dihydropyridine calcium channel blocker,CHEMBL1726,388.4,3.2,False,False,0.3495,0.4566,-0.107,False,False
+612,Latanoprostene bunod,Prostaglandin analog,CHEMBL2364612,507.6,3.77,False,False,0.3501,0.4979,-0.1478,False,False
+613,Lofepramine,Tricyclic antidepressant,CHEMBL87708,419.0,5.78,True,True,0.3507,0.288,0.0627,False,False
+614,Miglustat,Glucosylceramide Synthase Inhibitor,CHEMBL1029,219.3,-1.45,True,False,0.3513,0.4142,-0.063,False,False
+615,Fesoterodine,Antimuscarinic,CHEMBL1201764,411.6,5.38,True,True,0.3518,0.5545,-0.2026,False,False
+616,Cefuroxime,Cephalosporin,CHEMBL1436,424.4,-0.54,False,False,0.3524,0.6705,-0.3181,False,False
+617,Vilanterol,Long acting beta-2 agonist,CHEMBL1198857,486.4,4.61,True,True,0.353,0.4398,-0.0868,False,False
+618,Terbinafine,Oral antifungal,CHEMBL822,291.4,4.88,True,True,0.3535,0.5562,-0.2027,False,False
+619,Miconazole,Imidazole antifungal,CHEMBL91,416.1,6.45,False,False,0.3541,0.6967,-0.3426,False,False
+620,Linagliptin,DPP-4 inhibitor,CHEMBL237500,472.6,1.15,True,False,0.3547,0.4585,-0.1038,False,False
+621,Bosentan,Endothelin receptor antagonist,CHEMBL957,551.6,4.2,False,False,0.3553,0.104,0.2513,False,False
+622,Dimenhydrinate,Histamine H1 antagonist,CHEMBL1200406,255.4,3.35,True,True,0.3558,0.3605,-0.0047,False,False
+623,Artemether,Artemisinin,CHEMBL566534,298.4,2.84,False,False,0.3564,0.4308,-0.0744,False,False
+624,Givinostat,HDAC inhibitor,CHEMBL1213492,421.5,4.55,True,True,0.357,0.4515,-0.0945,False,False
+625,Alosetron,Serotonin 5-HT3 antagonist antiemetic,CHEMBL1110,294.4,2.41,False,False,0.3576,0.2891,0.0685,False,False
+626,Flavoxate,Antimuscarinic,CHEMBL1493,391.5,4.41,True,True,0.3581,0.2942,0.0639,False,False
+627,Cladribine,Purine analog,CHEMBL1619,285.7,-0.3,False,False,0.3587,0.3963,-0.0376,False,False
+628,Dexbrompheniramine,Histamine H1 antagonist,CHEMBL1201287,319.2,3.93,True,True,0.3593,0.3278,0.0315,False,False
+629,Alclometasone,Glucocorticoid,CHEMBL1200989,521.1,3.94,False,False,0.3598,0.5889,-0.229,False,False
+630,Diltiazem,Non-dihydropyridine calcium channel blocker,CHEMBL23,414.5,3.37,True,True,0.3604,0.237,0.1234,False,False
+631,Temoporfin,Photosensitizer chemotherapy,CHEMBL500576,680.8,9.76,False,False,0.361,0.6737,-0.3128,False,False
+632,Deferasirox,Iron-chelating agent,CHEMBL550348,373.4,3.71,False,False,0.3616,0.4927,-0.1311,False,False
+633,Repaglinide,Meglitinide antidiabetic,CHEMBL1272,452.6,5.22,False,False,0.3621,0.3141,0.0481,False,False
+634,Dydrogesterone,Progestin analog,CHEMBL1200853,312.5,4.5,False,False,0.3627,0.4692,-0.1065,False,False
+635,Moclobemide,MAO inhibitor antidepressant,CHEMBL86304,268.7,1.4,True,False,0.3633,0.2126,0.1507,False,False
+636,Sufentanil,Opioid,CHEMBL658,386.6,4.21,True,True,0.3638,0.3589,0.005,False,False
+637,Olopatadine,Histamine H1 antagonist,CHEMBL1189432,337.4,3.59,True,True,0.3644,0.4908,-0.1264,False,False
+639,Triptorelin,GnRH agonist,CHEMBL1201334,1311.5,-2.09,False,False,0.3656,0.6727,-0.3071,False,False
+640,Estrone,Estrogen agonist,CHEMBL1405,270.4,3.82,False,False,0.3661,0.2918,0.0744,False,False
+641,Methamphetamine,Amphetamine and derivatives,CHEMBL1201201,149.2,1.84,True,False,0.3667,0.3706,-0.0039,False,False
+642,Framycetin,Aminoglycoside antibiotic,CHEMBL184618,614.7,-8.9,True,False,0.3673,0.5909,-0.2236,False,False
+643,Flutamide,Androgen receptor inhibitor,CHEMBL806,276.2,3.21,False,False,0.3678,0.5254,-0.1576,False,False
+644,Serdexmethylphenidate,CNS stimulant,CHEMBL4301162,500.5,1.05,False,False,0.3684,0.2903,0.0782,False,False
+645,Nalmefene,Opioid antagonist,CHEMBL982,339.4,2.51,True,False,0.369,0.3992,-0.0302,False,False
+646,Brivaracetam,Racetam antiepileptic,CHEMBL607400,212.3,0.9,False,False,0.3696,0.4612,-0.0917,False,False
+647,Rabeprazole,Substituted benzimidazole,CHEMBL1219,359.5,2.99,False,False,0.3701,0.3453,0.0248,False,False
+648,Sapropterin,Phenylalanine hydroxylase activator,CHEMBL1201774,241.3,-1.7,False,False,0.3707,0.3254,0.0453,False,False
+649,Ranolazine,Other cardiovascular,CHEMBL1404,427.5,2.31,True,False,0.3713,0.24,0.1313,False,False
+651,Amlodipine,Dihydropyridine calcium channel blocker,CHEMBL1491,408.9,2.27,True,False,0.3724,0.2728,0.0996,False,False
+652,Lomustine,Nitrosourea,CHEMBL514,233.7,2.25,False,False,0.373,0.4365,-0.0635,False,False
+653,Ondansetron,Serotonin 5-HT3 antagonist antiemetic,CHEMBL46,293.4,3.13,False,False,0.3736,0.1356,0.238,False,False
+654,Cabozantinib,VEGFR multikinase inhibitor,CHEMBL2105717,501.5,5.54,False,False,0.3741,0.573,-0.1989,False,False
+655,Aminosalicylic acid,Antimetabolite antitubercular,CHEMBL1169,153.1,0.67,False,False,0.3747,0.3764,-0.0017,False,False
+656,Ganaxolone,Neurogenic steroid,CHEMBL1568698,332.5,4.99,False,False,0.3753,0.4285,-0.0532,False,False
+657,Decitabine,Pyrimidine analog,CHEMBL1201129,228.2,-2.14,False,False,0.3759,0.4779,-0.102,False,False
+658,Sulfacetamide,Sulfonamide antibiotic,CHEMBL455,214.2,0.09,False,False,0.3764,0.5762,-0.1998,False,False
+661,Teniposide,Topoisomerase II inhibitor,CHEMBL452231,656.7,2.75,False,False,0.3781,0.6054,-0.2273,False,False
+662,Amiloride,ENaC Blocker,CHEMBL945,229.6,-1.08,False,False,0.3787,0.2593,0.1194,False,False
+663,Teriflunomide,Pyrimidine synthesis inhibitor,CHEMBL973,270.2,3.0,False,False,0.3793,0.23,0.1493,False,False
+664,Oxybuprocaine,Ester local anesthetic,CHEMBL1200,308.4,2.95,True,False,0.3799,0.6465,-0.2667,False,False
+665,Atenolol,Beta blocker,CHEMBL24,266.3,0.45,True,False,0.3804,0.3305,0.0499,False,False
+666,Ixazomib,Proteasome inhibitor,CHEMBL2141296,361.0,1.27,False,False,0.381,0.4386,-0.0576,False,False
+667,Leuprolide,GnRH agonist,CHEMBL1201199,1209.4,-1.23,False,False,0.3816,0.2702,0.1114,False,False
+669,Risdiplam,SMN-targeted ASO,CHEMBL4297528,401.5,1.96,True,False,0.3827,0.3606,0.0221,False,False
+670,Doxylamine,Histamine H1 antagonist,CHEMBL1004,270.4,2.92,True,False,0.3833,0.2794,0.1039,False,False
+671,Aluminium hydroxide,Antacid,CHEMBL1200706,78.0,-2.05,False,False,0.3839,0.2744,0.1094,False,False
+672,Esketamine,Ketamine,CHEMBL395091,237.7,2.9,True,False,0.3844,0.2283,0.1561,False,False
+673,Doxazosin,Alpha blocker,CHEMBL707,451.5,1.72,False,False,0.385,0.5613,-0.1763,False,False
+674,Famciclovir,Viral DNA synthesis inhibitor,CHEMBL880,321.3,0.54,False,False,0.3856,0.5589,-0.1733,False,False
+675,Loprazolam,Benzodiazepine,CHEMBL2107448,464.9,2.93,True,False,0.3862,0.3611,0.025,False,False
+676,Gemfibrozil,Fibrate,CHEMBL457,250.3,3.57,False,False,0.3867,0.2661,0.1206,False,False
+677,Methohexital,Barbiturate,CHEMBL7413,262.3,1.31,False,False,0.3873,0.2793,0.108,False,False
+678,Temazepam,Benzodiazepine,CHEMBL967,300.7,2.47,False,False,0.3879,0.3255,0.0624,False,False
+679,Remifentanil,Opioid,CHEMBL1005,376.5,2.0,True,False,0.3884,0.2108,0.1776,False,False
+680,Ciclopirox,Topical antifungal,CHEMBL1413,207.3,2.44,False,False,0.389,0.5059,-0.1169,False,False
+681,Ruxolitinib,JAK inhibitor,CHEMBL1789941,306.4,3.47,False,False,0.3896,0.4408,-0.0512,False,False
+683,Cenobamate,Carbamate antiepileptic,CHEMBL3989949,267.7,1.16,False,False,0.3907,0.4006,-0.0099,False,False
+684,Mexiletine,Class Ib antiarrhythmic,CHEMBL558,179.3,2.03,True,False,0.3913,0.3074,0.0839,False,False
+685,Abemaciclib,CDK4/6 inhibitor,CHEMBL3301610,506.6,4.94,True,True,0.3919,0.65,-0.2581,False,False
+686,Pinaverium,GI-selective calcium channel antagonist,CHEMBL1909324,511.5,5.29,False,False,0.3924,0.515,-0.1226,False,False
+687,Tolnaftate,Thiocarbamate,CHEMBL83668,307.4,4.95,False,False,0.393,0.6554,-0.2624,False,False
+688,Tenofovir disoproxil,Nucleoside reverse transcriptase inhibitor,CHEMBL1538,519.4,3.04,False,False,0.3936,0.4136,-0.02,False,False
+689,Chenodeoxycholic acid,Bile acid,CHEMBL240597,392.6,4.48,False,False,0.3942,0.4444,-0.0502,False,False
+690,Famotidine,Histamine H2 antagonist,CHEMBL902,337.5,-0.77,False,False,0.3947,0.2287,0.166,False,False
+691,Trofinetide,Glycine-proline-glutamate (GPE) analog,CHEMBL197084,315.3,-1.24,True,False,0.3953,0.3964,-0.0011,False,False
+692,Tapentadol,Opioid,CHEMBL1201776,221.3,3.08,True,True,0.3959,0.393,0.0029,False,False
+693,Drospirenone,Progestin analog,CHEMBL1509,366.5,4.31,False,False,0.3965,0.5302,-0.1337,False,False
+694,Alitretinoin,Retinoid,CHEMBL705,300.4,5.6,False,False,0.397,0.5059,-0.1089,False,False
+695,Trilaciclib,CDK4/6 inhibitor,CHEMBL3894860,446.6,2.72,True,False,0.3976,0.6919,-0.2943,False,False
+696,Tiotropium,Inhaled antimuscarinic (LAMA),CHEMBL1900528,392.5,2.35,False,False,0.3982,0.4806,-0.0824,False,False
+697,Brexanolone,Progestin analog,CHEMBL207538,318.5,4.6,False,False,0.3987,0.3881,0.0106,False,False
+698,Octreotide,Somatostatin analog,CHEMBL1680,1019.3,-0.81,True,False,0.3993,0.5998,-0.2005,False,False
+699,Nabumetone,NSAID,CHEMBL1070,228.3,3.37,False,False,0.3999,0.3102,0.0897,False,False
+700,Cinacalcet,Calcimimetic,CHEMBL1201284,357.4,6.14,True,True,0.4005,0.5212,-0.1207,False,False
+701,Idebenone,Ubiquinone analog,CHEMBL252556,338.4,3.46,False,False,0.401,0.2183,0.1828,False,False
+702,Glyburide,Sulfonylurea,CHEMBL472,494.0,3.64,False,False,0.4016,0.2388,0.1628,False,False
+703,Leflunomide,Pyrimidine synthesis inhibitor,CHEMBL960,270.2,3.25,False,False,0.4022,0.4198,-0.0176,False,False
+704,Levoleucovorin,Folate analog,CHEMBL1908841,473.4,-0.73,False,False,0.4027,0.385,0.0177,False,False
+705,Pyridostigmine,Acetylcholinesterase Inhibitor,CHEMBL1115,181.2,0.57,False,False,0.4033,0.2533,0.15,False,False
+706,Atracurium,nAChR antagonist (muscular),CHEMBL1360,929.2,8.07,False,False,0.4039,0.3294,0.0744,False,False
+708,Tafamidis,Transthyretin (TTR) Stabilizer,CHEMBL2103837,308.1,4.5,False,False,0.405,0.3527,0.0523,False,False
+709,Flibanserin,Serotonin receptor 1A agonist/serotonin receptor 2A antagonist,CHEMBL231068,390.4,3.17,True,True,0.4056,0.2823,0.1233,False,False
+710,Ozanimod,S1P receptor modulator,CHEMBL3707247,404.5,3.63,True,True,0.4062,0.3722,0.034,False,False
+711,Acoltremon,TRPM8 agonist,CHEMBL2441929,289.4,4.34,False,False,0.4068,0.4221,-0.0154,False,False
+712,Salsalate,Salicylate,CHEMBL154111,258.2,2.31,False,False,0.4073,0.507,-0.0997,False,False
+713,Metyrosine,Tyrosine Hydroxylase Inhibitor,CHEMBL1200862,195.2,0.74,True,False,0.4079,0.2241,0.1838,False,False
+715,Levalbuterol,Short acting beta-2 agonist,CHEMBL1002,239.3,1.31,True,False,0.409,0.3246,0.0845,False,False
+716,Milrinone,PDE-3 inhibitor,CHEMBL189,211.2,1.62,False,False,0.4096,0.1888,0.2209,False,False
+717,Clotrimazole,Imidazole antifungal,CHEMBL104,344.8,5.38,False,False,0.4102,0.5641,-0.1539,False,False
+718,Dexketoprofen,NSAID,CHEMBL75435,254.3,3.11,False,False,0.4108,0.5233,-0.1125,False,False
+719,Linezolid,Oxazolidinone antibiotic,CHEMBL126,337.4,1.12,False,False,0.4113,0.3232,0.0881,False,False
+720,Suramin,Trypanosomiasis/Leishmaniasis Agent,CHEMBL265502,1297.3,6.74,False,False,0.4119,0.2366,0.1753,False,False
+721,Clemastine,Histamine H1 antagonist,CHEMBL1626,343.9,5.1,True,True,0.4125,0.4747,-0.0622,False,False
+723,Artesunate,Artemisinin,CHEMBL361497,384.4,2.6,False,False,0.4136,0.5523,-0.1387,False,False
+724,Ceftaroline,Cephalosporin,CHEMBL501122,684.7,-0.11,False,False,0.4142,0.7076,-0.2934,False,False
+726,Natamycin,Polyene antifungal,CHEMBL1200656,665.7,0.12,True,False,0.4153,0.4998,-0.0845,False,False
+727,Mianserin,Tetracyclic antidepressant,CHEMBL6437,264.4,3.08,True,True,0.4159,0.3267,0.0892,False,False
+728,Flucytosine,Nucleoside analog antifungal,CHEMBL1463,129.1,-0.51,False,False,0.4165,0.6863,-0.2699,False,False
+729,Sunitinib,VEGFR multikinase inhibitor,CHEMBL535,398.5,3.33,True,True,0.417,0.3388,0.0783,False,False
+730,Zuclopenthixol,Typical antipsychotic,CHEMBL53904,401.0,4.24,True,True,0.4176,0.2835,0.1341,False,False
+731,Sotorasib,KRAS inhibitor,CHEMBL4535757,560.6,4.48,False,False,0.4182,0.6109,-0.1927,False,False
+732,Parecoxib,NSAID,CHEMBL1206690,370.4,3.53,False,False,0.4188,0.3116,0.1072,False,False
+733,Pridinol,Centrally-acting skeletal muscle relaxant,CHEMBL404215,295.4,3.8,True,True,0.4193,0.5265,-0.1071,False,False
+735,Fingolimod,S1P receptor modulator,CHEMBL314854,307.5,3.2,True,True,0.4205,0.6448,-0.2243,False,False
+736,Piperonyl butoxide,Pediculicide / Scabicide,CHEMBL1201131,338.4,3.72,False,False,0.4211,0.2983,0.1227,False,False
+737,Montelukast,Cysteinyl-leukotriene receptor antagonist,CHEMBL787,586.2,8.95,False,False,0.4216,0.2105,0.2112,False,False
+738,Indapamide,Thiazide diuretic,CHEMBL406,365.8,2.08,False,False,0.4222,0.1921,0.2301,False,False
+739,Pralidoxime,Cholinesterase reactivator,CHEMBL1420,137.2,0.32,False,False,0.4228,0.3694,0.0534,False,False
+740,Cysteamine,Cysteine depleting agent,CHEMBL602,77.2,-0.13,True,False,0.4233,0.5973,-0.1739,False,False
+741,Quazepam,Benzodiazepine,CHEMBL1200472,386.8,5.03,False,False,0.4239,0.4423,-0.0184,False,False
+742,Paromomycin,Aminoglycoside antibiotic,CHEMBL370143,615.6,-8.86,True,False,0.4245,0.5675,-0.143,False,False
+743,Cocaine (topical),Ester local anesthetic,CHEMBL370805,303.4,1.87,True,False,0.4251,0.2169,0.2082,False,False
+745,Homatropine,Ophthalmic antimuscarinic,CHEMBL1618018,275.3,1.89,True,False,0.4262,0.3611,0.0651,False,False
+747,Amcinonide,Glucocorticoid,CHEMBL1200732,502.6,3.52,False,False,0.4273,0.4875,-0.0602,False,False
+748,Tofacitinib,JAK inhibitor,CHEMBL221959,312.4,1.54,False,False,0.4279,0.3732,0.0547,False,False
+749,Lopinavir,HIV Protease Inhibitor,CHEMBL729,628.8,4.33,False,False,0.4285,0.3673,0.0612,False,False
+750,Ceftriaxone,Cephalosporin,CHEMBL161,554.6,-1.2,False,False,0.4291,0.161,0.268,False,False
+753,Tedizolid,Oxazolidinone antibiotic,CHEMBL1257051,370.3,1.4,False,False,0.4308,0.539,-0.1082,False,False
+754,Eribulin,Halichondrin antimicrotubular,CHEMBL1683590,729.9,3.44,True,True,0.4314,0.8003,-0.3689,False,False
+755,Dapoxetine,SSRI,CHEMBL2110900,305.4,4.91,True,True,0.4319,0.5996,-0.1677,False,False
+756,Mebendazole,Antihelminthic,CHEMBL685,295.3,2.97,False,False,0.4325,0.3108,0.1217,False,False
+757,Methimazole,Thyroperoxidase inhibitor,CHEMBL1515,114.2,0.71,False,False,0.4331,0.4031,0.03,False,False
+758,Betahistine,Histamine analogue,CHEMBL24441,136.2,0.84,True,False,0.4336,0.3216,0.112,False,False
+759,Ribociclib,CDK4/6 inhibitor,CHEMBL3545110,434.5,2.8,True,False,0.4342,0.5638,-0.1296,False,False
+760,Rivaroxaban,Direct oral factor Xa inhibitor,CHEMBL198362,435.9,2.52,False,False,0.4348,0.3205,0.1142,False,False
+761,Eslicarbazepine,Dibenzazepine antiepileptic,CHEMBL315985,254.3,2.49,False,False,0.4354,0.5528,-0.1174,False,False
+762,Pacritinib,JAK inhibitor,CHEMBL2035187,472.6,4.47,True,True,0.4359,0.6661,-0.2301,False,False
+763,Perampanel,AMPA receptor antagonist,CHEMBL1214124,349.4,4.44,False,False,0.4365,0.4484,-0.0119,False,False
+764,Flurandrenolide,Glucocorticoid,CHEMBL1201012,436.5,2.5,False,False,0.4371,0.6688,-0.2317,False,False
+765,Entecavir,Viral DNA synthesis inhibitor,CHEMBL713,277.3,-0.83,False,False,0.4376,0.5504,-0.1128,False,False
+766,Idarubicin,Topoisomerase II inhibitor,CHEMBL1117,497.5,1.02,True,False,0.4382,0.3067,0.1315,False,False
+767,Daunorubicin,Topoisomerase II inhibitor,CHEMBL178,527.5,1.03,True,False,0.4388,0.3762,0.0626,False,False
+768,Dronedarone,Class III antiarrhythmic,CHEMBL184412,556.8,7.05,True,True,0.4394,0.443,-0.0036,False,False
+769,Regorafenib,VEGFR multikinase inhibitor,CHEMBL1946170,482.8,5.69,False,False,0.4399,0.5511,-0.1112,False,False
+770,Griseofulvin,Tubulin inhibitor,CHEMBL562,352.8,2.81,False,False,0.4405,0.6097,-0.1692,False,False
+771,Hydroxyamphetamine,Norepinephrine-dopamine releasing agent,CHEMBL1546,151.2,1.28,True,False,0.4411,0.5727,-0.1316,False,False
+773,Telotristat ethyl,Tryptophan Hydroxylase Inhibitor,CHEMBL2105695,575.0,4.99,True,True,0.4422,0.472,-0.0297,False,False
+774,Salmeterol,Long acting beta-2 agonist,CHEMBL1263,415.6,4.11,True,True,0.4428,0.2963,0.1465,False,False
+775,Acitretin,Retinoid,CHEMBL1131,326.4,5.17,False,False,0.4434,0.3411,0.1023,False,False
+776,Cefaclor,Cephalosporin,CHEMBL680,367.8,0.62,True,False,0.4439,0.4851,-0.0412,False,False
+777,Triamterene,ENaC Blocker,CHEMBL585,253.3,0.83,False,False,0.4445,0.3619,0.0826,False,False
+779,Solriamfetol,Norepinephrine-dopamine reuptake inhibitor (NDRI),CHEMBL4297620,194.2,0.65,True,False,0.4457,0.2826,0.1631,False,False
+780,Ramipril,ACE inhibitor,CHEMBL1168,416.5,2.38,True,False,0.4462,0.2824,0.1638,False,False
+782,Aclidinium,Inhaled antimuscarinic (LAMA),CHEMBL1194325,484.7,4.67,False,False,0.4474,0.5196,-0.0723,False,False
+783,Palovarotene,Retinoid,CHEMBL2105648,414.5,6.15,False,False,0.4479,0.4361,0.0118,False,False
+784,Primaquine,Quinoline antimalarial,CHEMBL506,259.4,2.78,True,False,0.4485,0.4365,0.012,False,False
+785,Cefadroxil,Cephalosporin,CHEMBL1644,363.4,0.15,True,False,0.4491,0.3652,0.0839,False,False
+786,Gatifloxacin,Fluoroquinolone antibiotic,CHEMBL31,375.4,1.98,True,False,0.4497,0.329,0.1207,False,False
+787,Eprosartan,Angiotensin-II receptor blocker,CHEMBL813,424.5,4.74,False,False,0.4502,0.4072,0.0431,False,False
+788,Oseltamivir,Viral neuraminidase inhibitor,CHEMBL1229,312.4,1.29,True,False,0.4508,0.3113,0.1395,False,False
+790,Aminobenzoate potassium,Vitamin B10,CHEMBL542,137.1,0.97,False,False,0.4519,0.6661,-0.2141,False,False
+791,Xanomeline,Central muscarinic receptor agonist,CHEMBL21536,281.4,3.22,True,True,0.4525,0.3038,0.1487,False,False
+792,Cyclizine,H1 Antihistamine antiemetic,CHEMBL648,266.4,3.02,True,True,0.4531,0.3113,0.1418,False,False
+793,Glipizide,Sulfonylurea,CHEMBL1073,445.5,2.08,False,False,0.4537,0.5422,-0.0885,False,False
+794,Olodaterol,Long acting beta-2 agonist,CHEMBL605846,386.4,2.38,True,False,0.4542,0.4612,-0.007,False,False
+795,Iodoquinol,Quinoline derivative,CHEMBL86754,397.0,3.15,False,False,0.4548,0.8006,-0.3458,False,False
+796,Butenafine,Allylamine antifungal,CHEMBL990,317.5,5.77,True,True,0.4554,0.5324,-0.077,False,False
+797,Tirofiban,Glycoprotein IIb/IIIa Inhibitor,CHEMBL916,440.6,2.95,True,False,0.4559,0.457,-0.0011,False,False
+798,Mitapivat,Pyruvate kinase activator,CHEMBL4299940,450.6,3.2,True,True,0.4565,0.4471,0.0094,False,False
+799,Sarecycline,Tetracycline antibiotic,CHEMBL2364632,487.5,0.11,True,False,0.4571,0.4106,0.0465,False,False
+801,Felbinac,NSAID,CHEMBL413965,212.2,2.98,False,False,0.4582,0.3815,0.0768,False,False
+804,Silodosin,Selective Alpha1 Blocker,CHEMBL24778,495.5,3.07,True,True,0.46,0.6845,-0.2246,False,False
+805,Cytisinicline,Partial nicotinic receptor agonist,CHEMBL497939,190.2,0.55,True,False,0.4605,0.1192,0.3413,False,False
+806,Lisinopril,ACE inhibitor,CHEMBL1237,405.5,1.24,True,False,0.4611,0.2455,0.2156,False,False
+807,Vilazodone,SSRI antidepressant,CHEMBL439849,441.5,4.03,True,True,0.4617,0.2851,0.1766,False,False
+808,Cefazolin,Cephalosporin,CHEMBL1435,454.5,-0.64,False,False,0.4622,0.4152,0.0471,False,False
+810,Sulconazole,Imidazole antifungal,CHEMBL1221,397.8,6.52,False,False,0.4634,0.5309,-0.0675,False,False
+811,Glycerin,Osmotic laxative,CHEMBL692,92.1,-1.67,False,False,0.464,0.5049,-0.0409,False,False
+813,Naloxegol,Peripherally acting mu-opioid receptor antagonists (PAMORAs),CHEMBL2219418,651.8,1.86,True,False,0.4651,0.4037,0.0614,False,False
+814,Desflurane,Inhaled general anesthetic,CHEMBL1200733,168.0,2.08,False,False,0.4657,0.411,0.0547,False,False
+815,Mefenamic acid,NSAID,CHEMBL686,241.3,3.75,False,False,0.4662,0.5925,-0.1262,False,False
+816,Ciprofloxacin,Fluoroquinolone antibiotic,CHEMBL8,331.3,1.58,True,False,0.4668,0.4453,0.0215,False,False
+817,Latanoprost,Prostaglandin analog,CHEMBL1051,432.6,4.19,False,False,0.4674,0.538,-0.0706,False,False
+818,Propiverine,Antimuscarinic,CHEMBL1078261,367.5,3.99,True,True,0.468,0.4192,0.0488,False,False
+819,Sofpironium,Topical anticholinergic,CHEMBL3707224,390.5,2.39,False,False,0.4685,0.2685,0.2,False,False
+820,Lymecycline,Tetracycline antibiotic,CHEMBL2103929,602.6,-0.45,True,False,0.4691,0.8638,-0.3947,False,False
+821,Nalbuphine,Opioid,CHEMBL895,357.5,1.71,True,False,0.4697,0.5257,-0.0561,False,False
+822,Rufinamide,Rufinamide,CHEMBL1201754,238.2,0.7,False,False,0.4703,0.4684,0.0018,False,False
+823,Posaconazole,Triazole antifungal,CHEMBL1397,700.8,4.57,False,False,0.4708,0.3282,0.1426,False,False
+824,Vindesine,Vinca alkaloid microtubule inhibitor,CHEMBL238071,753.9,2.73,True,False,0.4714,0.335,0.1364,False,False
+825,Telmisartan,Angiotensin-II receptor blocker,CHEMBL1017,514.6,7.26,False,False,0.472,0.145,0.3269,False,False
+826,Ethacrynic acid,Loop diuretic,CHEMBL456,303.1,3.61,False,False,0.4725,0.2201,0.2524,False,False
+827,Opicapone,COMT inhibitor,CHEMBL1089318,413.2,3.28,False,False,0.4731,0.1705,0.3026,False,False
+828,Potassium chloride,Potassium salt,CHEMBL1200731,35.5,-3.0,False,False,0.4737,0.393,0.0807,False,False
+829,Cinnarizine,Calcium channel blocker antiemetic,CHEMBL43064,368.5,5.11,True,True,0.4743,0.5948,-0.1205,False,False
+830,Ipratropium,Inhaled antimuscarinic (SAMA),CHEMBL1621597,332.5,2.85,False,False,0.4748,0.5038,-0.029,False,False
+831,Ergometrine,Ergot alkaloid,CHEMBL119443,325.4,1.53,True,False,0.4754,0.5452,-0.0698,False,False
+832,Selinexor,Nuclear export inhibitor,CHEMBL3545185,443.3,3.39,False,False,0.476,0.6246,-0.1486,False,False
+833,Maraviroc,HIV entry inhibitor,CHEMBL256907,513.7,5.95,True,True,0.4765,0.4899,-0.0133,False,False
+834,Vadadustat,Hypoxia-Inducible Factor Prolyl Hydroxylase Inhibitor,CHEMBL3646221,306.7,1.92,False,False,0.4771,0.3072,0.1699,False,False
+835,Strontium ranelate,Dual action bone formation and resorption modulator,CHEMBL2107175,342.3,-0.08,False,False,0.4777,0.6155,-0.1378,False,False
+836,Spinosad,Pediculicide / Scabicide,CHEMBL4297065,746.0,5.88,True,True,0.4783,0.5339,-0.0557,False,False
+837,Nebivolol,Beta blocker,CHEMBL434394,405.4,2.36,True,False,0.4788,0.2555,0.2234,False,False
+839,Febuxostat,Xanthine Oxidase Inhibitor,CHEMBL1164729,316.4,3.72,False,False,0.48,0.2646,0.2153,False,False
+840,Balsalazide,5-Aminosalicylic Acid Derivative,CHEMBL1201346,357.3,2.71,False,False,0.4805,0.5393,-0.0587,False,False
+842,Anastrozole,Aromatase inhibitor,CHEMBL1399,293.4,2.93,False,False,0.4817,0.4692,0.0125,False,False
+844,Monomethyl fumarate,NRF2 activator,CHEMBL589586,130.1,-0.2,False,False,0.4828,0.519,-0.0362,False,False
+845,Vernakalant,Class III antiarrhythmic,CHEMBL2111112,349.5,2.64,True,False,0.4834,0.5229,-0.0395,False,False
+846,Trimethoprim,DHFR inhibitor,CHEMBL22,290.3,1.26,False,False,0.484,0.4056,0.0784,False,False
+847,Milnacipran,SNRI antidepressant,CHEMBL259209,246.4,1.77,True,False,0.4846,0.3555,0.1291,False,False
+848,Eravacycline,Tetracycline antibiotic,CHEMBL1951095,558.6,0.29,True,False,0.4851,0.5243,-0.0392,False,False
+849,Lasmiditan,Ditan antimigraine,CHEMBL3039520,377.4,3.28,True,True,0.4857,0.4372,0.0485,False,False
+852,Omadacycline,Tetracycline antibiotic,CHEMBL1689772,556.7,1.32,True,False,0.4874,0.3727,0.1147,False,False
+853,Sofosbuvir,NS5B RNA polymerase inhibitor,CHEMBL1259059,529.5,1.66,False,False,0.488,0.7966,-0.3086,False,False
+854,Sodium iodide i-131,Radiopharmaceutical,CHEMBL1644695,126.9,-3.0,False,False,0.4886,0.4903,-0.0017,False,False
+856,Magnesium sulfate,Magnesium salt,CHEMBL2021423,96.1,-1.34,False,False,0.4897,0.4924,-0.0027,False,False
+857,Mavacamten,Cardiac myosin inhibitor,CHEMBL4297517,273.3,2.29,False,False,0.4903,0.784,-0.2938,False,False
+858,Nitric oxide,Nitrate vasodilator,CHEMBL1200689,30.0,-0.45,False,False,0.4908,0.227,0.2639,False,False
+861,Dimethyl sulfoxide,Bladder analgesic,CHEMBL504,78.1,-0.01,False,False,0.4926,0.323,0.1695,False,False
+862,Pasireotide,Somatostatin analog,CHEMBL3349607,1047.2,3.37,True,False,0.4931,0.5606,-0.0675,False,False
+863,Succinylcholine,Depolarizing neuromuscular blocker,CHEMBL703,290.4,0.27,False,False,0.4937,0.4661,0.0276,False,False
+864,Fluocinolone,Glucocorticoid,CHEMBL989,452.5,2.37,False,False,0.4943,0.6877,-0.1934,False,False
+865,Ertugliflozin,SGLT2 inhibitor,CHEMBL1770248,436.9,1.36,False,False,0.4949,0.7605,-0.2656,False,False
+866,Triheptanoin,TCA cycle-independent caloric agent,CHEMBL4297585,428.6,5.9,False,False,0.4954,0.2901,0.2053,False,False
+868,Itraconazole,Triazole antifungal,CHEMBL64391,705.6,5.58,False,False,0.4966,0.3408,0.1557,True,False
+869,Brigatinib,ALK inhibitor,CHEMBL3545311,584.1,5.09,True,True,0.4971,0.4934,0.0037,False,False
+871,Phytonadione,Vitamin K,CHEMBL1550,450.7,9.16,False,False,0.4983,0.521,-0.0227,False,False
+872,Copanlisib,PI3K inhibitor,CHEMBL3218576,480.5,0.66,True,False,0.4989,0.4975,0.0014,False,False
+873,Clavulanic acid,Beta-lactamase inhibitor,CHEMBL777,199.2,-1.1,False,False,0.4994,0.7152,-0.2157,False,False
+875,Pimecrolimus,Calcineurin inhibitor,CHEMBL1200686,810.5,5.72,False,False,0.5006,0.2864,0.2142,False,False
+876,Finerenone,Mineralocorticoid Receptor Antagonist,CHEMBL2181927,378.4,2.99,False,False,0.5011,0.3258,0.1753,False,False
+877,Ergonovine,Ergot alkaloid,CHEMBL119443,325.4,1.53,True,False,0.5017,0.4466,0.0552,False,False
+879,Pralsetinib,RET inhibitor,CHEMBL4582651,533.6,4.2,False,False,0.5029,0.6312,-0.1283,False,False
+880,Ensifentrine,"PDE-3, PDE-4 inhibitor",CHEMBL4594287,477.6,2.72,False,False,0.5034,0.4064,0.0971,False,False
+881,Fluorometholone,Glucocorticoid,CHEMBL1200600,376.5,2.92,False,False,0.504,0.7421,-0.2381,False,False
+882,Abacavir,Nucleoside reverse transcriptase inhibitor,CHEMBL1380,286.3,1.09,False,False,0.5046,0.5653,-0.0608,False,False
+883,Cefpodoxime,Cephalosporin,CHEMBL1672,427.5,-0.54,False,False,0.5051,0.6084,-0.1032,False,False
+886,Maralixibat,Ileal bile acid transporter (IBAT) inhibitors,CHEMBL363392,675.0,6.62,True,True,0.5069,0.4173,0.0896,False,False
+887,Telavancin,Glycopeptide antibiotic,CHEMBL507870,1755.7,2.69,True,False,0.5074,0.7066,-0.1992,False,False
+888,Selumetinib,MEK inhibitor,CHEMBL1614701,457.7,3.53,False,False,0.508,0.7739,-0.2659,False,False
+889,Cephalexin,Cephalosporin,CHEMBL1727,347.4,0.44,True,False,0.5086,0.4617,0.0468,False,False
+890,Diroximel fumarate,NRF2 activator,CHEMBL3989944,255.2,-0.59,False,False,0.5092,0.5981,-0.0889,False,False
+892,Pravastatin,Statin,CHEMBL1144,424.5,2.44,False,False,0.5103,0.3444,0.1659,False,False
+893,Chlorpheniramine,Histamine H1 antagonist,CHEMBL505,274.8,3.82,True,True,0.5109,0.6344,-0.1235,False,False
+894,Flunarizine,Calcium channel blocker antimigraine,CHEMBL30008,404.5,5.39,True,True,0.5114,0.3847,0.1267,False,False
+895,Pramlintide,Amylin analog,CHEMBL2103758,3949.5,-23.83,True,False,0.512,0.5135,-0.0015,False,False
+897,Carbinoxamine,Histamine H1 antagonist,CHEMBL864,290.8,3.4,True,True,0.5132,0.2387,0.2745,False,False
+898,Alfuzosin,Alpha blocker,CHEMBL709,389.5,1.35,False,False,0.5137,0.5136,0.0001,False,False
+899,Roxadustat,Hypoxia-Inducible Factor Prolyl Hydroxylase Inhibitor,CHEMBL2338329,352.3,2.86,False,False,0.5143,0.8194,-0.3051,False,False
+901,Clofarabine,Purine analog,CHEMBL1750,303.7,-0.35,False,False,0.5154,0.5673,-0.0518,False,False
+902,Isocarboxazid,MAO inhibitor antidepressant,CHEMBL1201168,231.3,1.42,False,False,0.516,0.3741,0.1419,False,False
+903,Setmelanotide,Melanocortin receptor agonist,CHEMBL3301624,1117.3,-2.76,False,False,0.5166,0.7498,-0.2332,False,False
+905,Codeine,Opioid,CHEMBL485,299.4,1.5,True,False,0.5177,0.2014,0.3164,False,False
+906,Calcium chloride,Calcium salt,CHEMBL1200668,40.1,-0.38,False,False,0.5183,0.6136,-0.0953,False,False
+907,Pazopanib,VEGFR multikinase inhibitor,CHEMBL477772,437.5,3.14,False,False,0.5189,0.8247,-0.3058,False,False
+908,Atrasentan,Endothelin receptor antagonist,CHEMBL9194,510.6,4.69,True,True,0.5195,0.6962,-0.1767,False,False
+912,Fluvastatin,Statin,CHEMBL2220442,411.5,4.63,False,False,0.5217,0.475,0.0468,False,True
+913,Landiolol,Beta blocker,CHEMBL1742466,509.6,0.69,True,False,0.5223,0.3597,0.1626,False,False
+914,Olaparib,PARP inhibitor,CHEMBL521686,434.5,2.35,False,False,0.5229,0.702,-0.1791,False,False
+916,Hyoscyamine,Antimuscarinic,CHEMBL1331216,289.4,1.93,True,False,0.524,0.6392,-0.1152,False,False
+919,Daridorexant,Orexin Receptor Antagonist,CHEMBL4297590,450.9,4.27,False,False,0.5257,0.5175,0.0082,False,False
+920,Prednicarbate,Glucocorticoid,CHEMBL1200386,488.6,3.7,False,False,0.5263,0.4861,0.0403,False,False
+921,Apixaban,Direct oral factor Xa inhibitor,CHEMBL231779,459.5,2.7,False,False,0.5269,0.5839,-0.057,False,False
+922,Sulfasalazine,5-Aminosalicylic Acid Derivative,CHEMBL421,398.4,3.7,False,False,0.5275,0.2491,0.2784,False,False
+924,Zidovudine,Nucleoside reverse transcriptase inhibitor,CHEMBL129,267.2,-0.2,False,False,0.5286,0.4255,0.1031,False,False
+925,Valrubicin,Topoisomerase II inhibitor,CHEMBL1096885,723.6,2.46,False,False,0.5292,0.5952,-0.066,False,False
+926,Diethylpropion,Amphetamine and derivatives,CHEMBL1194666,205.3,2.6,True,False,0.5297,0.3255,0.2042,False,False
+927,Bexarotene,Retinoid,CHEMBL1023,348.5,6.1,False,False,0.5303,0.5503,-0.02,False,False
+928,Grazoprevir,HCV NS3/4A protease inhibitor,CHEMBL2063090,766.9,3.3,False,False,0.5309,0.8267,-0.2958,False,False
+929,Tasimelteon,Melatonin receptor agonist,CHEMBL2103822,245.3,2.25,False,False,0.5315,0.7001,-0.1687,False,False
+934,Rolapitant,Neurokinin 1 (NK1) receptor antagonists,CHEMBL3707331,500.5,5.73,True,True,0.5343,0.7877,-0.2533,False,False
+935,Rocuronium,Non-depolarizing neuromuscular blocker,CHEMBL1201244,529.8,4.41,True,True,0.5349,0.2386,0.2963,False,False
+936,Cilostazol,PDE-3 inhibitor,CHEMBL799,369.5,3.46,False,False,0.5355,0.252,0.2835,False,False
+937,Orlistat,Lipase Inhibitor,CHEMBL175247,495.7,6.88,False,False,0.536,0.2866,0.2494,False,False
+938,Tafluprost,Prostaglandin analog,CHEMBL1963683,452.5,4.68,False,False,0.5366,0.7292,-0.1926,False,False
+939,Obeticholic acid,Farnesoid X Receptor Agonist,CHEMBL566315,420.6,5.11,False,False,0.5372,0.6176,-0.0805,False,False
+940,Azelaic acid,Azelaic acid,CHEMBL1238,188.2,1.89,False,False,0.5378,0.5327,0.0051,False,False
+941,Trimethobenzamide,Other antiemetic,CHEMBL1201256,388.5,2.58,True,False,0.5383,0.3326,0.2057,False,False
+942,Dextroamphetamine,Amphetamine and derivatives,CHEMBL612,135.2,1.58,True,False,0.5389,0.3318,0.2071,False,False
+946,Pitavastatin,Statin,CHEMBL1201753,421.5,4.52,False,False,0.5412,0.4191,0.1221,False,False
+947,Miglitol,α-glucosidase inhibitor,CHEMBL1561,207.2,-3.26,True,False,0.5418,0.4603,0.0815,False,False
+948,Clascoterone,Androgen receptor inhibitor,CHEMBL3590187,402.5,3.77,False,False,0.5423,0.5808,-0.0385,False,False
+949,Benperidol,Typical antipsychotic,CHEMBL297302,381.5,3.77,True,True,0.5429,0.5489,-0.006,False,False
+950,Efavirenz,Non-nucleoside reverse transcriptase inhibitor,CHEMBL223228,315.7,4.07,False,False,0.5435,0.2769,0.2666,False,False
+952,Suvorexant,Orexin Receptor Antagonist,CHEMBL1083659,450.9,4.11,False,False,0.5446,0.4747,0.07,False,False
+953,Sertaconazole,Imidazole antifungal,CHEMBL1201196,437.8,7.02,False,False,0.5452,0.9635,-0.4183,False,False
+954,Ponesimod,S1P receptor modulator,CHEMBL1096146,461.0,4.27,False,False,0.5458,0.7956,-0.2498,False,False
+955,Clobetasone,Glucocorticoid,CHEMBL2308885,479.0,4.7,False,False,0.5463,0.6575,-0.1112,False,False
+956,Fosamprenavir,HIV Protease Inhibitor,CHEMBL1664,585.6,2.52,False,False,0.5469,0.7967,-0.2498,False,False
+957,Phenoxymethylpenicillin,Penicillin,CHEMBL615,350.4,0.7,False,False,0.5475,0.6819,-0.1344,False,False
+958,Tafenoquine,Quinoline antimalarial,CHEMBL298470,463.5,5.91,True,True,0.5481,0.5323,0.0158,False,False
+959,Malathion,Pediculicide / Scabicide,CHEMBL1200468,330.4,2.12,False,False,0.5486,0.3222,0.2264,False,False
+961,Lincomycin,Lincosamide antibiotic,CHEMBL1447,406.5,-0.86,True,False,0.5498,0.4943,0.0554,False,False
+962,Penciclovir,Viral DNA synthesis inhibitor,CHEMBL1540,253.3,-0.9,False,False,0.5503,0.62,-0.0697,False,False
+964,Cariprazine,Atypical antipsychotic,CHEMBL2028019,427.4,4.34,True,True,0.5515,0.3595,0.192,False,False
+965,Palonosetron,Serotonin 5-HT3 antagonist antiemetic,CHEMBL1189679,296.4,2.66,True,False,0.5521,0.4986,0.0535,False,False
+966,Dasatinib,BCR-ABL inhibitor,CHEMBL1421,488.0,3.31,True,True,0.5526,0.8538,-0.3012,False,False
+967,Zuranolone,Progestin analog,CHEMBL4105630,409.6,4.34,False,False,0.5532,0.3039,0.2493,False,False
+968,Vanzacaftor,CFTR corrector,CHEMBL5314934,617.8,4.55,False,False,0.5538,0.5326,0.0212,False,False
+969,Gonadorelin acetate,GnRH agonist,CHEMBL1007,1182.3,-4.18,False,False,0.5543,0.5766,-0.0222,False,False
+970,Zileuton,5-Lipoxygenase Inhibitor,CHEMBL93,236.3,2.73,False,False,0.5549,0.2934,0.2615,False,False
+971,Iloprost,Prostacyclin analog,CHEMBL494,360.5,3.54,False,False,0.5555,0.4385,0.117,False,False
+972,Aliskiren,Renin inhibitor,CHEMBL1639,551.8,3.29,True,True,0.5561,0.5016,0.0545,False,False
+973,Etoricoxib,NSAID,CHEMBL416146,358.9,4.18,False,False,0.5566,0.4669,0.0897,False,False
+974,Gilteritinib,FLT3 inhibitor,CHEMBL3301622,552.7,2.7,True,False,0.5572,0.7163,-0.159,False,False
+975,Tivozanib,VEGFR multikinase inhibitor,CHEMBL1289494,454.9,5.64,False,False,0.5578,0.747,-0.1892,False,False
+976,Selpercatinib,RET inhibitor,CHEMBL4559134,525.6,3.28,True,True,0.5584,0.7455,-0.1872,False,False
+978,Nevirapine,Non-nucleoside reverse transcriptase inhibitor,CHEMBL57,266.3,2.65,False,False,0.5595,0.4778,0.0817,False,False
+979,Moxidectin,Antihelminthic,CHEMBL2104415,639.8,5.73,False,False,0.5601,0.6481,-0.088,False,False
+980,Bendamustine,Nitrogen mustard,CHEMBL487253,358.3,3.26,False,False,0.5606,0.6137,-0.053,False,False
+981,Bisoprolol,Beta blocker,CHEMBL645,325.4,2.37,True,False,0.5612,0.2976,0.2636,False,False
+983,Romidepsin,HDAC inhibitor,CHEMBL343448,540.7,1.43,False,False,0.5624,0.7025,-0.1402,False,False
+984,Roflumilast,PDE-4 inhibitor,CHEMBL193240,403.2,5.03,False,False,0.5629,0.4278,0.1352,False,False
+985,Levorphanol,Opioid,CHEMBL592,257.4,3.08,True,True,0.5635,0.5254,0.0381,False,False
+986,Clofedanol,Non-opioid centrally acting antitussive,CHEMBL1201313,289.8,3.53,True,True,0.5641,0.3617,0.2024,False,False
+987,Metolazone,Thiazide diuretic,CHEMBL878,365.8,2.71,False,False,0.5646,0.6546,-0.09,False,False
+988,Brincidofovir,Viral DNA synthesis inhibitor,CHEMBL203321,561.7,5.25,False,False,0.5652,0.8204,-0.2552,False,False
+989,Atazanavir,HIV Protease Inhibitor,CHEMBL1163,704.9,4.21,False,False,0.5658,0.535,0.0308,False,False
+991,Chlophedianol,Non-opioid centrally acting antitussive,CHEMBL1201313,289.8,3.53,True,True,0.5669,0.4489,0.1181,False,False
+993,Dobutamine,Beta-adrenergic agonist,CHEMBL926,301.4,2.96,True,False,0.5681,0.1928,0.3752,False,False
+994,Avacopan,Complement inhibitor,CHEMBL3989871,581.7,8.05,False,False,0.5686,0.4944,0.0742,False,False
+995,Cefotaxime,Cephalosporin,CHEMBL1730,455.5,-0.62,False,False,0.5692,0.517,0.0522,False,False
+996,Halobetasol,Glucocorticoid,CHEMBL1200908,485.0,4.05,False,False,0.5698,0.6667,-0.0969,False,False
+997,Lansoprazole,Proton pump inhibitor (PPI),CHEMBL480,369.4,3.52,False,False,0.5704,0.5099,0.0605,False,False
+998,Fruquintinib,VEGF inhibitor,CHEMBL4303214,393.4,3.85,False,False,0.5709,0.8152,-0.2442,False,False
+1000,Fomepizole,Alcohol dehydrogenase inhibitor,CHEMBL1308,82.1,0.72,False,False,0.5721,0.4944,0.0777,False,False
+1001,Droxidopa,Norepinephrine analog,CHEMBL2103827,213.2,-0.46,True,False,0.5727,0.5463,0.0263,False,False
+1002,Ensartinib,ALK inhibitor,CHEMBL4113131,561.4,4.72,True,True,0.5732,0.5254,0.0478,False,False
+1003,Belumosudil,ROCK2 inhibitor,CHEMBL2005186,452.5,4.82,False,False,0.5738,0.7539,-0.1801,False,False
+1004,Rifaximin,Rifamycin,CHEMBL1617,785.9,6.16,False,False,0.5744,0.1939,0.3805,False,False
+1006,Vardenafil,PDE-5 inhibitor,CHEMBL1520,488.6,2.07,True,False,0.5755,0.6209,-0.0454,False,False
+1008,Gemeprost,Prostaglandin analog,CHEMBL1908315,394.6,3.98,False,False,0.5767,0.6314,-0.0547,False,False
+1011,Conivaptan,Vasopressin Antagonist,CHEMBL1755,498.6,6.51,False,False,0.5784,0.5018,0.0765,False,False
+1012,Quizartinib,FLT3 inhibitor,CHEMBL576982,560.7,5.86,True,True,0.5789,0.8255,-0.2466,False,False
+1013,Pancuronium,Non-depolarizing neuromuscular blocker,CHEMBL185073,572.9,6.11,False,False,0.5795,0.4694,0.1101,False,False
+1014,Levonorgestrel,Progestin analog,CHEMBL1389,312.5,3.88,False,False,0.5801,0.499,0.0811,False,False
+1016,Saxagliptin,DPP-4 inhibitor,CHEMBL385517,315.4,1.16,True,False,0.5812,0.391,0.1902,False,False
+1017,Beclomethasone,Glucocorticoid,CHEMBL1200500,521.1,4.09,False,False,0.5818,0.4828,0.099,False,False
+1018,Meclofenamate,NSAID,CHEMBL509,296.2,4.74,False,False,0.5824,0.4666,0.1158,False,False
+1019,Benserazide,Dopa decarboxylase inhibitor,CHEMBL1096979,257.2,-1.76,True,False,0.583,0.4172,0.1658,False,False
+1020,Repotrectinib,Selective ROS1/NTRK inhibitor,CHEMBL4298138,355.4,2.55,False,False,0.5835,0.4207,0.1628,False,False
+1021,Vorapaxar,PAR-1 antagonist,CHEMBL493982,492.6,5.63,False,False,0.5841,0.4678,0.1163,False,False
+1022,Ponatinib,BCR-ABL inhibitor,CHEMBL1171837,532.6,4.46,True,True,0.5847,0.7732,-0.1885,False,False
+1023,Anamorelin,Ghrelin receptor agonist,CHEMBL2110579,546.7,2.72,True,False,0.5852,0.8088,-0.2236,False,False
+1024,Almotriptan,Triptan antimigraine,CHEMBL1505,335.5,2.2,True,False,0.5858,0.3558,0.23,False,False
+1025,Zafirlukast,Cysteinyl-leukotriene receptor antagonist,CHEMBL603,575.7,5.7,False,False,0.5864,0.5617,0.0247,False,False
+1026,Dabrafenib,BRAF V600 inhibitor,CHEMBL2028663,519.6,5.36,False,False,0.587,0.6219,-0.035,False,False
+1027,Nedocromil,Mast cell stabilizer,CHEMBL746,371.3,2.48,False,False,0.5875,0.5186,0.0689,False,False
+1028,Dacarbazine,Triazene alkylating agent,CHEMBL476,182.2,0.07,False,False,0.5881,0.8182,-0.2301,False,False
+1029,Fostemsavir,HIV entry inhibitor,CHEMBL3301594,583.5,1.17,False,False,0.5887,0.5634,0.0253,False,False
+1030,Tolvaptan,Vasopressin Antagonist,CHEMBL344159,449.0,5.68,False,False,0.5892,0.3271,0.2621,False,False
+1031,Quinagolide,Dopamine agonist,CHEMBL2218861,395.6,2.14,True,False,0.5898,0.5707,0.0191,False,False
+1032,Sodium phenylbutyrate,Hyperammonemia Agent,CHEMBL1469,164.2,2.09,False,False,0.5904,0.5305,0.0599,False,False
+1033,Metaraminol,Alpha-adrenergic agonist,CHEMBL1201319,167.2,0.77,True,False,0.591,0.3269,0.264,False,False
+1034,Voclosporin,Calcineurin inhibitor,CHEMBL5314379,1214.6,3.44,False,False,0.5915,0.5548,0.0367,False,False
+1035,Ripasudil,Rho kinase inhibitor,CHEMBL3426621,323.4,1.75,True,False,0.5921,0.4135,0.1786,False,False
+1036,Dordaviprone,Mitochondrial protease activator,CHEMBL4297310,386.5,3.17,True,True,0.5927,0.5557,0.037,False,False
+1038,Remdesivir,RNA Polymerase / Chain Terminator,CHEMBL4065616,602.6,2.31,False,False,0.5938,0.705,-0.1112,False,False
+1042,Ceritinib,ALK inhibitor,CHEMBL2403108,558.1,6.36,True,True,0.5961,0.6267,-0.0306,False,False
+1043,Erdafitinib,FGFR inhibitor,CHEMBL3545376,446.6,4.18,True,True,0.5967,0.898,-0.3013,False,False
+1045,Atosiban,Oxytocin receptor antagonist,CHEMBL382301,994.2,-3.04,True,False,0.5978,0.614,-0.0162,False,False
+1047,Pamabrom,Xanthine diuretic,CHEMBL316160,259.1,-0.28,False,False,0.599,0.4555,0.1434,False,False
+1049,Eluxadoline,Peripheral opioid receptor agonist,CHEMBL2159122,569.7,4.16,True,True,0.6001,0.5489,0.0512,False,False
+1050,Fostamatinib,SYK inhibitor,CHEMBL2103830,580.5,3.09,False,False,0.6007,0.6507,-0.05,False,False
+1051,Odevixibat,Ileal bile acid transporter (IBAT) inhibitors,CHEMBL4297588,740.9,5.88,False,False,0.6013,0.579,0.0223,False,False
+1052,Ampicillin,Penicillin,CHEMBL174,349.4,0.32,True,False,0.6018,0.533,0.0689,False,False
+1053,Gentian violet,Topical antibiotic,CHEMBL459265,372.5,4.46,False,False,0.6024,0.6423,-0.0399,False,False
+1055,Irbesartan,Angiotensin-II receptor blocker,CHEMBL1513,428.5,4.78,False,False,0.6035,0.3421,0.2615,False,False
+1056,Perindopril,ACE inhibitor,CHEMBL1581,368.5,1.94,True,False,0.6041,0.4872,0.1169,False,False
+1057,Bethanechol,Muscarinic receptor agonist,CHEMBL1482,161.2,0.18,False,False,0.6047,0.3089,0.2958,False,False
+1059,Benzgalantamine,Acetylcholinesterase Inhibitor,CHEMBL5095056,391.5,3.72,True,True,0.6058,0.414,0.1918,False,False
+1060,Amifampridine,Neuronal potassium channel blocker,CHEMBL354077,109.1,0.25,False,False,0.6064,0.5918,0.0146,False,False
+1062,Pentostatin,Purine analog,CHEMBL1580,268.3,-1.18,False,False,0.6076,0.4032,0.2044,False,False
+1063,Undecylenic acid,Topical antifungal,CHEMBL1276010,184.3,3.38,False,False,0.6081,0.5507,0.0575,False,False
+1065,Omacetaxine,Protein synthesis inhibitor,CHEMBL46286,545.6,2.58,True,False,0.6093,0.6148,-0.0056,False,False
+1066,Tamsulosin,Alpha blocker,CHEMBL836,408.5,2.34,True,False,0.6098,0.5899,0.0199,False,False
+1067,Nicorandil,Nitrate vasodilator,CHEMBL284906,211.2,0.02,False,False,0.6104,0.2633,0.3471,False,False
+1068,Goserelin,GnRH agonist,CHEMBL1201247,1269.4,-2.9,False,False,0.611,0.615,-0.004,False,False
+1069,Clindamycin,Lincosamide antibiotic,CHEMBL1753,425.0,0.39,True,False,0.6116,0.3801,0.2315,False,False
+1070,Cabazitaxel,Taxane,CHEMBL1201748,835.9,4.57,False,False,0.6121,0.7759,-0.1638,False,False
+1071,Trolamine salicylate,,CHEMBL2107288,138.1,1.09,False,False,0.6127,0.7805,-0.1678,False,False
+1072,Benazepril,ACE inhibitor,CHEMBL838,424.5,2.57,True,False,0.6133,0.5796,0.0336,False,False
+1073,Vorasidenib,IDH inhibitor,CHEMBL4279047,414.7,4.31,False,False,0.6138,0.6694,-0.0556,False,False
+1075,Idelalisib,PI3K inhibitor,CHEMBL2216870,415.4,3.75,False,False,0.615,0.6578,-0.0428,False,False
+1076,Sparsentan,Endothelin receptor antagonist,CHEMBL539423,592.8,6.54,False,False,0.6156,0.3865,0.2291,False,False
+1077,Cefdinir,Cephalosporin,CHEMBL927,395.4,-0.17,False,False,0.6161,0.299,0.3171,False,False
+1080,Oxiconazole,Imidazole antifungal,CHEMBL1262,429.1,6.12,False,False,0.6178,0.6844,-0.0666,False,False
+1081,Glycerol phenylbutyrate,Nitrogen binding agent,CHEMBL2105745,530.7,6.05,False,False,0.6184,0.5186,0.0998,False,False
+1083,Pirfenidone,TGF-β modulator,CHEMBL1256391,185.2,2.15,False,False,0.6196,0.4494,0.1701,False,False
+1084,Omeprazole,Proton pump inhibitor (PPI),CHEMBL1503,345.4,2.9,False,False,0.6201,0.4704,0.1497,False,False
+1085,Flunisolide,Glucocorticoid,CHEMBL1512,434.5,2.27,False,False,0.6207,0.4399,0.1808,False,False
+1086,Cidofovir,Viral DNA synthesis inhibitor,CHEMBL152,279.2,-1.66,False,False,0.6213,0.6159,0.0054,False,False
+1087,Rilpivirine,Non-nucleoside reverse transcriptase inhibitor,CHEMBL175691,366.4,4.99,False,False,0.6219,0.5229,0.099,False,False
+1088,Trospium,Antimuscarinic,CHEMBL1888176,392.5,3.77,False,False,0.6224,0.5934,0.029,False,False
+1089,Mercaptopurine,Purine analog,CHEMBL1425,152.2,0.64,False,False,0.623,0.3558,0.2672,False,False
+1090,Valsartan,Angiotensin-II receptor blocker,CHEMBL1069,435.5,4.16,False,False,0.6236,0.4778,0.1458,False,False
+1091,Desoximetasone,Glucocorticoid,CHEMBL1766,376.5,2.78,False,False,0.6241,0.732,-0.1078,False,False
+1092,Ibrutinib,BTK inhibitor,CHEMBL1873475,440.5,4.22,False,False,0.6247,0.6888,-0.0641,False,False
+1094,Lemborexant,Orexin Receptor Antagonist,CHEMBL3545367,410.4,3.74,False,False,0.6259,0.5622,0.0637,False,False
+1096,Buserelin,GnRH agonist,CHEMBL2110824,1239.4,-1.46,False,False,0.627,0.4055,0.2215,False,False
+1097,Dicloxacillin,Penicillin,CHEMBL893,470.3,3.2,False,False,0.6276,0.9139,-0.2863,False,False
+1098,Lurbinectedin,Alkylating agent,CHEMBL4297516,784.9,4.19,True,True,0.6281,0.6175,0.0106,False,False
+1099,Ketoprofen,NSAID,CHEMBL571,254.3,3.11,False,False,0.6287,0.4595,0.1692,False,False
+1101,Seladelpar,PPAR agonist,CHEMBL230158,444.5,5.05,False,False,0.6299,0.5993,0.0306,False,False
+1102,Pralatrexate,Folate antimetabolite,CHEMBL1201746,477.5,0.98,False,False,0.6304,0.9105,-0.2801,False,False
+1103,Histrelin,GnRH agonist,CHEMBL1201255,1323.5,-0.79,False,False,0.631,0.8185,-0.1875,False,False
+1104,Nitazoxanide,Broad antiprotozoal,CHEMBL1401,307.3,2.23,False,False,0.6316,0.6725,-0.0409,False,False
+1105,Futibatinib,FGFR inhibitor,CHEMBL3701238,418.5,1.78,False,False,0.6322,0.8383,-0.2062,False,False
+1106,Ethinyl estradiol,Estrogen agonist,CHEMBL691,296.4,3.61,False,False,0.6327,0.6019,0.0309,False,False
+1107,Lercanidipine,Dihydropyridine calcium channel blocker,CHEMBL250270,611.7,6.48,True,True,0.6333,0.4362,0.197,False,False
+1109,Umeclidinium,Inhaled antimuscarinic (LAMA),CHEMBL1187833,428.6,5.14,False,False,0.6344,0.3821,0.2523,False,False
+1110,Diflorasone,Glucocorticoid,CHEMBL1200545,494.5,2.99,False,False,0.635,0.5703,0.0647,False,False
+1111,Fosinopril,ACE inhibitor,CHEMBL3039598,563.7,6.12,False,False,0.6356,0.4986,0.137,False,False
+1112,Norethindrone,Progestin analog,CHEMBL1162,298.4,3.49,False,False,0.6362,0.7805,-0.1444,False,False
+1113,Capivasertib,AKT inhibitor,CHEMBL2325741,428.9,2.1,True,False,0.6367,0.5933,0.0435,False,False
+1114,Miltefosine,Trypanosomiasis/Leishmaniasis Agent,CHEMBL125,407.6,5.68,False,False,0.6373,0.4107,0.2266,False,False
+1116,Losartan,Angiotensin-II receptor blocker,CHEMBL191,422.9,4.27,False,False,0.6384,0.3126,0.3258,False,False
+1117,Taurolidine,Taurolidine,CHEMBL2105420,284.4,-2.67,True,False,0.639,0.5585,0.0805,False,False
+1121,Celiprolol,Beta blocker,CHEMBL27810,379.5,2.89,True,False,0.6413,0.4232,0.2181,False,False
+1123,Oteseconazole,Triazole antifungal,CHEMBL3311228,527.4,4.63,False,False,0.6424,0.5599,0.0826,False,False
+1125,Sodium bicarbonate,Antacid,CHEMBL1353,61.0,-1.11,False,False,0.6436,0.5651,0.0785,False,False
+1126,Azacitidine,Pyrimidine analog,CHEMBL1489,244.2,-3.17,False,False,0.6442,0.774,-0.1299,False,False
+1127,Motixafortide,CXCR4 antagonist,CHEMBL5095030,2159.6,-4.89,True,False,0.6447,0.7901,-0.1454,False,False
+1128,Acipimox,Nicotinic acid derivative,CHEMBL345714,154.1,-0.28,False,False,0.6453,0.4479,0.1974,False,False
+1130,Levocetirizine,Histamine H1 antagonist,CHEMBL1201191,388.9,3.15,True,True,0.6465,0.3774,0.269,False,False
+1131,L-methylfolate,Folate analog,CHEMBL1231574,459.5,-0.26,False,False,0.647,0.4446,0.2025,False,False
+1132,Clorazepate,Benzodiazepine,CHEMBL1213252,314.7,2.58,False,False,0.6476,0.6407,0.0069,False,False
+1134,Ataluren,DMD nonsense mutation readthrough agent,CHEMBL256997,284.2,3.24,False,False,0.6487,0.702,-0.0532,False,False
+1136,Zolmitriptan,Triptan antimigraine,CHEMBL1185,287.4,1.92,True,False,0.6499,0.3956,0.2543,False,False
+1137,Sulbactam,Beta-lactamase inhibitor,CHEMBL403,233.2,-0.79,False,False,0.6505,0.5149,0.1355,False,False
+1138,Nateglinide,Meglitinide antidiabetic,CHEMBL783,317.4,3.26,False,False,0.651,0.2238,0.4272,False,False
+1139,Mirabegron,Beta-3 agonist,CHEMBL2095212,396.5,2.77,True,False,0.6516,0.6887,-0.0371,False,False
+1140,Epirubicin,Topoisomerase II inhibitor,CHEMBL417,543.5,0.0,True,False,0.6522,0.4623,0.1899,False,False
+1141,Clofazimine,Clofazimine,CHEMBL1292,473.4,7.49,False,False,0.6527,0.6638,-0.0111,False,False
+1142,Sodium tetradecyl sulfate,Sclerosant,CHEMBL1201345,294.5,4.22,False,False,0.6533,0.8722,-0.2189,False,False
+1143,Eptifibatide,Glycoprotein IIb/IIIa Inhibitor,CHEMBL1174,832.0,-1.84,False,False,0.6539,0.781,-0.1271,False,False
+1144,Levosimendan,Calcium sensitiser,CHEMBL2051955,280.3,1.36,False,False,0.6545,0.2652,0.3893,False,False
+1145,Ulipristal,Selective progesterone receptor modulator,CHEMBL2103846,433.6,4.97,False,False,0.655,0.8898,-0.2348,False,False
+1146,Meropenem,Carbapenem,CHEMBL127,383.5,-0.31,True,False,0.6556,0.4589,0.1967,False,False
+1147,Estriol,Estrogen agonist,CHEMBL193482,288.4,2.58,False,False,0.6562,0.6202,0.036,False,False
+1148,Canagliflozin,SGLT2 inhibitor,CHEMBL2048484,444.5,2.97,False,False,0.6568,0.5441,0.1126,False,False
+1149,Olutasidenib,IDH inhibitor,CHEMBL4297610,354.8,2.92,False,False,0.6573,0.7902,-0.1329,False,False
+1150,Momelotinib,JAK inhibitor,CHEMBL1078178,414.5,2.98,False,False,0.6579,0.5787,0.0792,False,False
+1151,Stiripentol,GABA reuptake inhibitor antiepileptic,CHEMBL1983350,234.3,2.84,False,False,0.6585,0.5689,0.0895,False,False
+1152,Oxymorphone,Opioid,CHEMBL963,301.3,0.75,True,False,0.659,0.6093,0.0497,False,False
+1153,Etelcalcetide,Calcimimetic,CHEMBL3545184,1048.3,-7.23,True,False,0.6596,0.7677,-0.1081,False,False
+1154,Fezolinetant,Neurokinin 3 receptor antagonist,CHEMBL3608680,358.4,2.46,False,False,0.6602,0.5166,0.1436,False,False
+1155,Streptozocin,Nitrosourea,CHEMBL1977579,265.2,-3.05,False,False,0.6608,0.3118,0.3489,False,False
+1156,Estetrol,Estrogen agonist,CHEMBL1230314,304.4,1.55,False,False,0.6613,0.8158,-0.1544,False,False
+1159,Acrivastine,Histamine H1 antagonist,CHEMBL1224,348.4,4.02,True,True,0.663,0.5321,0.1309,False,False
+1160,Xipamide,Thiazide diuretic,CHEMBL517199,354.8,2.56,False,False,0.6636,0.7644,-0.1008,False,False
+1161,Osilodrostat,Steroid 11 beta-hydroxylase inhibitor,CHEMBL3099695,227.2,2.43,False,False,0.6642,0.8499,-0.1857,False,False
+1162,Avutometinib,MEK inhibitor,CHEMBL3264002,471.5,2.68,False,False,0.6648,0.8048,-0.14,False,False
+1163,Tepotinib,MET inhibitor,CHEMBL3402762,492.6,4.01,True,True,0.6653,0.3488,0.3165,False,False
+1164,Sumatriptan,Triptan antimigraine,CHEMBL128,295.4,1.32,True,False,0.6659,0.3404,0.3255,False,False
+1165,Tezacaftor,CFTR corrector,CHEMBL3544914,520.5,3.4,False,False,0.6665,0.5229,0.1435,False,False
+1166,Mafenide,Sulfonamide antibiotic,CHEMBL419,186.2,-0.21,True,False,0.667,0.8257,-0.1587,False,False
+1168,Ubrogepant,CGRP Receptor Antagonist,CHEMBL2364638,549.6,3.53,False,False,0.6682,0.6389,0.0293,False,False
+1170,Cysteine,Cysteine,CHEMBL863,121.2,-0.67,True,False,0.6693,0.386,0.2834,False,False
+1171,Mepivacaine,Amide local anesthetic,CHEMBL1087,246.4,2.73,True,False,0.6699,0.7111,-0.0412,False,False
+1172,Pretomanid,Nitroimidazole antitubercular,CHEMBL227875,359.3,2.67,False,False,0.6705,0.5023,0.1681,False,False
+1176,Deucravacitinib,JAK inhibitor,CHEMBL4596392,422.4,1.73,False,False,0.6728,0.7007,-0.0279,False,False
+1177,Hydromorphone,Opioid,CHEMBL398707,285.3,1.63,True,False,0.6733,0.2154,0.4579,False,False
+1179,Pomalidomide,Immunomodulatory imide drug (IMiD),CHEMBL43452,273.2,-0.33,False,False,0.6745,0.6173,0.0572,False,False
+1181,Carfilzomib,Proteasome inhibitor,CHEMBL451887,719.9,2.58,True,False,0.6756,0.7272,-0.0515,False,False
+1182,Magnesium hydroxide,Antacid,CHEMBL1200718,24.3,-0.38,False,False,0.6762,0.878,-0.2018,False,False
+1183,Taurine,Taurine,CHEMBL239243,125.1,-1.17,True,False,0.6768,0.36,0.3168,False,False
+1184,Levobupivacaine,Amide local anesthetic,CHEMBL1201193,288.4,3.9,True,True,0.6773,0.4182,0.2591,False,False
+1185,Ambrisentan,Endothelin receptor antagonist,CHEMBL1111,378.4,3.52,False,False,0.6779,0.799,-0.121,False,False
+1188,Maribavir,CMV UL97 kinase inhibitor,CHEMBL515408,376.2,1.77,False,False,0.6796,0.56,0.1196,False,False
+1189,Etrasimod,S1P receptor modulator,CHEMBL3358920,457.5,6.93,False,False,0.6802,0.6691,0.0111,False,False
+1191,Cyproterone,Androgen receptor inhibitor,CHEMBL139835,416.9,4.61,False,False,0.6814,0.5888,0.0926,False,False
+1192,Dyclonine,Other local anesthetic,CHEMBL1201217,289.4,3.92,True,True,0.6819,0.7639,-0.082,False,False
+1193,Revumenib,Menin inhibitor,CHEMBL4650827,630.8,4.68,True,True,0.6825,0.7658,-0.0833,False,False
+1194,Amifostine,Free radical scavenger,CHEMBL1006,214.2,-0.25,True,False,0.6831,0.4621,0.221,False,False
+1195,Tibolone,Estrogen precursor,CHEMBL2103774,312.5,3.88,False,False,0.6836,0.4565,0.2272,False,False
+1197,Zongertinib,HER2 / ERBB2-selective inhibitor,CHEMBL5314498,535.6,4.42,False,False,0.6848,0.6993,-0.0145,False,False
+1199,Anidulafungin,Echinocandin antifungal,CHEMBL264241,1140.3,-0.93,False,False,0.6859,0.8216,-0.1356,False,False
+1200,Dantrolene,RyR1 calcium release inhibitor,CHEMBL1201288,314.3,1.74,False,False,0.6865,0.637,0.0495,False,False
+1201,Mefloquine,Quinoline antimalarial,CHEMBL416956,378.3,4.45,True,True,0.6871,0.4799,0.2072,False,False
+1202,Vecuronium,Non-depolarizing neuromuscular blocker,CHEMBL1201219,557.8,5.97,True,True,0.6876,0.419,0.2686,False,False
+1203,Temsirolimus,mTOR inhibitor,CHEMBL1201182,1030.3,5.72,False,False,0.6882,0.4406,0.2476,False,False
+1204,Valganciclovir,Viral DNA synthesis inhibitor,CHEMBL1201314,354.4,-1.44,True,False,0.6888,0.8397,-0.1509,False,False
+1206,Tenofovir alafenamide,Nucleoside reverse transcriptase inhibitor,CHEMBL2107825,476.5,2.97,False,False,0.6899,0.7196,-0.0297,False,False
+1207,Cefoxitin,Cephalosporin,CHEMBL996,427.5,0.1,False,False,0.6905,0.5363,0.1542,False,False
+1208,Vildagliptin,DPP-4 inhibitor,CHEMBL142703,303.4,1.17,True,False,0.6911,0.5036,0.1874,False,False
+1209,Rebamipide,Miscellaneous gastroprotective agent,CHEMBL1697771,370.8,2.61,False,False,0.6916,0.5056,0.1861,False,False
+1211,Resmetirom,THR-beta agonist,CHEMBL3261331,435.2,2.1,False,False,0.6928,0.5275,0.1653,False,False
+1212,Methazolamide,Carbonic anhydrase inhibitor,CHEMBL19,236.3,-1.42,False,False,0.6934,0.3735,0.3198,False,False
+1213,Prasugrel,P2Y12 antagonist,CHEMBL1201772,373.4,3.89,True,True,0.6939,0.4031,0.2909,False,False
+1215,Mebeverine,Antimuscarinic,CHEMBL282121,429.6,4.6,True,True,0.6951,0.643,0.0521,False,False
+1219,Fenoprofen,NSAID,CHEMBL1297,242.3,3.67,False,False,0.6974,0.684,0.0134,False,False
+1220,Delgocitinib,JAK inhibitor,CHEMBL4297507,310.4,1.3,False,False,0.6979,0.8061,-0.1082,False,False
+1222,Alectinib,ALK inhibitor,CHEMBL1738797,482.6,4.77,True,True,0.6991,0.7077,-0.0086,False,False
+1223,Olsalazine,5-Aminosalicylic Acid Derivative,CHEMBL425,302.2,2.91,False,False,0.6997,0.6397,0.0599,False,False
+1224,Carboprost,Prostaglandin analog,CHEMBL1237122,368.5,3.43,False,False,0.7002,0.7158,-0.0156,False,False
+1225,Dexchlorpheniramine,Histamine H1 antagonist,CHEMBL1201353,274.8,3.82,True,True,0.7008,0.3371,0.3637,False,False
+1226,Dapagliflozin,SGLT2 inhibitor,CHEMBL429910,408.9,1.84,False,False,0.7014,0.3716,0.3298,False,False
+1228,Methylnaltrexone,Peripherally acting mu-opioid receptor antagonists (PAMORAs),CHEMBL1186579,356.4,1.67,False,False,0.7025,0.6639,0.0387,False,False
+1229,Bremelanotide,Melanocortin receptor agonist,CHEMBL2070241,1025.2,-0.44,False,False,0.7031,0.8114,-0.1083,False,False
+1230,Rilzabrutinib,BTK inhibitor,CHEMBL3702854,665.8,4.42,True,True,0.7037,0.7268,-0.0231,False,False
+1231,Nelfinavir,HIV Protease Inhibitor,CHEMBL584,567.8,4.75,True,True,0.7042,0.4222,0.282,False,False
+1232,Triclabendazole,Antihelminthic,CHEMBL1086440,359.7,6.04,False,False,0.7048,0.7211,-0.0163,False,False
+1233,Siponimod,S1P receptor modulator,CHEMBL2336071,516.6,6.77,True,True,0.7054,0.6109,0.0945,False,False
+1234,Benztropine,Antimuscarinic,CHEMBL1201203,307.4,4.42,True,True,0.7059,0.4991,0.2069,True,False
+1235,Tinidazole,Nitroimidazole antibiotic,CHEMBL1220,247.3,0.53,False,False,0.7065,0.7949,-0.0884,False,False
+1236,Linzagolix,GnRH antagonist,CHEMBL3668014,508.4,3.45,False,False,0.7071,0.5946,0.1125,False,False
+1237,Difelikefalin,Opioid,CHEMBL3989915,679.9,0.83,True,False,0.7077,0.7233,-0.0157,False,False
+1242,Tiaprofenic acid,NSAID,CHEMBL365795,260.3,3.17,False,False,0.7105,0.6231,0.0874,False,False
+1243,Lacosamide,Lacosamide,CHEMBL58323,250.3,0.45,False,False,0.7111,0.5832,0.1279,False,False
+1244,Tapinarof,Non-steroidal topical treatment | Aryl hydrocarbon receptor (AhR) agonists,CHEMBL259571,254.3,4.39,False,False,0.7117,0.7118,-0.0002,False,False
+1245,Niraparib,PARP inhibitor,CHEMBL1094636,320.4,2.59,True,False,0.7122,0.5832,0.1291,False,False
+1246,Nafarelin,GnRH agonist,CHEMBL1201309,1322.5,-1.41,False,False,0.7128,0.6718,0.041,False,False
+1247,Carglumic acid,Hyperammonemia Agent,CHEMBL1201780,190.2,-1.03,False,False,0.7134,0.6382,0.0752,False,False
+1251,Lazertinib,EGFR inhibitor,CHEMBL4558324,554.7,4.1,True,True,0.7157,0.5786,0.1371,False,False
+1252,Econazole,Imidazole antifungal,CHEMBL808,381.7,5.8,False,False,0.7162,0.6272,0.0891,False,False
+1253,Somapacitan,Growth Hormone analog,CHEMBL3707290,1308.6,-0.18,True,False,0.7168,0.7392,-0.0224,False,False
+1254,Oxymetazoline,Alpha-adrenergic agonist,CHEMBL762,260.4,2.85,False,False,0.7174,0.4738,0.2436,False,False
+1255,Cobicistat,CYP3A inhibitor booster,CHEMBL2095208,776.0,6.0,True,True,0.718,0.8719,-0.1539,False,False
+1256,Cedazuridine,Cytidine deaminase inhibitor,CHEMBL3237547,268.2,-1.57,False,False,0.7185,0.5096,0.209,False,False
+1257,Nintedanib,Antifibrotic multi-target tyrosine kinase inhibitor,CHEMBL502835,539.6,3.62,True,True,0.7191,0.533,0.1861,False,False
+1259,Suzetrigine,NaV1.8 sodium channel blocker,CHEMBL5314487,473.4,3.55,False,False,0.7203,0.646,0.0743,False,False
+1262,Benzylpenicillin,Penicillin,CHEMBL29,334.4,0.86,False,False,0.722,0.831,-0.109,False,False
+1263,Lonafarnib,Farnesyltransferase Inhibitor,CHEMBL298734,638.8,5.91,False,False,0.7225,0.6075,0.115,False,False
+1264,Lumacaftor,CFTR corrector,CHEMBL2103870,452.4,4.75,False,False,0.7231,0.6318,0.0913,False,False
+1265,Aprocitentan,Endothelin receptor antagonist,CHEMBL2165326,546.2,2.53,False,False,0.7237,0.7727,-0.049,False,False
+1266,Oxacillin,Penicillin,CHEMBL819,401.4,1.9,False,False,0.7243,0.514,0.2103,False,False
+1268,Edoxaban,Direct oral factor Xa inhibitor,CHEMBL1269025,548.1,1.29,True,False,0.7254,0.7657,-0.0403,False,False
+1270,Lumateperone,Atypical antipsychotic,CHEMBL3306803,393.5,3.92,True,True,0.7265,0.5091,0.2174,False,False
+1274,Benzhydrocodone,Opioid,CHEMBL3137321,403.5,3.72,True,True,0.7288,0.5371,0.1918,False,False
+1275,Lapatinib,HER2 / ERBB2-selective inhibitor,CHEMBL554,581.1,6.14,True,True,0.7294,0.4005,0.3289,False,False
+1276,Lefamulin,Pleuromutilin antibiotic,CHEMBL3291398,507.7,3.87,True,True,0.73,0.62,0.11,False,False
+1278,Vimseltinib,CSF1R inhibitor,CHEMBL5095202,431.5,3.56,False,False,0.7311,0.6948,0.0364,False,False
+1279,Entrectinib,Selective ROS1/NTRK inhibitor,CHEMBL1983268,560.6,5.03,True,True,0.7317,0.738,-0.0063,False,False
+1280,Clioquinol,Quinoline derivative,CHEMBL497,305.5,3.2,False,False,0.7323,0.4015,0.3308,False,False
+1282,Benznidazole,Trypanosomiasis/Leishmaniasis Agent,CHEMBL110,260.3,1.11,False,False,0.7334,0.4941,0.2393,False,False
+1283,Cefprozil,Cephalosporin,CHEMBL276568,389.4,0.71,True,False,0.734,0.37,0.364,False,False
+1285,Imipenem,Carbapenem,CHEMBL148,299.4,-0.18,False,False,0.7351,0.5684,0.1667,False,False
+1287,Rucaparib,PARP inhibitor,CHEMBL1173055,323.4,2.98,True,False,0.7363,0.751,-0.0148,False,False
+1288,Salicylic acid (topical),Keratolytic,CHEMBL424,138.1,1.09,False,False,0.7368,0.6255,0.1114,False,False
+1289,Teduglutide,GLP-2 analog,CHEMBL2104987,3752.1,-16.89,True,False,0.7374,0.6815,0.0559,False,False
+1290,Dabigatran,Direct thrombin inhibitor,CHEMBL48361,471.5,2.99,False,False,0.738,0.4782,0.2597,False,False
+1291,Lanreotide,Somatostatin analog,CHEMBL1201185,1096.3,0.82,True,False,0.7386,0.5924,0.1461,False,False
+1292,Plerixafor,CXCR4 antagonist,CHEMBL18442,502.8,0.42,True,False,0.7391,0.6773,0.0618,False,False
+1296,Treosulfan,Alkyl sulfonate,CHEMBL455186,278.3,-2.34,False,False,0.7414,0.8366,-0.0951,False,False
+1297,Valbenazine,VMAT2 inhibitor,CHEMBL2364639,418.6,3.56,True,True,0.742,0.6183,0.1237,False,False
+1298,Daptomycin,Lipopeptide antibiotic,CHEMBL387675,1620.7,-5.62,True,False,0.7426,0.6707,0.0719,False,False
+1299,Levacetylleucine,Leucine analog,CHEMBL56021,173.2,0.62,False,False,0.7431,0.4826,0.2606,False,False
+1301,Fulvestrant,SERD,CHEMBL1358,606.8,8.68,False,False,0.7443,0.6975,0.0468,False,False
+1303,Cobimetinib,MEK inhibitor,CHEMBL2146883,531.3,3.78,True,True,0.7454,0.714,0.0315,False,False
+1304,Fondaparinux,Indirect Factor Xa inhibitor,CHEMBL1201202,1508.3,-13.75,False,False,0.746,0.5329,0.2131,False,False
+1305,Tazobactam,Beta-lactamase inhibitor,CHEMBL404,300.3,-1.52,False,False,0.7466,0.7024,0.0442,False,False
+1307,Toremifene,SERM,CHEMBL1655,406.0,6.22,True,True,0.7477,0.6396,0.1081,True,False
+1308,Treprostinil,Prostacyclin analog,CHEMBL1237119,390.5,3.58,False,False,0.7483,0.6801,0.0682,False,False
+1310,Bexagliflozin,SGLT2 inhibitor,CHEMBL1808388,464.9,2.0,False,False,0.7494,0.8214,-0.0719,False,False
+1311,Tazemetostat,Histone methyltransferase inhibitor,CHEMBL3414621,572.8,4.73,True,True,0.75,0.9303,-0.1803,False,False
+1312,Bisacodyl,Stimulant laxative,CHEMBL942,361.4,4.11,False,False,0.7506,0.6632,0.0873,False,False
+1315,Vorinostat,HDAC inhibitor,CHEMBL98,264.3,2.47,False,False,0.7523,0.631,0.1213,False,False
+1316,Lysine,Lysine,CHEMBL8085,146.2,-0.47,True,False,0.7529,0.8356,-0.0828,False,False
+1317,Filgotinib,JAK inhibitor,CHEMBL3301607,425.5,1.98,True,False,0.7534,0.7648,-0.0114,False,False
+1320,Dienogest,Progestin analog,CHEMBL1201864,311.4,3.84,False,False,0.7551,0.4515,0.3037,False,False
+1321,Palbociclib,CDK4/6 inhibitor,CHEMBL189963,447.5,2.97,True,False,0.7557,0.7808,-0.0251,False,False
+1322,Nirogacestat,Gamme-secretase inhibitor,CHEMBL1770916,489.7,4.79,True,True,0.7563,0.7688,-0.0125,False,False
+1323,Migalastat,Alpha-galactosidase replacement,CHEMBL110458,163.2,-2.97,True,False,0.7569,0.646,0.1109,False,False
+1324,Elafibranor,PPAR agonist,CHEMBL3707395,384.5,5.16,False,False,0.7574,0.5011,0.2563,False,False
+1325,Glutamine,Glutamine,CHEMBL930,146.1,-1.34,True,False,0.758,0.8687,-0.1106,False,False
+1328,Phenazopyridine,Urinary tract analgesic,CHEMBL1242,213.2,2.66,False,False,0.7597,0.6477,0.112,False,False
+1329,Icosapent ethyl,Omega-3 fatty acid derivative,CHEMBL2095209,330.5,6.47,False,False,0.7603,0.6338,0.1265,False,False
+1331,Trimebutine,Peripherally acting opioid,CHEMBL190044,387.5,3.74,True,True,0.7614,0.8549,-0.0935,False,False
+1332,Ivosidenib,IDH inhibitor,CHEMBL3989958,583.0,4.32,False,False,0.762,0.7239,0.0381,False,False
+1334,Tipranavir,HIV Protease Inhibitor,CHEMBL222559,602.7,7.33,False,False,0.7632,0.7005,0.0627,False,False
+1335,Olmesartan,Angiotensin-II receptor blocker,CHEMBL1516,446.5,3.66,False,False,0.7637,0.588,0.1757,False,False
+1337,Lumefantrine,Arylaminoalcohol,CHEMBL38827,529.0,9.15,True,True,0.7649,0.8264,-0.0615,False,False
+1338,Simeprevir,HCV NS3/4A protease inhibitor,CHEMBL501849,750.0,5.25,False,False,0.7654,0.8566,-0.0912,False,False
+1339,Darolutamide,Androgen receptor inhibitor,CHEMBL4297185,398.9,2.67,False,False,0.766,0.6304,0.1356,False,False
+1341,Retinol,Vitamin A,CHEMBL986,286.5,5.51,False,False,0.7672,0.6023,0.1649,False,False
+1342,Rifabutin,Rifamycin,CHEMBL444633,847.0,4.62,True,True,0.7677,0.8174,-0.0497,False,False
+1343,Adagrasib,KRAS G12C inhibitor,CHEMBL4594350,604.1,4.73,True,True,0.7683,0.5327,0.2356,False,False
+1344,Trifarotene,Retinoid,CHEMBL3707313,459.6,5.99,False,False,0.7689,0.9272,-0.1583,False,False
+1348,Plecanatide,Guanylate Cyclase-C (GC-C) Agonist,CHEMBL2103867,1681.9,-8.15,True,False,0.7712,0.667,0.1041,False,False
+1349,Proparacaine,Ester local anesthetic,CHEMBL1196,294.4,2.56,True,False,0.7717,0.8056,-0.0339,False,False
+1352,Ripretinib,KIT / PDGFRA inhibitor,CHEMBL4216467,510.4,5.67,False,False,0.7735,0.8218,-0.0483,False,False
+1356,Defactinib,FAK inhibitor,CHEMBL3137331,510.5,2.4,False,False,0.7757,0.742,0.0338,False,False
+1358,Tolfenamic acid,NSAID,CHEMBL121626,261.7,4.09,False,False,0.7769,0.6191,0.1578,False,False
+1359,Tolmetin,NSAID,CHEMBL1020,257.3,2.19,False,False,0.7775,0.4267,0.3508,False,False
+1360,Ritonavir,HIV Protease Inhibitor,CHEMBL163,721.0,5.91,False,False,0.778,0.463,0.315,False,False
+1362,Nifurtimox,Trypanosomiasis/Leishmaniasis Agent,CHEMBL290960,287.3,0.64,False,False,0.7792,0.5428,0.2364,False,False
+1365,Degarelix,GnRH antagonist,CHEMBL415606,1632.3,1.51,True,False,0.7809,0.9355,-0.1546,False,False
+1366,Stavudine,Nucleoside reverse transcriptase inhibitor,CHEMBL991,224.2,-0.71,False,False,0.7815,0.7983,-0.0168,False,False
+1367,Ticlopidine,P2Y12 antagonist,CHEMBL833,263.8,3.96,True,True,0.782,0.4465,0.3355,False,False
+1368,Argatroban,Direct thrombin inhibitor,CHEMBL1166,508.6,0.91,False,False,0.7826,0.5585,0.2241,False,False
+1369,Vericiguat,Soluble guanylate cyclase stimulator,CHEMBL4066936,426.4,2.56,False,False,0.7832,0.7213,0.0619,False,False
+1371,Podofilox,Topical cytotoxic,CHEMBL61,414.4,2.41,False,False,0.7843,0.7147,0.0696,False,False
+1372,Lubiprostone,Chloride channel activator laxative,CHEMBL1201134,390.5,4.31,False,False,0.7849,0.802,-0.0171,False,False
+1373,Bedaquiline,Bedaquiline antibiotic,CHEMBL376488,555.5,7.13,True,True,0.7855,0.6076,0.1779,False,False
+1374,Gliclazide,Sulfonylurea,CHEMBL427216,323.4,1.63,False,False,0.786,0.5377,0.2483,False,False
+1377,Neratinib,HER2 / ERBB2-selective inhibitor,CHEMBL180022,557.1,5.93,True,True,0.7878,0.7834,0.0043,False,False
+1378,Rupatadine,Histamine H1 antagonist,CHEMBL91397,416.0,5.63,True,True,0.7883,0.5717,0.2167,False,False
+1381,Nilotinib,BCR-ABL inhibitor,CHEMBL255863,529.5,6.36,False,False,0.79,0.7954,-0.0053,False,False
+1383,Metyrapone,Steroid 11 beta-hydroxylase inhibitor,CHEMBL934,226.3,2.64,False,False,0.7912,0.4417,0.3495,False,False
+1385,Osimertinib,EGFR inhibitor,CHEMBL3353410,499.6,4.51,True,True,0.7923,0.7117,0.0807,False,False
+1386,Lotilaner,Pediculicide / Scabicide,CHEMBL3707310,596.8,6.01,False,False,0.7929,0.5296,0.2633,False,False
+1388,Arsenic trioxide,Miscellaneous antineoplastic agent,CHEMBL5483015,197.8,-2.19,False,False,0.7941,0.4259,0.3681,False,False
+1390,Ciprofibrate,Fibrate,CHEMBL557555,289.2,3.59,False,False,0.7952,0.7116,0.0836,False,False
+1391,Mobocertinib,EGFR exon 20 inhibitor,CHEMBL4650319,585.7,5.08,True,True,0.7958,0.7576,0.0381,False,False
+1392,Lacidipine,Dihydropyridine calcium channel blocker,CHEMBL460291,455.6,4.4,False,False,0.7963,0.4268,0.3695,False,False
+1397,Uridine triacetate,Fluorouracil antidote,CHEMBL2107381,370.3,-1.14,False,False,0.7992,0.7847,0.0145,False,False
+1398,Nefopam,Non-opioid analgesic,CHEMBL465026,253.3,3.24,True,True,0.7998,0.3741,0.4256,False,False
+1400,Strontium-89,Radiopharmaceutical,CHEMBL2219640,35.5,-3.0,False,False,0.8009,0.6363,0.1647,False,False
+1401,Nabilone,Cannabinoid,CHEMBL2218896,372.5,6.26,False,False,0.8015,0.2934,0.5081,False,False
+1402,Avanafil,PDE-5 inhibitor,CHEMBL1963681,484.0,2.43,False,False,0.8021,0.7278,0.0742,False,False
+1403,Tioconazole,Imidazole antifungal,CHEMBL1200438,387.7,5.86,False,False,0.8026,0.7663,0.0364,False,False
+1404,Profenamine,Phenothiazine,CHEMBL1206,312.5,5.02,True,True,0.8032,0.7924,0.0108,False,False
+1405,Inosine pranobex,Immunomodulatory antiviral,CHEMBL1556,268.2,-2.27,False,False,0.8038,0.6508,0.153,False,False
+1406,Enfuvirtide,HIV entry inhibitor,CHEMBL525076,4491.9,-15.38,True,False,0.8043,0.7662,0.0382,False,False
+1407,Azelastine,Histamine H1 antagonist,CHEMBL639,381.9,4.3,True,True,0.8049,0.4386,0.3663,False,False
+1409,Avatrombopag,TPO receptor agonist,CHEMBL2103883,649.7,6.58,True,True,0.8061,0.8013,0.0047,False,False
+1410,Tirbanibulin,Dual action antimicrotubular,CHEMBL571546,431.5,3.32,True,True,0.8066,0.8896,-0.083,False,False
+1413,Fluocinonide,Glucocorticoid,CHEMBL1501,494.5,2.94,False,False,0.8084,0.711,0.0973,False,False
+1414,Ixabepilone,Microtubule inhibitor,CHEMBL1201752,506.7,4.05,False,False,0.8089,0.56,0.249,False,False
+1416,Ciclesonide,Glucocorticoid,CHEMBL2040682,540.7,4.7,False,False,0.8101,0.5192,0.2909,False,False
+1417,Tioguanine,Purine analog,CHEMBL727,167.2,0.6,False,False,0.8106,0.5554,0.2553,False,False
+1418,Sepiapterin,Phenylalanine hydroxylase activator,CHEMBL1255653,237.2,-1.2,False,False,0.8112,0.7046,0.1066,False,False
+1419,Busulfan,Alkyl sulfonate,CHEMBL820,246.3,-0.28,False,False,0.8118,0.4279,0.3839,False,False
+1420,Isradipine,Dihydropyridine calcium channel blocker,CHEMBL1648,371.4,2.58,False,False,0.8124,0.548,0.2644,False,False
+1421,Exemestane,Aromatase inhibitor,CHEMBL1200374,296.4,4.03,False,False,0.8129,0.8718,-0.0589,False,False
+1424,Deutivacaftor,CFTR potentiator,CHEMBL2010601,392.5,5.08,False,False,0.8146,0.7105,0.1041,False,False
+1426,Gepotidacin,Triazaacenaphthylene antibiotic,CHEMBL3317856,448.5,1.09,True,False,0.8158,0.9152,-0.0994,False,False
+1428,Dolutegravir,HIV Integrase Inhibitor,CHEMBL1229211,419.4,1.35,False,False,0.8169,0.6194,0.1975,False,False
+1430,Clevidipine,Dihydropyridine calcium channel blocker,CHEMBL1237132,456.3,4.25,False,False,0.8181,0.6452,0.1729,False,False
+1431,Fosfomycin,Fosfomycin antibiotic,CHEMBL1757,138.1,-0.09,False,False,0.8186,0.7216,0.097,False,False
+1432,Enasidenib,IDH inhibitor,CHEMBL3989908,473.4,4.29,False,False,0.8192,0.7394,0.0798,False,False
+1433,Alpelisib,PI3K inhibitor,CHEMBL2396661,441.5,3.84,False,False,0.8198,0.6772,0.1426,False,False
+1434,Deflazacort,Glucocorticoid,CHEMBL1201891,441.5,2.56,False,False,0.8204,0.8839,-0.0635,False,False
+1435,Fidaxomicin,Macrolide antibiotic,CHEMBL1255800,1058.1,6.23,False,False,0.8209,0.6362,0.1847,False,False
+1436,Afamelanotide,Melanocortin receptor agonist,CHEMBL441738,1646.9,-4.1,True,False,0.8215,0.9023,-0.0808,False,False
+1438,Xylometazoline,Alpha-adrenergic agonist,CHEMBL312448,244.4,3.15,False,False,0.8227,0.8452,-0.0225,False,False
+1439,Demeclocycline,Tetracycline antibiotic,CHEMBL1591,464.9,0.26,True,False,0.8232,0.8063,0.0169,False,False
+1441,Vasopressin,Vasopressin analog,CHEMBL373742,1084.3,-5.19,True,False,0.8244,0.8177,0.0066,False,False
+1442,Carbocisteine,Mucolytic agent,CHEMBL396416,179.2,-0.78,True,False,0.8249,0.555,0.27,False,False
+1443,Zanubrutinib,BTK inhibitor,CHEMBL3936761,471.6,4.22,False,False,0.8255,0.8656,-0.04,False,False
+1444,Crinecerfont,CRF1 antagonist,CHEMBL291657,483.1,7.52,False,False,0.8261,0.7997,0.0263,False,False
+1446,Propylhexedrine,Alpha-adrenergic agonist,CHEMBL2105275,155.3,2.56,True,False,0.8272,0.5677,0.2595,False,False
+1448,Elexacaftor,CFTR corrector,CHEMBL4298128,597.7,4.02,False,False,0.8284,0.6821,0.1462,False,False
+1449,Fedratinib,JAK inhibitor,CHEMBL1287853,524.7,4.82,True,True,0.8289,0.81,0.0189,False,False
+1450,Lomitapide,MTP inhibitor,CHEMBL354541,693.7,8.38,True,True,0.8295,0.9041,-0.0746,False,False
+1451,Lasofoxifene,SERM,CHEMBL328190,413.6,5.73,True,True,0.8301,0.2775,0.5526,False,False
+1452,Fosdenopterin,cPMP replacement,CHEMBL2338675,363.2,-2.52,False,False,0.8307,0.6272,0.2035,False,False
+1453,Cabotegravir,HIV Integrase Inhibitor,CHEMBL2403238,405.4,0.96,False,False,0.8312,0.879,-0.0478,False,False
+1454,Belzutifan,HIF2 inhibitor,CHEMBL4585668,383.3,3.29,False,False,0.8318,0.7312,0.1007,False,False
+1455,Tecovirimat,Orthopoxvirus VP37 inhibitor,CHEMBL1257073,376.3,2.4,False,False,0.8324,0.8361,-0.0037,False,False
+1456,Rimegepant,CGRP Receptor Antagonist,CHEMBL2178422,534.6,4.49,True,True,0.833,0.7093,0.1237,False,False
+1457,Luliconazole,Imidazole antifungal,CHEMBL2105689,354.3,5.06,False,False,0.8335,0.804,0.0296,False,False
+1458,Mirdametinib,MEK inhibitor,CHEMBL507361,482.2,2.47,False,False,0.8341,0.8386,-0.0045,False,False
+1459,Bazedoxifene,SERM,CHEMBL46740,470.6,6.33,True,True,0.8347,0.7281,0.1065,False,False
+1460,Danicopan,Complement inhibitor,CHEMBL4250860,580.4,3.74,False,False,0.8352,0.8611,-0.0259,False,False
+1461,Ticagrelor,P2Y12 antagonist,CHEMBL398435,522.6,2.01,False,False,0.8358,0.6979,0.1379,False,False
+1462,Pivmecillinam,Penicillin,CHEMBL1650818,439.6,2.41,False,False,0.8364,0.8566,-0.0202,False,False
+1463,Fexinidazole,Trypanosomiasis/Leishmaniasis Agent,CHEMBL1631694,279.3,2.63,False,False,0.837,0.775,0.062,False,False
+1464,Lorlatinib,ALK inhibitor,CHEMBL3286830,406.4,2.8,False,False,0.8375,0.7294,0.1082,False,False
+1465,Isavuconazole,Triazole antifungal,CHEMBL1183349,717.8,4.58,True,True,0.8381,0.6928,0.1453,False,False
+1467,Chloroprocaine,Ester local anesthetic,CHEMBL1179047,270.8,2.42,True,False,0.8392,0.7042,0.135,False,False
+1468,Adapalene,Retinoid,CHEMBL1265,412.5,6.68,False,False,0.8398,0.9808,-0.1409,False,False
+1469,Cisatracurium,nAChR antagonist (muscular),CHEMBL1201248,929.2,8.07,False,False,0.8404,0.5714,0.269,False,False
+1470,Eflornithine,Ornithine Decarboxylase Inhibitor,CHEMBL830,182.2,-0.23,True,False,0.841,0.7969,0.0441,False,False
+1473,Nirmatrelvir,SARS-CoV-2 3CL protease inhibitor,CHEMBL4802135,499.5,1.1,False,False,0.8427,0.859,-0.0163,False,False
+1474,Vismodegib,Hedgehog pathway inhibitor,CHEMBL473417,421.3,4.71,False,False,0.8432,0.8989,-0.0556,False,False
+1476,Leniolisib,PI3K inhibitor,CHEMBL3643413,450.5,2.88,False,False,0.8444,0.7105,0.1339,False,False
+1477,Bilastine,Histamine H1 antagonist,CHEMBL1742423,463.6,4.86,True,True,0.845,0.6348,0.2102,False,False
+1479,Arformoterol,Long acting beta-2 agonist,CHEMBL1363,344.4,2.22,True,False,0.8461,0.6277,0.2184,False,False
+1480,Fexofenadine,Histamine H1 antagonist,CHEMBL914,501.7,5.51,True,True,0.8467,0.6079,0.2387,False,False
+1481,Sodium phenylacetate,Hyperammonemia Agent,CHEMBL1200358,135.1,-0.02,False,False,0.8473,0.4544,0.3929,False,False
+1482,Ritlecitinib,JAK inhibitor,CHEMBL4085457,285.4,1.94,False,False,0.8478,0.63,0.2178,False,False
+1485,Sotagliflozin,SGLT2 inhibitor,CHEMBL3039507,424.9,3.17,False,False,0.8495,0.7101,0.1394,False,False
+1486,Meclizine,H1 Antihistamine antiemetic,CHEMBL1623,391.0,5.56,True,True,0.8501,0.5793,0.2708,False,False
+1487,Revefenacin,Inhaled antimuscarinic (LAMA),CHEMBL3833319,597.8,4.84,True,True,0.8507,0.8252,0.0255,False,False
+1488,Lofexidine,Centrally acting alpha-2 adrenergic agonists,CHEMBL17860,259.1,2.76,False,False,0.8513,0.7551,0.0961,False,False
+1489,Belinostat,HDAC inhibitor,CHEMBL408513,318.4,2.01,False,False,0.8518,0.7588,0.0931,False,False
+1491,Epinastine,Histamine H1 antagonist,CHEMBL1106,249.3,2.47,False,False,0.853,0.8067,0.0463,False,False
+1492,Sevoflurane,Inhaled general anesthetic,CHEMBL1200694,200.1,2.42,False,False,0.8535,0.4179,0.4357,False,False
+1493,Caspofungin,Echinocandin antifungal,CHEMBL1630575,1093.3,-3.31,True,False,0.8541,0.6808,0.1733,False,False
+1494,Macimorelin,Ghrelin receptor agonist,CHEMBL278623,474.6,1.84,True,False,0.8547,0.6948,0.1599,False,False
+1495,Aprepitant,Neurokinin 1 (NK1) receptor antagonists,CHEMBL1471,534.4,4.95,True,True,0.8553,0.4744,0.3809,False,False
+1496,Sunvozertinib,EGFR exon 20 inhibitor,CHEMBL5314564,584.1,5.26,True,True,0.8558,0.7702,0.0857,False,False
+1497,Ombitasvir,HCV NS3/4A protease inhibitor,CHEMBL3127326,894.1,7.69,False,False,0.8564,0.8695,-0.0131,False,False
+1499,Pirtobrutinib,BTK inhibitor,CHEMBL4650485,479.4,3.43,False,False,0.8576,0.7731,0.0845,False,False
+1500,Lafutidine,Histamine H2 antagonist,CHEMBL1742461,431.6,2.66,True,False,0.8581,0.7643,0.0938,False,False
+1502,Saquinavir,HIV Protease Inhibitor,CHEMBL114,670.9,3.09,True,True,0.8593,0.7415,0.1178,False,False
+1503,Tenapanor,Sodium/Hydrogen Exchanger 3 (NHE3) Inhibitor (first in class) | Laxative class?,CHEMBL3304485,1145.1,6.16,True,False,0.8598,0.8801,-0.0202,False,False
+1504,Clenbuterol,Long acting beta-2 agonist,CHEMBL49080,277.2,3.0,True,False,0.8604,0.6263,0.2341,False,False
+1505,Micafungin,Echinocandin antifungal,CHEMBL457547,1270.3,-3.9,False,False,0.861,0.9067,-0.0457,False,False
+1506,Bepotastine,Histamine H1 antagonist,CHEMBL1201758,388.9,4.17,True,True,0.8616,0.7539,0.1076,False,False
+1507,Apremilast,PDE-4 inhibitor,CHEMBL514800,460.5,2.43,False,False,0.8621,0.6789,0.1832,False,False
+1508,Dasabuvir,NS5B RNA polymerase inhibitor,CHEMBL3137312,493.6,4.02,False,False,0.8627,0.9022,-0.0395,False,False
+1509,Venetoclax,BCL-2 inhibitor,CHEMBL3137309,868.5,8.66,True,True,0.8633,0.824,0.0393,False,False
+1510,Difamilast,PDE-4 inhibitor,CHEMBL3989968,446.5,5.06,False,False,0.8638,0.5563,0.3075,False,False
+1511,Duvelisib,PI3K inhibitor,CHEMBL3039502,416.9,4.48,False,False,0.8644,0.7755,0.0889,False,False
+1512,Omaveloxolone,NRF2 pathway activator,CHEMBL4303525,554.7,6.73,False,False,0.865,0.521,0.344,False,False
+1513,Panobinostat,HDAC inhibitor,CHEMBL483254,349.4,3.33,True,True,0.8656,0.9454,-0.0799,False,False
+1515,Eliglustat,Glucosylceramide Synthase Inhibitor,CHEMBL2110588,404.6,3.43,True,True,0.8667,0.8046,0.0621,False,False
+1518,Bosutinib,BCR-ABL inhibitor,CHEMBL288441,530.5,5.19,True,True,0.8684,0.7403,0.1281,False,False
+1519,Bictegravir,HIV Integrase Inhibitor,CHEMBL3989866,449.4,1.63,False,False,0.869,0.8035,0.0655,False,False
+1520,Capmatinib,MET inhibitor,CHEMBL3188267,412.4,3.43,False,False,0.8696,0.8177,0.0518,False,False
+1521,Trametinib,MEK inhibitor,CHEMBL2103875,615.4,3.94,False,False,0.8701,0.8472,0.0229,False,False
+1522,Nitrofurantoin,Nitrofuran antibiotic,CHEMBL572,238.2,0.07,False,False,0.8707,0.5835,0.2872,False,False
+1523,Exenatide,GLP-1 receptor agonist,CHEMBL414357,4186.6,-20.6,True,False,0.8713,0.5099,0.3614,False,False
+1524,Lifitegrast,LFA-1 antagonist,CHEMBL2048028,615.5,4.77,False,False,0.8719,0.9101,-0.0382,False,False
+1525,Acenocoumarol,Vitamin K antagonist,CHEMBL397420,353.3,3.52,False,False,0.8724,0.4878,0.3847,False,False
+1526,Abrocitinib,JAK inhibitor,CHEMBL3655081,323.4,1.25,False,False,0.873,0.7833,0.0897,False,False
+1527,Acoramidis,Transthyretin (TTR) Stabilizer,CHEMBL3940890,292.3,2.88,False,False,0.8736,0.7993,0.0743,False,False
+1530,Ospemifene,SERM,CHEMBL2105395,378.9,5.65,False,False,0.8753,0.8486,0.0267,False,False
+1533,Tigecycline,Glycylcycline antibiotic,CHEMBL376140,585.7,0.51,True,False,0.877,0.7608,0.1162,False,False
+1538,Cetrorelix,GnRH antagonist,CHEMBL1200490,1431.1,-0.51,False,False,0.8799,0.8065,0.0734,False,False
+1539,Dalbavancin,Glycopeptide antibiotic,CHEMBL3301669,1816.7,4.17,True,False,0.8804,0.9545,-0.0741,False,False
+1540,Bromfenac,NSAID,CHEMBL1077,334.2,2.89,False,False,0.881,0.6763,0.2047,False,False
+1541,Baloxavir,Cap-dependent endonuclease inhibitor,CHEMBL4297215,483.5,2.98,False,False,0.8816,0.7111,0.1704,False,False
+1543,Angiotensin ii,Angiotensin II,CHEMBL408403,1046.2,-1.11,True,False,0.8827,0.4317,0.451,False,False
+1546,Alogliptin,DPP-4 inhibitor,CHEMBL376359,339.4,0.39,True,False,0.8844,0.3874,0.497,False,False
+1547,Vonoprazan,Potassium-Competitive Acid Blocker,CHEMBL2079130,345.4,2.65,True,False,0.885,0.805,0.08,False,False
+1549,Raltegravir,HIV Integrase Inhibitor,CHEMBL254316,444.4,0.91,False,False,0.8862,0.8485,0.0376,False,False
+1553,Naldemedine,Peripherally acting mu-opioid receptor antagonists (PAMORAs),CHEMBL2105755,570.6,3.48,True,True,0.8884,0.8539,0.0345,False,False
+1556,Elacestrant,SERD,CHEMBL4297509,458.6,5.85,True,True,0.8902,0.5655,0.3247,False,False
+1558,Alfentanil,Opioid,CHEMBL634,416.5,1.38,True,False,0.8913,0.4144,0.4769,False,False
+1559,Ibrexafungerp,Triterpenoid antifungal,CHEMBL4297513,730.1,8.62,True,True,0.8919,0.6025,0.2893,False,False
+1560,Asciminib,BCR-ABL inhibitor,CHEMBL4208229,449.8,3.46,False,False,0.8924,0.7202,0.1722,False,False
+1561,Deuruxolitinib,JAK inhibitor,CHEMBL1789941,306.4,3.47,False,False,0.893,0.5612,0.3318,False,False
+1562,Cefepime,Cephalosporin,CHEMBL186,480.6,-1.28,False,False,0.8936,0.7151,0.1785,False,False
+1564,Elagolix,GnRH antagonist,CHEMBL1208155,631.6,5.54,True,True,0.8947,0.7311,0.1637,False,False
+1565,Baricitinib,JAK inhibitor,CHEMBL2105759,371.4,1.1,False,False,0.8953,0.9041,-0.0088,False,False
+1566,Secnidazole,Nitroimidazole antibiotic,CHEMBL498847,185.2,0.48,False,False,0.8959,0.5972,0.2987,False,False
+1569,Hydroquinone,Tyrosinase inhibitor,CHEMBL537,110.1,1.1,False,False,0.8976,0.7596,0.138,False,False
+1570,Icatibant,Bradykinin receptor antagonist,CHEMBL2028850,1304.5,-4.39,True,False,0.8982,0.7015,0.1967,False,False
+1572,Adefovir,Viral DNA synthesis inhibitor,CHEMBL484,273.2,-0.44,False,False,0.8993,0.8301,0.0692,False,False
+1573,Nafcillin,Penicillin,CHEMBL1443,414.5,2.48,False,False,0.8999,0.4541,0.4458,False,False
+1574,Iptacopan,Complement inhibitor,CHEMBL4594448,422.5,4.93,True,True,0.9005,0.7186,0.1819,False,False
+1575,Naphazoline,Alpha-adrenergic agonist,CHEMBL761,210.3,2.38,False,False,0.901,0.8764,0.0246,False,False
+1576,Oritavancin,Glycopeptide antibiotic,CHEMBL1688530,1793.1,4.5,True,False,0.9016,0.7462,0.1554,False,False
+1578,Paritaprevir,HCV NS3/4A protease inhibitor,CHEMBL3391662,765.9,3.64,False,False,0.9027,0.9533,-0.0505,False,False
+1579,Methoxyflurane,Inhaled general anesthetic,CHEMBL1341,165.0,2.03,False,False,0.9033,0.7015,0.2018,False,False
+1581,Acalabrutinib,BTK inhibitor,CHEMBL3707348,465.5,3.31,False,False,0.9045,0.5364,0.3681,False,False
+1582,Rezafungin,Echinocandin antifungal,CHEMBL3989945,1226.4,-0.2,False,False,0.905,0.7508,0.1542,False,False
+1585,Mifamurtide,"NOD2, TLR-4 ligand",CHEMBL2111100,1237.5,5.76,False,False,0.9068,0.8017,0.105,False,False
+1586,Binimetinib,MEK inhibitor,CHEMBL3187723,441.2,3.01,False,False,0.9073,0.9009,0.0064,False,False
+1587,Ledipasvir,HCV NS3/4A protease inhibitor,CHEMBL2374220,889.0,8.61,False,False,0.9079,0.6559,0.252,False,False
+1590,Ivacaftor,CFTR potentiator,CHEMBL2010601,392.5,5.08,False,False,0.9096,0.8664,0.0432,False,False
+1593,Crisaborole,PDE-4 inhibitor,CHEMBL484785,251.0,1.57,False,False,0.9113,0.6654,0.246,False,False
+1594,Imidapril,ACE inhibitor,CHEMBL317094,405.5,0.88,True,False,0.9119,0.8872,0.0247,False,False
+1595,Vibegron,Beta-3 agonist,CHEMBL2107826,444.5,2.77,True,False,0.9125,0.512,0.4005,False,False
+1596,Sorbitol,Osmotic laxative,CHEMBL1682,182.2,-3.59,False,False,0.913,0.6928,0.2202,False,False
+1599,Dexlansoprazole,Proton pump inhibitor (PPI),CHEMBL1201863,369.4,3.52,False,False,0.9148,0.6748,0.2399,False,False
+1600,Encorafenib,BRAF V600 inhibitor,CHEMBL3301612,540.0,3.91,False,False,0.9153,0.7929,0.1224,False,False
+1601,Crizotinib,Multitarget ALK inhibitor,CHEMBL601719,450.3,5.04,True,True,0.9159,0.6216,0.2943,False,False
+1602,Indacaterol,Long acting beta-2 agonist,CHEMBL1095777,392.5,3.15,True,True,0.9165,0.7806,0.1359,False,False
+1603,Vemurafenib,BRAF V600 inhibitor,CHEMBL1229517,489.9,5.54,False,False,0.917,0.9528,-0.0357,False,False
+1605,Arimoclomol,HSP70 inducer,CHEMBL2107726,313.8,1.08,True,False,0.9182,0.8094,0.1088,False,False
+1606,Zanamivir,Viral neuraminidase inhibitor,CHEMBL222813,332.3,-3.58,False,False,0.9188,0.6667,0.2521,False,False
+1607,Ozenoxacin,Quinolone antibiotic,CHEMBL3990047,363.4,3.76,False,False,0.9193,0.845,0.0743,False,False
+1609,Selexipag,Prostacyclin receptor agonist,CHEMBL238804,496.6,3.9,False,False,0.9205,0.7887,0.1318,False,False
+1612,Mizolastine,Histamine H1 antagonist,CHEMBL94454,432.5,3.41,False,False,0.9222,0.6854,0.2368,False,False
+1613,Pemigatinib,FGFR inhibitor,CHEMBL4297522,487.5,3.66,True,True,0.9228,0.8955,0.0273,False,False
+1614,Bempedoic acid,ACL inhibitor,CHEMBL3545313,344.5,4.47,False,False,0.9233,0.6755,0.2478,False,False
+1615,Taletrectinib,Selective ROS1/NTRK inhibitor,CHEMBL4650989,405.5,4.43,True,True,0.9239,0.9831,-0.0592,False,False
+1617,Atogepant,CGRP Receptor Antagonist,CHEMBL3991065,603.5,3.95,False,False,0.9251,0.8599,0.0652,False,False
+1619,Sonidegib,Hedgehog pathway inhibitor,CHEMBL2105737,485.5,5.82,False,False,0.9262,0.7941,0.1321,False,False
+1621,Melarsoprol,Trypanosomiasis/Leishmaniasis Agent,CHEMBL166,398.3,0.32,False,False,0.9273,0.8005,0.1269,False,False
+1623,Rifamycin,Rifamycin,CHEMBL437765,697.8,4.75,False,False,0.9285,0.9483,-0.0198,False,False
+1624,Thonzylamine,Histamine H1 antagonist,CHEMBL1623738,286.4,2.05,True,False,0.9291,0.582,0.3471,False,False
+1625,Linaclotide,Guanylate Cyclase-C (GC-C) Agonist,CHEMBL3301675,1526.8,-5.94,True,False,0.9296,0.8937,0.036,False,False
+1628,Omidenepag isopropyl,Prostaglandin analog,CHEMBL4297666,520.6,3.42,False,False,0.9314,0.7895,0.1419,False,False
+1630,Tovorafenib,Pan-RAF inhibitor,CHEMBL3348923,506.3,3.98,False,False,0.9325,0.7167,0.2158,False,False
+1631,Methyl aminolevulinate,PDT photosensitizer,CHEMBL1096562,145.2,-0.53,True,False,0.9331,0.9397,-0.0066,False,False
+1632,Delafloxacin,Fluoroquinolone antibiotic,CHEMBL2105637,440.8,1.92,False,False,0.9336,0.9347,-0.001,False,False
+1636,Sacubitril,Neprilysin inhibitor,CHEMBL3137301,411.5,3.84,False,False,0.9359,0.768,0.1679,False,False
+1637,Mupirocin,Topical antibiotic,CHEMBL719,500.6,2.59,False,False,0.9365,0.969,-0.0325,False,False
+1641,Glasdegib,Hedgehog pathway inhibitor,CHEMBL2043437,374.4,3.39,True,True,0.9388,0.9149,0.0239,False,False
+1642,Elbasvir,HCV NS3/4A protease inhibitor,CHEMBL3039514,882.0,8.12,False,False,0.9394,0.9252,0.0142,False,False
+1644,Avibactam,Beta-lactamase inhibitor,CHEMBL1689063,265.2,-1.53,False,False,0.9405,0.9786,-0.0381,False,False
+1646,Cangrelor,P2Y12 antagonist,CHEMBL334966,776.4,2.85,False,False,0.9416,0.8082,0.1335,False,False
+1647,Raltitrexed,Folate antimetabolite,CHEMBL225071,458.5,1.98,False,False,0.9422,0.8115,0.1307,False,False
+1648,Talazoparib,PARP inhibitor,CHEMBL3137320,380.4,2.63,False,False,0.9428,0.8039,0.1389,False,False
+1649,Darunavir,HIV Protease Inhibitor,CHEMBL1323,547.7,2.38,False,False,0.9434,0.8423,0.101,False,False
+1650,Desogestrel,Progestin analog,CHEMBL1533,310.5,4.87,False,False,0.9439,0.8507,0.0932,False,False
+1651,Letermovir,CMV terminase complex inhibitor,CHEMBL1241951,572.6,5.71,False,False,0.9445,0.7974,0.1471,False,False
+1652,Alcaftadine,Histamine H1 antagonist,CHEMBL1201747,307.4,2.78,True,False,0.9451,0.7335,0.2116,False,False
+1653,Glecaprevir,HCV NS3/4A protease inhibitor,CHEMBL3545363,838.9,3.86,False,False,0.9457,0.817,0.1286,False,False
+1655,Lenacapavir,HIV entry inhibitor,CHEMBL4594438,968.3,7.66,False,False,0.9468,0.8497,0.0971,False,False
+1656,Anthralin,Keratolytic,CHEMBL46469,226.2,2.23,False,False,0.9474,0.8253,0.1221,False,False
+1657,Ketotifen,Histamine H1 antagonist,CHEMBL534,309.4,4.01,True,True,0.9479,0.6899,0.258,False,False
+1658,Avapritinib,KIT / PDGFRA inhibitor,CHEMBL4204794,498.6,2.61,True,False,0.9485,0.9025,0.046,False,False
+1659,Nepafenac,NSAID,CHEMBL1021,254.3,1.53,False,False,0.9491,0.943,0.0061,False,False
+1660,Efinaconazole,Triazole antifungal,CHEMBL2103877,348.4,2.48,True,False,0.9497,0.9336,0.016,False,False
+1661,Benzonatate,Peripherally acting antitussive,CHEMBL1374379,603.8,2.83,False,False,0.9502,0.6026,0.3476,False,False
+1664,Netupitant,Neurokinin 1 (NK1) receptor antagonists,CHEMBL206253,578.6,6.79,True,True,0.9519,0.8234,0.1286,False,False
+1666,Glimepiride,Sulfonylurea,CHEMBL1481,490.6,3.07,False,False,0.9531,0.4551,0.498,False,False
+1667,Emtricitabine,Nucleoside reverse transcriptase inhibitor,CHEMBL885,247.3,-0.46,False,False,0.9537,0.9285,0.0252,False,False
+1668,Berotralstat,Kallikrein inhibitor,CHEMBL5189739,562.6,5.7,True,True,0.9542,0.7176,0.2366,False,False
+1669,Naftifine,Allylamine antifungal,CHEMBL626,287.4,4.99,True,True,0.9548,0.8249,0.1299,False,False
+1670,Relugolix,GnRH antagonist,CHEMBL1800159,623.6,3.75,True,True,0.9554,0.7686,0.1867,False,False
+1672,Trandolapril,ACE inhibitor,CHEMBL1519,430.5,2.77,True,False,0.9565,0.8269,0.1296,False,False
+1673,Cantharidin,Vesicant,CHEMBL48449,196.2,0.64,False,False,0.9571,0.7105,0.2466,False,False
+1675,Amorolfine,Topical antifungal,CHEMBL489411,317.5,4.66,True,True,0.9582,0.946,0.0122,False,False
+1677,Macitentan,Endothelin receptor antagonist,CHEMBL2103873,588.3,3.57,False,False,0.9594,0.633,0.3264,False,False
+1678,Sulfanilamide,Sulfonamide antibiotic,CHEMBL21,172.2,-0.08,False,False,0.96,0.8512,0.1088,False,False
+1679,Plazomicin,Aminoglycoside antibiotic,CHEMBL1650559,592.7,-5.36,True,False,0.9605,0.8305,0.13,False,False
+1681,Erdosteine,Mucolytic agent,CHEMBL1697744,249.3,-0.05,False,False,0.9617,0.6922,0.2695,False,False
+1683,Quinapril,ACE inhibitor,CHEMBL1592,438.5,2.57,True,False,0.9628,0.7176,0.2452,False,False
+1685,Empagliflozin,SGLT2 inhibitor,CHEMBL2107830,450.9,1.61,False,False,0.964,0.3516,0.6123,False,False
+1687,Pexidartinib,CSF1R inhibitor,CHEMBL3813873,417.8,5.23,False,False,0.9651,0.9152,0.0499,False,False
+1688,Butoconazole,Imidazole antifungal,CHEMBL1295,411.8,6.64,False,False,0.9657,0.9612,0.0045,False,False
+1691,Molnupiravir,RNA Polymerase / Chain Terminator,CHEMBL4650320,329.3,-1.72,False,False,0.9674,0.9419,0.0255,False,False
+1696,Benzydamine,NSAID,CHEMBL12610,309.4,3.42,True,True,0.9703,0.762,0.2082,False,False
+1698,Delamanid,Nitroimidazole antitubercular,CHEMBL218650,534.5,4.97,False,False,0.9714,0.7471,0.2243,False,False
+1699,Etravirine,Non-nucleoside reverse transcriptase inhibitor,CHEMBL308954,435.3,4.72,False,False,0.972,0.886,0.0859,False,False
+1701,Zavegepant,CGRP Receptor Antagonist,CHEMBL2397415,638.8,3.45,True,True,0.9731,0.9358,0.0373,False,False
+1703,Docosanol,HSV fusion inhibitor,CHEMBL1200453,326.6,7.8,False,False,0.9743,0.9578,0.0164,False,False
+1705,Foscarnet,Viral DNA synthesis inhibitor,CHEMBL666,126.0,-0.16,False,False,0.9754,0.8682,0.1072,False,False
+1706,Cefiderocol,Cephalosporin,CHEMBL3989974,752.2,-0.18,False,False,0.976,0.9474,0.0286,False,False
+1707,Afatinib,EGFR inhibitor,CHEMBL1173655,485.9,4.39,True,True,0.9765,0.943,0.0336,False,False
+1710,Quinupristin,Streptogramin antibiotic,CHEMBL1200649,1022.2,2.32,True,False,0.9783,0.9782,0.0001,False,False
+1711,Flucloxacillin,Penicillin,CHEMBL222645,453.9,2.69,False,False,0.9788,0.9769,0.002,False,False
+1712,Cefotetan,Cephalosporin,CHEMBL474579,575.6,-1.4,False,False,0.9794,0.82,0.1594,False,False
+1714,Dequalinium,Other antibiotic,CHEMBL333826,456.7,6.17,False,False,0.9805,0.9328,0.0478,False,False
+1716,Ethanolamine oleate,Sclerosant,CHEMBL3989529,282.5,6.11,False,False,0.9817,0.8675,0.1142,False,False
+1717,Ceftobiprole,Cephalosporin,CHEMBL520642,534.6,-1.44,True,False,0.9823,0.8173,0.1649,False,False
+1718,Alvimopan,Peripherally acting mu-opioid receptor antagonists (PAMORAs),CHEMBL270190,424.5,3.05,True,True,0.9828,0.8049,0.1779,False,False
+1721,Sebetralstat,Kallikrein inhibitor,CHEMBL5095248,491.5,2.76,False,False,0.9846,0.8264,0.1582,False,False
+1722,Inavolisib,PI3K inhibitor,CHEMBL4650215,407.4,1.82,False,False,0.9851,0.9075,0.0777,False,False
+1723,Dalfopristin,Streptogramin antibiotic,CHEMBL1200937,690.9,2.27,True,False,0.9857,0.9397,0.046,False,False
+1725,Pibrentasvir,HCV NS3/4A protease inhibitor,CHEMBL3545123,1113.2,9.45,False,False,0.9868,0.9323,0.0546,False,False
+1727,Peramivir,Viral neuraminidase inhibitor,CHEMBL139367,328.4,-0.14,False,False,0.988,0.9173,0.0707,False,False
+1729,Doravirine,Non-nucleoside reverse transcriptase inhibitor,CHEMBL2364608,425.8,2.65,False,False,0.9891,0.9332,0.0559,False,False
+1730,Difluprednate,Glucocorticoid,CHEMBL1201749,508.6,3.52,False,False,0.9897,0.9285,0.0612,False,False
+1732,Durlobactam,Beta-lactamase inhibitor,CHEMBL4298137,277.3,-1.36,False,False,0.9908,0.9721,0.0187,False,False
+1733,Cilazapril,ACE inhibitor,CHEMBL515606,417.5,1.6,True,False,0.9914,0.5794,0.412,False,False
+1734,Azilsartan,Angiotensin-II receptor blocker,CHEMBL57242,456.5,4.19,False,False,0.992,0.877,0.115,False,False
+1736,Temocillin,Penicillin,CHEMBL1276310,414.5,0.52,False,False,0.9931,0.9308,0.0624,False,False
+1738,Upadacitinib,JAK inhibitor,CHEMBL3622821,380.4,2.91,False,False,0.9943,0.8588,0.1355,False,False
+1739,Sulopenem etzadroxil,Carbapenem,CHEMBL4594246,477.6,1.8,False,False,0.9949,0.9361,0.0587,False,False
+1740,Terconazole,Topical antifungal,CHEMBL1714574,532.5,4.46,True,True,0.9954,0.8658,0.1296,False,False
+1742,Tavaborole,Topical antifungal,CHEMBL443052,151.9,0.04,False,False,0.9966,0.9698,0.0268,False,False
+1743,Amsacrine,Topoisomerase II inhibitor,CHEMBL43,393.5,4.51,False,False,0.9971,0.8573,0.1399,False,False
+1744,Elvitegravir,HIV Integrase Inhibitor,CHEMBL204656,447.9,4.28,False,False,0.9977,0.878,0.1197,False,False
+1745,Enoximone,PDE-3 inhibitor,CHEMBL249856,248.3,1.96,False,False,0.9983,0.8497,0.1486,False,False
+1747,Besifloxacin,Fluoroquinolone antibiotic,CHEMBL1201760,393.8,3.14,True,True,0.9994,0.9658,0.0336,False,False
+1748,Ingenol mebutate,Topical cytotoxic,CHEMBL1863513,430.5,2.33,False,False,1.0,0.9451,0.0549,False,False

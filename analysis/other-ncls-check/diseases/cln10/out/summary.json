@@ -1,0 +1,133 @@
+{
+  "disease": "cln10",
+  "extract": "EVERYCURE_2026-11-09_matrix-scores_CLN10_MONDO-0012414.csv",
+  "n_scored": 1748,
+  "n_scored_with_human_gene": 1172,
+  "expected_median_if_random": 874.5,
+  "n_pathway_genes": 28,
+  "n_drug_informed_rows": 0,
+  "n_evidence_rows": 0,
+  "n_evidence_drugs": 0,
+  "everycure_labeled_drugs": [],
+  "views": {
+    "tested_drugs": {
+      "n": 0
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 0
+    },
+    "tested_drugs_patient_level": {
+      "n": 0
+    },
+    "view_a_all": {
+      "n": 7,
+      "median_rank": 778,
+      "best_rank": 165,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 2
+    },
+    "view_b_no_drug_informed": {
+      "n": 7,
+      "median_rank": 778,
+      "best_rank": 165,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 2
+    },
+    "view_c_disease_evidence": {
+      "n": 4,
+      "median_rank": 943.5,
+      "best_rank": 165,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 2
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 7,
+      "median_rank": 778,
+      "best_rank": 165,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 2
+    }
+  },
+  "own_gene_drugs": [
+    "Lithium carbonate (165)"
+  ],
+  "positive_control_drug_informed_genes": {},
+  "pathway_genes_with_no_scored_drug": [
+    "ABCA1",
+    "APOE",
+    "BAX",
+    "CASP3",
+    "CASP9",
+    "CLN5",
+    "CLN6",
+    "CTSB",
+    "CTSD",
+    "CTSL",
+    "GAD1",
+    "GNPTAB",
+    "GRN",
+    "IGF2R",
+    "LRP1",
+    "MAPK14",
+    "MAPT",
+    "MFSD8",
+    "NOS2",
+    "PLP1",
+    "PSAP",
+    "SLC7A2",
+    "SNCA",
+    "TFEB",
+    "TPP1"
+  ],
+  "only_via_drug_informed": 0,
+  "top_tested": [],
+  "top_view_b_untested": [
+    "Lithium carbonate (165; GSK3B)",
+    "Everolimus (202; MTOR)",
+    "Sirolimus (737; MTOR)",
+    "Lecanemab (778; APP)",
+    "Temsirolimus (811; MTOR)",
+    "Aducanumab (1109; APP)",
+    "Donanemab (1265; APP)"
+  ],
+  "evidence_names_not_in_scores": [],
+  "tests": {
+    "tested_drugs": {
+      "n": 0
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 0
+    },
+    "tested_drugs_patient_level": {
+      "n": 0
+    },
+    "view_a_all": {
+      "n": 7,
+      "median": 778,
+      "p_better_or_equal": 0.3782,
+      "p_worse_or_equal": 0.623
+    },
+    "view_b_no_drug_informed": {
+      "n": 7,
+      "median": 778,
+      "p_better_or_equal": 0.3794,
+      "p_worse_or_equal": 0.6216
+    },
+    "view_c_disease_evidence": {
+      "n": 4,
+      "median": 943.5,
+      "p_better_or_equal": 0.58165,
+      "p_worse_or_equal": 0.41905
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 7,
+      "median": 778,
+      "p_better_or_equal": 0.3811,
+      "p_worse_or_equal": 0.61975
+    }
+  }
+}

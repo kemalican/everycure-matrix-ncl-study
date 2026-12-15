@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this analysis or its data, please cite it as below."
+title: "MATRIX and the Batten diseases: an independent assessment of Every Cure's drug-repurposing model for the 13 neuronal ceroid lipofuscinoses"
+type: dataset
+authors:
+  - family-names: Cansizlar
+    given-names: Oral
+date-released: 2026-12-14
+version: "0.1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/kemalican/everycure-matrix-ncl-study"
+keywords:
+  - neuronal ceroid lipofuscinosis
+  - Batten disease
+  - CLN3
+  - drug repurposing
+  - knowledge graph
+  - Every Cure
+  - MATRIX
+abstract: "An independent analysis of Every Cure's open drug-repurposing data (MATRIX scores of 9 Nov 2026, knowledge graph v0.15.0) for the 13 gene-defined neuronal ceroid lipofuscinoses, with the evidence tables, gene lists and curated CLN3 links built for it. The work was done with AI tools (Claude Code by Anthropic; Gemini by Google) under the author's direction; the report's section 2.8 says which tool did what. Research use only; not medical advice."

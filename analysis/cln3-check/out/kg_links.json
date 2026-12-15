@@ -1,0 +1,384 @@
+{
+ "disease": "CLN3",
+ "mondo": "MONDO:0008767",
+ "raw_file": "datasets/everycure/EVERYCURE_2026-11-09_kg-edges_CLN3_MONDO-0008767.json",
+ "n_edges": 753,
+ "share_phenotype_edges": 0.422,
+ "share_gene_edges": 0.153,
+ "share_drug_edges": 0.065,
+ "n_unique_phenotypes": 163,
+ "n_linked_genes": 38,
+ "n_linked_drugs_chemicals": 41,
+ "by_category": {
+  "biolink:PhenotypicFeature": 316,
+  "biolink:Disease": 137,
+  "biolink:Protein": 106,
+  "biolink:Procedure": 32,
+  "biolink:Drug": 30,
+  "biolink:BiologicalProcess": 18,
+  "biolink:Cohort": 16,
+  "biolink:NamedThing": 14,
+  "biolink:ChemicalEntity": 12,
+  "biolink:OrganismTaxon": 9,
+  "biolink:SmallMolecule": 7,
+  "biolink:Activity": 7,
+  "biolink:MolecularActivity": 7,
+  "biolink:PopulationOfIndividualOrganisms": 6,
+  "biolink:GrossAnatomicalStructure": 5,
+  "biolink:GenomicEntity": 4,
+  "biolink:PhysiologicalProcess": 4,
+  "biolink:NucleicAcidEntity": 3,
+  "biolink:AnatomicalEntity": 3,
+  "biolink:Gene": 3,
+  "biolink:Phenomenon": 2,
+  "biolink:Polypeptide": 2,
+  "biolink:Device": 2,
+  "biolink:BiologicalEntity": 2,
+  "biolink:CellularComponent": 2,
+  "biolink:Behavior": 2,
+  "biolink:Publication": 1,
+  "biolink:Human": 1
+ },
+ "by_source": {
+  "primekg": 339,
+  "semmeddb": 291,
+  "omim": 68,
+  "disgenet": 14,
+  "text-mining-provider-targeted": 11,
+  "umls-metathesaurus": 9,
+  "efo": 7,
+  "ordo": 3,
+  "diseases": 2,
+  "disease-ontology": 2,
+  "ncit": 2,
+  "uniprot": 2,
+  "mondo": 1,
+  "chv-umls": 1,
+  "mesh": 1
+ },
+ "linked_genes": {
+  "ACD protein, human": [
+   "semmeddb:causes"
+  ],
+  "APOE": [
+   "semmeddb:associated_with"
+  ],
+  "ARSG protein, human": [
+   "primekg:associated_with"
+  ],
+  "ATP13A2": [
+   "disgenet:gene_associated_with_condition",
+   "disgenet:genetically_associated_with",
+   "primekg:associated_with"
+  ],
+  "CDKN1A protein, human": [
+   "semmeddb:causes"
+  ],
+  "CLCN3": [
+   "disgenet:gene_associated_with_condition"
+  ],
+  "CLCN6 protein, human": [
+   "disgenet:gene_associated_with_condition"
+  ],
+  "CLN3": [
+   "disgenet:gene_associated_with_condition",
+   "mondo:related_to",
+   "ncit:affects",
+   "omim:close_match",
+   "primekg:associated_with",
+   "semmeddb:associated_with",
+   "semmeddb:predisposes_to_condition",
+   "umls-metathesaurus:related_to",
+   "uniprot:causes",
+   "uniprot:genetically_associated_with"
+  ],
+  "CLN5 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "primekg:associated_with",
+   "semmeddb:associated_with"
+  ],
+  "CLN6 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "disgenet:genetically_associated_with",
+   "primekg:associated_with",
+   "semmeddb:associated_with"
+  ],
+  "CLN8 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "primekg:associated_with"
+  ],
+  "CTSD": [
+   "disgenet:gene_associated_with_condition",
+   "primekg:associated_with"
+  ],
+  "CTSF protein, human": [
+   "primekg:associated_with"
+  ],
+  "DNAJC5": [
+   "primekg:associated_with"
+  ],
+  "FIS1": [
+   "primekg:associated_with"
+  ],
+  "GAD2": [
+   "semmeddb:associated_with"
+  ],
+  "GFAP protein, human": [
+   "primekg:associated_with"
+  ],
+  "GRN protein, human": [
+   "primekg:associated_with"
+  ],
+  "GSK3B protein, human": [
+   "primekg:associated_with"
+  ],
+  "KCNIP3 protein, human": [
+   "semmeddb:associated_with"
+  ],
+  "KCTD7": [
+   "primekg:associated_with"
+  ],
+  "MAPK1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MAPK3 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MFN1": [
+   "primekg:associated_with"
+  ],
+  "MFSD8 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "primekg:associated_with"
+  ],
+  "NFE2L3": [
+   "semmeddb:causes"
+  ],
+  "PARP1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "POLH": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "PPARGC1A protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPIP5K2 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "PPT1 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "primekg:associated_with"
+  ],
+  "RPS6KB1": [
+   "primekg:associated_with"
+  ],
+  "SIRT1": [
+   "primekg:associated_with"
+  ],
+  "SLC12A9 protein, human": [
+   "semmeddb:causes"
+  ],
+  "STX6": [
+   "primekg:associated_with"
+  ],
+  "SYP protein, human": [
+   "primekg:associated_with"
+  ],
+  "TFAM protein, human": [
+   "primekg:associated_with"
+  ],
+  "TPP1 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "disgenet:genetically_associated_with",
+   "primekg:associated_with"
+  ]
+ },
+ "linked_drugs_chemicals": {
+  "Acid phosphatase": [
+   "semmeddb:predisposes_to_condition"
+  ],
+  "Amlodipine": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "Anticonvulsants": [
+   "semmeddb:affects",
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Antiepileptic Agents": [
+   "semmeddb:affects",
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Antipsychotic Agents": [
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Ascorbic acid": [
+   "semmeddb:affects",
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Bezafibrate": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "Carbenoxolone": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "Ceroid": [
+   "semmeddb:associated_with"
+  ],
+  "Doconexent": [
+   "semmeddb:associated_with"
+  ],
+  "Dolichol-20": [
+   "semmeddb:associated_with"
+  ],
+  "Fingolimod": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "Gemfibrozil": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "Hydrogen peroxide": [
+   "semmeddb:associated_with"
+  ],
+  "Lamotrigine": [
+   "semmeddb:treats_or_applied_or_studied_to_treat",
+   "text-mining-provider-targeted:contributes_to"
+  ],
+  "Lipofuscin": [
+   "semmeddb:associated_with"
+  ],
+  "Minocycline": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "N-[2-amino-6-[(4-fluorophenyl)methylamino]-3-pyridinyl]carbamic acid ethyl ester": [
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Peroxidase": [
+   "semmeddb:associated_with"
+  ],
+  "Pharmaceutical Preparations": [
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Phosphodiesterase Inhibitors": [
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Plasmalogens": [
+   "semmeddb:associated_with"
+  ],
+  "Psychotropic Drugs": [
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Selenious acid": [
+   "semmeddb:associated_with"
+  ],
+  "Sodium chloride": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "Tamoxifen": [
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Teriflunomide": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "Trehalose": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "Ubidecarenone": [
+   "semmeddb:associated_with",
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "Valproic acid": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "ceramide": [
+   "semmeddb:affects"
+  ],
+  "covi-ox": [
+   "semmeddb:associated_with",
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "fatty acid": [
+   "semmeddb:associated_with"
+  ],
+  "lipopigment": [
+   "semmeddb:affects",
+   "semmeddb:associated_with"
+  ],
+  "lipopigments": [
+   "semmeddb:associated_with"
+  ],
+  "manganese atom": [
+   "semmeddb:associated_with"
+  ],
+  "mycophenolic acid": [
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "oligosaccharide": [
+   "semmeddb:associated_with"
+  ],
+  "phospholipid": [
+   "semmeddb:associated_with",
+   "semmeddb:causes"
+  ],
+  "pigment": [
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ],
+  "tunicamycin": [
+   "semmeddb:causes"
+  ]
+ },
+ "pathway_genes": 49,
+ "pathway_genes_directly_linked": [
+  "CLCN6",
+  "CLN5",
+  "CLN6",
+  "CLN8",
+  "GAD2",
+  "MFSD8",
+  "PPARGC1A",
+  "PPT1",
+  "TPP1"
+ ],
+ "pathway_genes_not_linked": [
+  "ABL1",
+  "ASAH1",
+  "ATP6V0A1",
+  "CACNA1C",
+  "CACNA1D",
+  "CASP1",
+  "CLCN7",
+  "CSF1R",
+  "DHODH",
+  "GBA1",
+  "GBA2",
+  "HMGCR",
+  "IL1B",
+  "IL6",
+  "IMPDH1",
+  "IMPDH2",
+  "MCOLN1",
+  "MTOR",
+  "NLRP3",
+  "NPC1",
+  "NPC2",
+  "NR3C1",
+  "PDE4A",
+  "PDE4B",
+  "PDE4C",
+  "PDE4D",
+  "PLA2G15",
+  "PLBD2",
+  "PPARA",
+  "ROCK1",
+  "ROCK2",
+  "RXRA",
+  "S1PR1",
+  "TFEB",
+  "TMEM175",
+  "TMEM184B",
+  "TMEM184C",
+  "TNF",
+  "UGCG",
+  "YAP1"
+ ]
+}

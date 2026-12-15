@@ -1,0 +1,333 @@
+{
+  "n_cln3_scored": 1748,
+  "n_with_human_gene": 1172,
+  "expected_median_rank_if_random": 874.5,
+  "pathway_drugs_any": {
+    "n": 111,
+    "median_rank": 747,
+    "best_rank": 3,
+    "in_top_100": 11,
+    "in_top_10pct": 13,
+    "in_bottom_half": 49
+  },
+  "view_a_all": {
+    "n": 111,
+    "median_rank": 747,
+    "best_rank": 3,
+    "in_top_100": 11,
+    "in_top_10pct": 13,
+    "in_bottom_half": 49
+  },
+  "view_b_no_drug_informed": {
+    "n": 25,
+    "median_rank": 927,
+    "best_rank": 99,
+    "in_top_100": 1,
+    "in_top_10pct": 1,
+    "in_bottom_half": 14
+  },
+  "view_c_cln3_evidence": {
+    "n": 30,
+    "median_rank": 923.0,
+    "best_rank": 99,
+    "in_top_100": 1,
+    "in_top_10pct": 2,
+    "in_bottom_half": 16
+  },
+  "positive_control_drug_informed_genes": {
+    "UGCG": [
+      "Eliglustat (1515)",
+      "Miglustat (614)"
+    ],
+    "GBA2": [],
+    "HMGCR": [
+      "Atorvastatin (325)",
+      "Fluvastatin (912)",
+      "Lovastatin (152)",
+      "Pitavastatin (946)",
+      "Pravastatin (892)",
+      "Rosuvastatin (516)",
+      "Simvastatin (355)"
+    ],
+    "PPARA": [
+      "Bezafibrate (519)",
+      "Ciprofibrate (1390)",
+      "Elafibranor (1324)",
+      "Fenofibrate (458)",
+      "Gemfibrozil (676)"
+    ],
+    "CACNA1C": [
+      "Amlodipine (651)",
+      "Cinnarizine (829)",
+      "Clevidipine (1430)",
+      "Diltiazem (630)",
+      "Dronedarone (768)",
+      "Felodipine (594)",
+      "Isradipine (1420)",
+      "Lacidipine (1392)",
+      "Lercanidipine (1107)",
+      "Levamlodipine (475)",
+      "Nicardipine (528)",
+      "Nifedipine (305)",
+      "Nimodipine (315)",
+      "Nisoldipine (611)",
+      "Verapamil (82)"
+    ],
+    "CACNA1D": [
+      "Amlodipine (651)",
+      "Cinnarizine (829)",
+      "Clevidipine (1430)",
+      "Diltiazem (630)",
+      "Dronedarone (768)",
+      "Felodipine (594)",
+      "Isradipine (1420)",
+      "Lacidipine (1392)",
+      "Lercanidipine (1107)",
+      "Levamlodipine (475)",
+      "Nicardipine (528)",
+      "Nifedipine (305)",
+      "Nimodipine (315)",
+      "Nisoldipine (611)",
+      "Verapamil (82)"
+    ],
+    "CSF1R": [
+      "Axatilimab (1634)",
+      "Pazopanib (907)",
+      "Pexidartinib (1687)",
+      "Quizartinib (1012)",
+      "Sunitinib (729)"
+    ],
+    "S1PR1": [
+      "Etrasimod (1189)",
+      "Fingolimod (735)",
+      "Ozanimod (710)",
+      "Ponesimod (954)",
+      "Siponimod (1233)"
+    ],
+    "DHODH": [
+      "Leflunomide (703)",
+      "Teriflunomide (663)"
+    ],
+    "IMPDH1": [
+      "Mycophenolate mofetil (530)",
+      "Ribavirin (32)",
+      "Tioguanine (1417)"
+    ],
+    "IMPDH2": [
+      "Mycophenolate mofetil (530)",
+      "Tioguanine (1417)"
+    ],
+    "PDE4A": [
+      "Aminophylline (557)",
+      "Apremilast (1507)",
+      "Crisaborole (1593)",
+      "Difamilast (1510)",
+      "Dipyridamole (322)",
+      "Ensifentrine (880)",
+      "Flavoxate (626)",
+      "Pentoxifylline (157)",
+      "Roflumilast (984)",
+      "Theophylline (214)"
+    ],
+    "PDE4B": [
+      "Aminophylline (557)",
+      "Apremilast (1507)",
+      "Crisaborole (1593)",
+      "Difamilast (1510)",
+      "Dipyridamole (322)",
+      "Ensifentrine (880)",
+      "Flavoxate (626)",
+      "Pentoxifylline (157)",
+      "Roflumilast (984)",
+      "Theophylline (214)"
+    ],
+    "PDE4C": [
+      "Aminophylline (557)",
+      "Apremilast (1507)",
+      "Crisaborole (1593)",
+      "Difamilast (1510)",
+      "Dipyridamole (322)",
+      "Ensifentrine (880)",
+      "Flavoxate (626)",
+      "Pentoxifylline (157)",
+      "Roflumilast (984)",
+      "Theophylline (214)"
+    ],
+    "PDE4D": [
+      "Aminophylline (557)",
+      "Apremilast (1507)",
+      "Crisaborole (1593)",
+      "Difamilast (1510)",
+      "Dipyridamole (322)",
+      "Ensifentrine (880)",
+      "Flavoxate (626)",
+      "Pentoxifylline (157)",
+      "Roflumilast (984)",
+      "Theophylline (214)"
+    ],
+    "NR3C1": [
+      "Alclometasone (629)",
+      "Amcinonide (747)",
+      "Beclomethasone (1017)",
+      "Betamethasone (71)",
+      "Budesonide (410)",
+      "Ciclesonide (1416)",
+      "Clobetasol (243)",
+      "Cortisone acetate (39)",
+      "Cyproterone (1191)",
+      "Deflazacort (1434)",
+      "Desonide (421)",
+      "Desoximetasone (1091)",
+      "Dexamethasone (15)",
+      "Diflorasone (1110)",
+      "Difluprednate (1730)",
+      "Flunisolide (1085)",
+      "Fluocinolone (864)",
+      "Fluocinonide (1413)",
+      "Fluorometholone (881)",
+      "Flurandrenolide (764)",
+      "Halcinonide (415)",
+      "Halobetasol (996)",
+      "Hydrocortisone (14)",
+      "Loteprednol (270)",
+      "Methylprednisolone (42)",
+      "Mifepristone (531)",
+      "Mometasone (596)",
+      "Prednicarbate (920)",
+      "Prednisolone (53)",
+      "Prednisone (3)",
+      "Triamcinolone (29)",
+      "Vamorolone (294)"
+    ]
+  },
+  "pathway_genes_with_no_cln3_scored_drug": [
+    "ASAH1",
+    "ATP6V0A1",
+    "CASP1",
+    "CLCN6",
+    "CLCN7",
+    "CLN5",
+    "CLN6",
+    "CLN8",
+    "GAD2",
+    "GBA1",
+    "GBA2",
+    "MCOLN1",
+    "MFSD8",
+    "NLRP3",
+    "NPC1",
+    "NPC2",
+    "PLA2G15",
+    "PLBD2",
+    "PPARGC1A",
+    "PPT1",
+    "TFEB",
+    "TMEM175",
+    "TMEM184B",
+    "TMEM184C",
+    "TPP1",
+    "YAP1"
+  ],
+  "by_group": {
+    "DNA-damage and pro-apoptotic signaling (c-Abl and YAP1)": {
+      "n": 7,
+      "median_rank": 1022,
+      "best_rank": 314,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 5
+    },
+    "Hypotheses held as unconfirmed": {
+      "n": 3,
+      "median_rank": 1003,
+      "best_rank": 579,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 2
+    },
+    "Lysosomal ion channels, acidification and calcium": {
+      "n": 15,
+      "median_rank": 630,
+      "best_rank": 82,
+      "in_top_100": 1,
+      "in_top_10pct": 1,
+      "in_bottom_half": 4
+    },
+    "Lysosomal lipid recycling (BMP axis, glycosphingolipid and ceramide, cholesterol)": {
+      "n": 9,
+      "median_rank": 614,
+      "best_rank": 152,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 4
+    },
+    "Neuroinflammation, microglia and immune signaling": {
+      "n": 65,
+      "median_rank": 747,
+      "best_rank": 3,
+      "in_top_100": 9,
+      "in_top_10pct": 10,
+      "in_bottom_half": 30
+    },
+    "TFEB, mTORC1 and lysosome biogenesis; lysosomal enzyme supply": {
+      "n": 12,
+      "median_rank": 685.0,
+      "best_rank": 99,
+      "in_top_100": 1,
+      "in_top_10pct": 1,
+      "in_bottom_half": 4
+    }
+  },
+  "by_confidence": {
+    "CLN3 evidence": {
+      "n": 30,
+      "median_rank": 923.0,
+      "best_rank": 99,
+      "in_top_100": 1,
+      "in_top_10pct": 2,
+      "in_bottom_half": 16
+    },
+    "NCL/lysosomal evidence": {
+      "n": 9,
+      "median_rank": 907,
+      "best_rank": 295,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 5
+    },
+    "hypothesis": {
+      "n": 72,
+      "median_rank": 683.0,
+      "best_rank": 3,
+      "in_top_100": 10,
+      "in_top_10pct": 11,
+      "in_bottom_half": 28
+    }
+  },
+  "cln3_evidence_drugs": {
+    "n": 40,
+    "median_rank": 347.5,
+    "best_rank": 11,
+    "in_top_100": 11,
+    "in_top_10pct": 12,
+    "in_bottom_half": 6
+  },
+  "cln3_evidence_drugs_patient": {
+    "n": 4,
+    "median_rank": 291.5,
+    "best_rank": 29,
+    "in_top_100": 2,
+    "in_top_10pct": 2,
+    "in_bottom_half": 0
+  },
+  "evidence_names_not_in_cln3_scores": [
+    "carbenoxolone",
+    "clomifene",
+    "flupirtine",
+    "fluspirilene",
+    "mestranol",
+    "retigabine",
+    "sodiumseleniteantioxidantcombination",
+    "vitamine"
+  ]
+}

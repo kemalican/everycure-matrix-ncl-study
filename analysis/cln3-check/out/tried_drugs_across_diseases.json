@@ -1,0 +1,35 @@
+{
+  "tried_drugs": 40,
+  "diseases": 44,
+  "cln3": {
+    "disease": "CLN3",
+    "mondo": "MONDO:0008767",
+    "tried_drugs_ranked": 40,
+    "middle_rank": 347.5,
+    "list_length": 1748,
+    "share_of_list": 0.199,
+    "place": 17
+  },
+  "diseases_ranking_them_higher_than_cln3": [
+    "ALZHEIMER",
+    "NPB",
+    "WOLMAN",
+    "LALD",
+    "FABRY",
+    "ASMD",
+    "POMPE",
+    "GAUCHER3",
+    "NCL-group",
+    "MS",
+    "HUNTINGTON",
+    "MPS2",
+    "MPS1",
+    "MLD",
+    "NPC1",
+    "KRABBE"
+  ],
+  "middle_rank_range": [
+    223.0,
+    581.5
+  ]
+}

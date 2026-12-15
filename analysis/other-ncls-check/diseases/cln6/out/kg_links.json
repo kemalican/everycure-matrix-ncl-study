@@ -1,0 +1,208 @@
+{
+ "disease": "CLN6",
+ "mondo": "MONDO:0011144",
+ "raw_file": "datasets/everycure/EVERYCURE_2026-11-09_kg-edges_CLN6_MONDO-0011144.json",
+ "n_edges": 437,
+ "share_phenotype_edges": 0.6,
+ "share_gene_edges": 0.206,
+ "share_drug_edges": 0.027,
+ "n_unique_phenotypes": 129,
+ "n_linked_genes": 31,
+ "n_linked_drugs_chemicals": 10,
+ "by_category": {
+  "biolink:PhenotypicFeature": 262,
+  "biolink:Protein": 77,
+  "biolink:Disease": 59,
+  "biolink:NamedThing": 13,
+  "biolink:GenomicEntity": 13,
+  "biolink:SmallMolecule": 6,
+  "biolink:Drug": 6,
+  "biolink:BiologicalProcess": 1
+ },
+ "by_source": {
+  "primekg": 342,
+  "omim": 44,
+  "ctd": 11,
+  "disgenet": 9,
+  "efo": 7,
+  "ordo": 4,
+  "umls-metathesaurus": 4,
+  "text-mining-provider-targeted": 4,
+  "disease-ontology": 4,
+  "diseases": 3,
+  "monarchinitiative": 2,
+  "uniprot": 1,
+  "mondo": 1,
+  "mesh": 1
+ },
+ "linked_genes": {
+  "ARHGAP19 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "ARSG protein, human": [
+   "primekg:associated_with"
+  ],
+  "ATP13A2": [
+   "primekg:associated_with"
+  ],
+  "CLN3": [
+   "primekg:associated_with"
+  ],
+  "CLN5 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CLN6 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "monarchinitiative:genetically_associated_with",
+   "omim:close_match",
+   "primekg:associated_with",
+   "umls-metathesaurus:related_to",
+   "uniprot:causes"
+  ],
+  "CLN8 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CTSD": [
+   "primekg:associated_with"
+  ],
+  "CTSF protein, human": [
+   "primekg:associated_with"
+  ],
+  "DNAJC5": [
+   "primekg:associated_with"
+  ],
+  "FIS1": [
+   "primekg:associated_with"
+  ],
+  "GFAP protein, human": [
+   "primekg:associated_with"
+  ],
+  "GRN protein, human": [
+   "primekg:associated_with"
+  ],
+  "GSK3B protein, human": [
+   "ctd:genetically_associated_with",
+   "disgenet:gene_associated_with_condition",
+   "primekg:associated_with"
+  ],
+  "KCTD7": [
+   "primekg:associated_with"
+  ],
+  "MAPK1 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "disgenet:genetically_associated_with",
+   "primekg:associated_with"
+  ],
+  "MAPK3 protein, human": [
+   "ctd:genetically_associated_with",
+   "disgenet:gene_associated_with_condition",
+   "primekg:associated_with"
+  ],
+  "MFN1": [
+   "primekg:associated_with"
+  ],
+  "MFSD8 protein, human": [
+   "primekg:associated_with"
+  ],
+  "NCMAP protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "NPTXR": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "PARP1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPARGC1A protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPT1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "RPS6KB1": [
+   "primekg:associated_with"
+  ],
+  "SIRT1": [
+   "primekg:associated_with"
+  ],
+  "SMPD1 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "monarchinitiative:genetically_associated_with"
+  ],
+  "STX6": [
+   "disgenet:gene_associated_with_condition",
+   "disgenet:genetically_associated_with",
+   "primekg:associated_with"
+  ],
+  "SYP protein, human": [
+   "ctd:genetically_associated_with",
+   "disgenet:gene_associated_with_condition",
+   "primekg:associated_with"
+  ],
+  "TFAM protein, human": [
+   "primekg:associated_with"
+  ],
+  "TPP1 protein, human": [
+   "primekg:associated_with"
+  ]
+ },
+ "linked_drugs_chemicals": {
+  "Cobalt": [
+   "ctd:contributes_to"
+  ],
+  "Copper": [
+   "ctd:contributes_to",
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "Lacosamide": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "N-[2-amino-6-[(4-fluorophenyl)methylamino]-3-pyridinyl]carbamic acid ethyl ester": [
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "iron atom": [
+   "ctd:contributes_to"
+  ],
+  "magnesium atom": [
+   "ctd:contributes_to"
+  ],
+  "manganese atom": [
+   "ctd:contributes_to",
+   "text-mining-provider-targeted:treats_or_applied_or_studied_to_treat"
+  ],
+  "potassium atom": [
+   "ctd:contributes_to"
+  ],
+  "sodium atom": [
+   "ctd:contributes_to"
+  ],
+  "zinc atom": [
+   "ctd:contributes_to"
+  ]
+ },
+ "pathway_genes": 20,
+ "pathway_genes_directly_linked": [
+  "CLN5",
+  "CLN6",
+  "CLN8",
+  "CTSD",
+  "GSK3B",
+  "PPT1",
+  "TPP1"
+ ],
+ "pathway_genes_not_linked": [
+  "ATP6V1H",
+  "CRYAB",
+  "CTSL",
+  "DPYSL2",
+  "GALNS",
+  "NPC1",
+  "PLA2G15",
+  "PPARA",
+  "SLC39A7",
+  "SOD2",
+  "STXBP1",
+  "UGCG",
+  "YKT6"
+ ]
+}

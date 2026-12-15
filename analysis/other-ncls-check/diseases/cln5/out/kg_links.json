@@ -1,0 +1,167 @@
+{
+ "disease": "CLN5",
+ "mondo": "MONDO:0009745",
+ "raw_file": "datasets/everycure/EVERYCURE_2026-11-09_kg-edges_CLN5_MONDO-0009745.json",
+ "n_edges": 428,
+ "share_phenotype_edges": 0.636,
+ "share_gene_edges": 0.18,
+ "share_drug_edges": 0.0,
+ "n_unique_phenotypes": 127,
+ "n_linked_genes": 31,
+ "n_linked_drugs_chemicals": 0,
+ "by_category": {
+  "biolink:PhenotypicFeature": 272,
+  "biolink:Protein": 67,
+  "biolink:Disease": 62,
+  "biolink:NamedThing": 13,
+  "biolink:GenomicEntity": 10,
+  "biolink:BiologicalProcess": 2,
+  "biolink:Cohort": 1,
+  "biolink:PhysiologicalProcess": 1
+ },
+ "by_source": {
+  "primekg": 342,
+  "omim": 57,
+  "efo": 7,
+  "umls-metathesaurus": 4,
+  "diseases": 4,
+  "ordo": 3,
+  "disease-ontology": 3,
+  "semmeddb": 3,
+  "disgenet": 2,
+  "mesh": 1,
+  "uniprot": 1,
+  "monarchinitiative": 1
+ },
+ "linked_genes": {
+  "ARSG protein, human": [
+   "primekg:associated_with"
+  ],
+  "ATP13A2": [
+   "primekg:associated_with"
+  ],
+  "BTD": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "CCNY protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "CLN3": [
+   "primekg:associated_with"
+  ],
+  "CLN5 protein, human": [
+   "diseases:genetically_associated_with",
+   "disgenet:gene_associated_with_condition",
+   "omim:close_match",
+   "primekg:associated_with",
+   "umls-metathesaurus:related_to",
+   "uniprot:causes"
+  ],
+  "CLN6 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CLN8 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CTSD": [
+   "primekg:associated_with"
+  ],
+  "CTSF protein, human": [
+   "primekg:associated_with"
+  ],
+  "DNAJC5": [
+   "primekg:associated_with"
+  ],
+  "FBXL3": [
+   "disgenet:gene_associated_with_condition",
+   "monarchinitiative:genetically_associated_with"
+  ],
+  "FIS1": [
+   "primekg:associated_with"
+  ],
+  "GFAP protein, human": [
+   "primekg:associated_with"
+  ],
+  "GRN protein, human": [
+   "primekg:associated_with"
+  ],
+  "GSK3B protein, human": [
+   "primekg:associated_with"
+  ],
+  "KCTD7": [
+   "primekg:associated_with"
+  ],
+  "MAPK1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MAPK3 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MFN1": [
+   "primekg:associated_with"
+  ],
+  "MFSD8 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PARP1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPARGC1A protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPIP5K2 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "PPT1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "RPS6KB1": [
+   "primekg:associated_with"
+  ],
+  "SIRT1": [
+   "primekg:associated_with"
+  ],
+  "STX6": [
+   "primekg:associated_with"
+  ],
+  "SYP protein, human": [
+   "primekg:associated_with"
+  ],
+  "TFAM protein, human": [
+   "primekg:associated_with"
+  ],
+  "TPP1 protein, human": [
+   "primekg:associated_with"
+  ]
+ },
+ "linked_drugs_chemicals": {},
+ "pathway_genes": 24,
+ "pathway_genes_directly_linked": [
+  "CLN3",
+  "CLN5",
+  "CLN6",
+  "CLN8",
+  "CTSD",
+  "KCTD7",
+  "PPT1",
+  "TPP1"
+ ],
+ "pathway_genes_not_linked": [
+  "CERS1",
+  "GLA",
+  "GLB1",
+  "GPD2",
+  "HEXB",
+  "IGF2R",
+  "LIPC",
+  "PHGDH",
+  "PLA1A",
+  "PLA2G15",
+  "PLA2G4D",
+  "PPARA",
+  "RAB7A",
+  "SORT1",
+  "TFEB",
+  "UGCG"
+ ]
+}

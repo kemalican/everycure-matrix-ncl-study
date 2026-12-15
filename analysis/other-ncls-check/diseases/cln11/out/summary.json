@@ -1,0 +1,253 @@
+{
+  "disease": "cln11",
+  "extract": "EVERYCURE_2026-11-09_matrix-scores_CLN11_MONDO-0013866.csv",
+  "n_scored": 1748,
+  "n_scored_with_human_gene": 1172,
+  "expected_median_if_random": 874.5,
+  "n_pathway_genes": 43,
+  "n_drug_informed_rows": 9,
+  "n_evidence_rows": 22,
+  "n_evidence_drugs": 19,
+  "everycure_labeled_drugs": [],
+  "views": {
+    "tested_drugs": {
+      "n": 15,
+      "median_rank": 724,
+      "best_rank": 7,
+      "in_top_100": 2,
+      "in_top_10pct": 2,
+      "in_bottom_half": 6
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 5,
+      "median_rank": 458,
+      "best_rank": 7,
+      "in_top_100": 2,
+      "in_top_10pct": 2,
+      "in_bottom_half": 2
+    },
+    "tested_drugs_patient_level": {
+      "n": 2,
+      "median_rank": 376.5,
+      "best_rank": 295,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 0
+    },
+    "view_a_all": {
+      "n": 34,
+      "median_rank": 736.0,
+      "best_rank": 7,
+      "in_top_100": 3,
+      "in_top_10pct": 6,
+      "in_bottom_half": 15
+    },
+    "view_b_no_drug_informed": {
+      "n": 4,
+      "median_rank": 1097.0,
+      "best_rank": 942,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 4
+    },
+    "view_c_disease_evidence": {
+      "n": 2,
+      "median_rank": 1097.0,
+      "best_rank": 958,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 2
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 34,
+      "median_rank": 736.0,
+      "best_rank": 7,
+      "in_top_100": 3,
+      "in_top_10pct": 6,
+      "in_bottom_half": 15
+    }
+  },
+  "own_gene_drugs": [],
+  "positive_control_drug_informed_genes": {
+    "HDAC1": [
+      "Belinostat (1616)",
+      "Givinostat (801)",
+      "Panobinostat (1601)",
+      "Romidepsin (1310)",
+      "Vorinostat (1342)"
+    ],
+    "HDAC2": [
+      "Belinostat (1616)",
+      "Givinostat (801)",
+      "Panobinostat (1601)",
+      "Romidepsin (1310)",
+      "Vorinostat (1342)"
+    ],
+    "HDAC3": [
+      "Belinostat (1616)",
+      "Givinostat (801)",
+      "Panobinostat (1601)",
+      "Romidepsin (1310)",
+      "Vorinostat (1342)"
+    ],
+    "HDAC8": [
+      "Belinostat (1616)",
+      "Givinostat (801)",
+      "Panobinostat (1601)",
+      "Romidepsin (1310)"
+    ],
+    "CACNA1C": [
+      "Amlodipine (313)",
+      "Cinnarizine (919)",
+      "Clevidipine (830)",
+      "Diltiazem (647)",
+      "Dronedarone (888)",
+      "Felodipine (671)",
+      "Isradipine (646)",
+      "Lacidipine (1589)",
+      "Lercanidipine (1243)",
+      "Levamlodipine (608)",
+      "Nicardipine (615)",
+      "Nifedipine (928)",
+      "Nimodipine (458)",
+      "Nisoldipine (547)",
+      "Verapamil (161)"
+    ],
+    "CACNA1D": [
+      "Amlodipine (313)",
+      "Cinnarizine (919)",
+      "Clevidipine (830)",
+      "Diltiazem (647)",
+      "Dronedarone (888)",
+      "Felodipine (671)",
+      "Isradipine (646)",
+      "Lacidipine (1589)",
+      "Lercanidipine (1243)",
+      "Levamlodipine (608)",
+      "Nicardipine (615)",
+      "Nifedipine (928)",
+      "Nimodipine (458)",
+      "Nisoldipine (547)",
+      "Verapamil (161)"
+    ],
+    "ACHE": [
+      "Benzgalantamine (895)",
+      "Donepezil (7)",
+      "Echothiophate (444)",
+      "Galantamine (15)",
+      "Neostigmine (229)",
+      "Physostigmine (117)",
+      "Pralidoxime (459)",
+      "Pyridostigmine (937)",
+      "Rivastigmine (12)"
+    ],
+    "BCHE": [
+      "Rivastigmine (12)"
+    ],
+    "ABCC9": [
+      "Minoxidil (101)"
+    ]
+  },
+  "pathway_genes_with_no_scored_drug": [
+    "ATP6AP1",
+    "BRD4",
+    "C1QA",
+    "CASP1",
+    "CSNK1D",
+    "CTSB",
+    "CTSD",
+    "CTSL",
+    "GALC",
+    "GBA1",
+    "GPNMB",
+    "GRN",
+    "HEXA",
+    "IGF2R",
+    "LAMP1",
+    "MERTK",
+    "MITF",
+    "NLRP3",
+    "PLA2G2A",
+    "PSAP",
+    "SCARB2",
+    "SMPD1",
+    "SMPD3",
+    "SORT1",
+    "TARDBP",
+    "TFE3",
+    "TFEB",
+    "TMEM106B",
+    "TNFRSF1A",
+    "TNFRSF1B",
+    "TREM2"
+  ],
+  "only_via_drug_informed": 30,
+  "top_tested": [
+    "Donepezil (7)",
+    "Rivastigmine (12)",
+    "Streptomycin (251)",
+    "Amiodarone (295)",
+    "Tobramycin (350)",
+    "Chloroquine (370)",
+    "Nimodipine (458)",
+    "Paromomycin (724)",
+    "Amikacin (767)",
+    "Nicorandil (941)"
+  ],
+  "top_view_b_untested": [
+    "Canakinumab (942; IL1B)",
+    "Pegcetacoplan (958; C3)",
+    "Gilteritinib (1236; AXL)",
+    "Rilonacept (1742; IL1B)"
+  ],
+  "evidence_names_not_in_scores": [
+    "bepridil",
+    "kanamycin",
+    "netilmicin",
+    "pirenzepine"
+  ],
+  "tests": {
+    "tested_drugs": {
+      "n": 15,
+      "median": 724,
+      "p_better_or_equal": 0.2438,
+      "p_worse_or_equal": 0.7578
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 5,
+      "median": 458,
+      "p_better_or_equal": 0.11775,
+      "p_worse_or_equal": 0.88275
+    },
+    "tested_drugs_patient_level": {
+      "n": 2,
+      "median": 376.5,
+      "p_better_or_equal": 0.092,
+      "p_worse_or_equal": 0.9083
+    },
+    "view_a_all": {
+      "n": 34,
+      "median": 736.0,
+      "p_better_or_equal": 0.1711,
+      "p_worse_or_equal": 0.82965
+    },
+    "view_b_no_drug_informed": {
+      "n": 4,
+      "median": 1097.0,
+      "p_better_or_equal": 0.7382,
+      "p_worse_or_equal": 0.26215
+    },
+    "view_c_disease_evidence": {
+      "n": 2,
+      "median": 1097.0,
+      "p_better_or_equal": 0.72055,
+      "p_worse_or_equal": 0.27975
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 34,
+      "median": 736.0,
+      "p_better_or_equal": 0.17335,
+      "p_worse_or_equal": 0.82745
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "seed": 20261126,
+  "reps": 20000,
+  "N": 1748,
+  "tests": {
+    "cln3_tested_drugs": {
+      "n": 40,
+      "median": 347.5,
+      "p_better_or_equal": 5e-05,
+      "p_worse_or_equal": 0.99995
+    },
+    "cln3_tried_drugs_on_list_genes": {
+      "n": 22,
+      "median": 498.0,
+      "p_better_or_equal": 0.0125,
+      "p_worse_or_equal": 0.9877
+    },
+    "view_a": {
+      "n": 111,
+      "median": 747,
+      "p_better_or_equal": 0.0543,
+      "p_worse_or_equal": 0.94655
+    },
+    "view_b": {
+      "n": 25,
+      "median": 927,
+      "p_better_or_equal": 0.6237,
+      "p_worse_or_equal": 0.3783
+    },
+    "view_c": {
+      "n": 30,
+      "median": 923.0,
+      "p_better_or_equal": 0.6224,
+      "p_worse_or_equal": 0.37905
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 79,
+      "median": 769,
+      "p_better_or_equal": 0.1334,
+      "p_worse_or_equal": 0.86925
+    }
+  }
+}

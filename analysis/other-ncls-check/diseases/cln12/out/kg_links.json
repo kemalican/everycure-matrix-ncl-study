@@ -1,0 +1,75 @@
+{
+ "disease": "CLN12",
+ "mondo": "MONDO:0017809",
+ "raw_file": "datasets/everycure/EVERYCURE_2026-11-09_kg-edges_CLN12_MONDO-0017809.json",
+ "n_edges": 105,
+ "share_phenotype_edges": 0.476,
+ "share_gene_edges": 0.114,
+ "share_drug_edges": 0.0,
+ "n_unique_phenotypes": 17,
+ "n_linked_genes": 6,
+ "n_linked_drugs_chemicals": 0,
+ "by_category": {
+  "biolink:PhenotypicFeature": 50,
+  "biolink:Disease": 41,
+  "biolink:Protein": 12,
+  "biolink:NamedThing": 2
+ },
+ "by_source": {
+  "primekg": 80,
+  "orphanet": 18,
+  "ordo": 5,
+  "efo": 2
+ },
+ "linked_genes": {
+  "ARSG protein, human": [
+   "primekg:associated_with"
+  ],
+  "ATP13A2": [
+   "primekg:associated_with"
+  ],
+  "CLN3": [
+   "primekg:associated_with"
+  ],
+  "CLN6 protein, human": [
+   "primekg:associated_with"
+  ],
+  "KCTD7": [
+   "primekg:associated_with"
+  ],
+  "TPP1 protein, human": [
+   "primekg:associated_with"
+  ]
+ },
+ "linked_drugs_chemicals": {},
+ "pathway_genes": 25,
+ "pathway_genes_directly_linked": [
+  "ATP13A2"
+ ],
+ "pathway_genes_not_linked": [
+  "ABHD6",
+  "AMD1",
+  "ASAH1",
+  "CTSB",
+  "CTSD",
+  "CTTN",
+  "DRD2",
+  "DRD3",
+  "FKBP1A",
+  "GBA1",
+  "HDAC6",
+  "IL1B",
+  "ITCH",
+  "MCOLN1",
+  "MTOR",
+  "MYCBP2",
+  "NLRP3",
+  "ODC1",
+  "PDCD6IP",
+  "SLC6A4",
+  "SNCA",
+  "SYT11",
+  "TFEB",
+  "TSC2"
+ ]
+}

@@ -1,0 +1,171 @@
+{
+  "disease": "cln2",
+  "extract": "EVERYCURE_2026-11-09_matrix-scores_CLN2_MONDO-0008769.csv",
+  "n_scored": 1748,
+  "n_scored_with_human_gene": 1172,
+  "expected_median_if_random": 874.5,
+  "n_pathway_genes": 14,
+  "n_drug_informed_rows": 2,
+  "n_evidence_rows": 30,
+  "n_evidence_drugs": 10,
+  "everycure_labeled_drugs": [],
+  "views": {
+    "tested_drugs": {
+      "n": 9,
+      "median_rank": 797,
+      "best_rank": 232,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 3
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 2,
+      "median_rank": 514.5,
+      "best_rank": 232,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 0
+    },
+    "tested_drugs_patient_level": {
+      "n": 1,
+      "median_rank": 1335,
+      "best_rank": 1335,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 1
+    },
+    "view_a_all": {
+      "n": 14,
+      "median_rank": 617.0,
+      "best_rank": 104,
+      "in_top_100": 0,
+      "in_top_10pct": 3,
+      "in_bottom_half": 3
+    },
+    "view_b_no_drug_informed": {
+      "n": 5,
+      "median_rank": 687,
+      "best_rank": 104,
+      "in_top_100": 0,
+      "in_top_10pct": 2,
+      "in_bottom_half": 1
+    },
+    "view_c_disease_evidence": {
+      "n": 12,
+      "median_rank": 529.0,
+      "best_rank": 104,
+      "in_top_100": 0,
+      "in_top_10pct": 3,
+      "in_bottom_half": 2
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 14,
+      "median_rank": 617.0,
+      "best_rank": 104,
+      "in_top_100": 0,
+      "in_top_10pct": 3,
+      "in_bottom_half": 3
+    }
+  },
+  "own_gene_drugs": [
+    "Everolimus (104)",
+    "Sirolimus (170)",
+    "Temsirolimus (687)"
+  ],
+  "positive_control_drug_informed_genes": {
+    "PPARA": [
+      "Bezafibrate (484)",
+      "Ciprofibrate (314)",
+      "Elafibranor (660)",
+      "Fenofibrate (232)",
+      "Gemfibrozil (797)"
+    ],
+    "RXRA": [
+      "Acitretin (1072)",
+      "Alitretinoin (933)",
+      "Bexarotene (574)",
+      "Etodolac (157)"
+    ]
+  },
+  "pathway_genes_with_no_scored_drug": [
+    "CAT",
+    "CLN5",
+    "IGF2R",
+    "MAPK1",
+    "MAPK14",
+    "MAPK3",
+    "NLRP3",
+    "SORT1",
+    "TFEB",
+    "TPP1"
+  ],
+  "only_via_drug_informed": 9,
+  "top_tested": [
+    "Fenofibrate (232)",
+    "Cannabidiol (239)",
+    "Vancomycin (403)",
+    "Ampicillin (439)",
+    "Gemfibrozil (797)",
+    "Neomycin (844)",
+    "Ataluren (893)",
+    "Gentamicin (1064)",
+    "Cerliponase alfa (1335)"
+  ],
+  "top_view_b_untested": [
+    "Everolimus (104; MTOR)",
+    "Sirolimus (170; MTOR)",
+    "Temsirolimus (687; MTOR)",
+    "Canakinumab (792; IL1B)",
+    "Rilonacept (1622; IL1B)"
+  ],
+  "evidence_names_not_in_scores": [
+    "flupirtine",
+    "metronidazoleantibioticcombination",
+    "retigabine",
+    "tretinoincombination"
+  ],
+  "tests": {
+    "tested_drugs": {
+      "n": 9,
+      "median": 797,
+      "p_better_or_equal": 0.3882,
+      "p_worse_or_equal": 0.6132
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 2,
+      "median": 514.5,
+      "p_better_or_equal": 0.17485,
+      "p_worse_or_equal": 0.8253
+    },
+    "tested_drugs_patient_level": {
+      "n": 1,
+      "median": 1335,
+      "p_better_or_equal": 0.76225,
+      "p_worse_or_equal": 0.23815
+    },
+    "view_a_all": {
+      "n": 14,
+      "median": 617.0,
+      "p_better_or_equal": 0.11765,
+      "p_worse_or_equal": 0.88305
+    },
+    "view_b_no_drug_informed": {
+      "n": 5,
+      "median": 687,
+      "p_better_or_equal": 0.3065,
+      "p_worse_or_equal": 0.69405
+    },
+    "view_c_disease_evidence": {
+      "n": 12,
+      "median": 529.0,
+      "p_better_or_equal": 0.0618,
+      "p_worse_or_equal": 0.93845
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 14,
+      "median": 617.0,
+      "p_better_or_equal": 0.11415,
+      "p_worse_or_equal": 0.8863
+    }
+  }
+}

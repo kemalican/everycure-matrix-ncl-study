@@ -1,0 +1,8 @@
+{
+ "tried_drugs_ranked": 40,
+ "classes_among_tried": 28,
+ "all_classes": 658,
+ "median_of_class_medians": 334.5,
+ "p_two_sided": 9.99950002499875e-05,
+ "reps": 20000
+}

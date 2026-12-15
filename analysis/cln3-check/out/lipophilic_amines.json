@@ -1,0 +1,74 @@
+{
+  "rule": "MW <= 900, Crippen logP >= 3.0, at least one basic aliphatic amine nitrogen (RDKit SMARTS in the script)",
+  "scored_drugs": 1748,
+  "with_structure": 1413,
+  "lipophilic_amines": 265,
+  "share": 0.188,
+  "test_A_soldati_2021": {
+    "hits_scored_with_structure": 8,
+    "hits_that_are_lipophilic_amines": 5,
+    "share_among_hits": 0.625,
+    "share_among_all_others": 0.185,
+    "p_fisher_one_sided": 0.00765,
+    "hits": [
+      "Apomorphine (no; logP 2.85)",
+      "Aripiprazole (yes; logP 4.86)",
+      "Benztropine (yes; logP 4.42)",
+      "Donepezil (yes; logP 4.36)",
+      "Itraconazole (no; logP 5.58)",
+      "Ketoconazole (no; logP 4.21)",
+      "Tamoxifen (yes; logP 6.0)",
+      "Toremifene (yes; logP 6.22)"
+    ]
+  },
+  "test_A_petcherski_2019": {
+    "hits_scored_with_structure": 6,
+    "hits_that_are_lipophilic_amines": 2,
+    "share_among_hits": 0.333,
+    "share_among_all_others": 0.187,
+    "p_fisher_one_sided": 0.314,
+    "hits": [
+      "Budesonide (no; logP 2.72)",
+      "Fluvastatin (no; logP 4.63)",
+      "Loperamide (yes; logP 5.09)",
+      "Lovastatin (no; logP 4.2)",
+      "Simvastatin (no; logP 4.59)",
+      "Verapamil (yes; logP 5.09)"
+    ]
+  },
+  "test_A_both_screens": {
+    "hits": 14,
+    "lipophilic_amines": 7,
+    "p_fisher_one_sided": 0.00779
+  },
+  "sensitivity_with_clomiphene": {
+    "note": "post hoc; clomiphene's structure entered by hand because ChEMBL has none for its mapped record",
+    "clomiphene": {
+      "mw": 406.0,
+      "logp": 6.56,
+      "basic_amine": true,
+      "lipophilic_amine": true
+    },
+    "petcherski_hits": 7,
+    "petcherski_lipophilic_amines": 3,
+    "p_fisher_one_sided_petcherski": 0.12772,
+    "both_screens_hits": 15,
+    "both_screens_lipophilic_amines": 8,
+    "p_fisher_one_sided_both": 0.00268
+  },
+  "test_B_rank_for_CLN3": {
+    "n": 265,
+    "median_rank": 727,
+    "p_better_or_equal": 0.00095,
+    "median_rank_all_other_drugs": 775.5
+  },
+  "test_B_specific_to_CLN3": {
+    "meaning": "percentile for CLN3 minus median percentile across 8 non-lysosomal brain diseases; negative = ranked better for CLN3",
+    "median_lipophilic_amines": -0.0042,
+    "median_all_other_drugs": 0.007,
+    "difference": -0.0112,
+    "p_two_sided": 0.2353,
+    "median_brain_percentile_lipophilic_amines": 0.4115,
+    "median_brain_percentile_all_other_drugs": 0.4417
+  }
+}

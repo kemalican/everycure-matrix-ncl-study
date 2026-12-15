@@ -1,0 +1,212 @@
+{
+ "disease": "CLN4",
+ "mondo": "MONDO:0008083",
+ "raw_file": "datasets/everycure/EVERYCURE_2026-11-09_kg-edges_CLN4_MONDO-0008083.json",
+ "n_edges": 431,
+ "share_phenotype_edges": 0.606,
+ "share_gene_edges": 0.216,
+ "share_drug_edges": 0.0,
+ "n_unique_phenotypes": 127,
+ "n_linked_genes": 47,
+ "n_linked_drugs_chemicals": 0,
+ "by_category": {
+  "biolink:PhenotypicFeature": 260,
+  "biolink:Protein": 90,
+  "biolink:Disease": 61,
+  "biolink:NamedThing": 13,
+  "biolink:GenomicEntity": 3,
+  "biolink:PhysiologicalProcess": 1,
+  "biolink:Publication": 1,
+  "biolink:Cohort": 1,
+  "biolink:Behavior": 1
+ },
+ "by_source": {
+  "primekg": 342,
+  "omim": 37,
+  "diseases": 21,
+  "disgenet": 9,
+  "efo": 7,
+  "disease-ontology": 5,
+  "ordo": 3,
+  "umls-metathesaurus": 2,
+  "mesh": 2,
+  "uniprot": 1,
+  "ncit": 1,
+  "semmeddb": 1
+ },
+ "linked_genes": {
+  "AKAP7": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "ARFGEF1 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "ARSG protein, human": [
+   "primekg:associated_with"
+  ],
+  "ATCAY": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "ATP13A2": [
+   "disgenet:gene_associated_with_condition",
+   "disgenet:genetically_associated_with",
+   "primekg:associated_with"
+  ],
+  "BNIP2 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "CELF5": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "CLN3": [
+   "disgenet:gene_associated_with_condition",
+   "disgenet:genetically_associated_with",
+   "primekg:associated_with"
+  ],
+  "CLN5 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CLN6 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "disgenet:genetically_associated_with",
+   "primekg:associated_with"
+  ],
+  "CLN8 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CTSD": [
+   "primekg:associated_with"
+  ],
+  "CTSF protein, human": [
+   "primekg:associated_with"
+  ],
+  "DNAJC5": [
+   "diseases:genetically_associated_with",
+   "disgenet:gene_associated_with_condition",
+   "omim:close_match",
+   "primekg:associated_with",
+   "umls-metathesaurus:related_to",
+   "uniprot:causes"
+  ],
+  "FIS1": [
+   "primekg:associated_with"
+  ],
+  "GFAP protein, human": [
+   "primekg:associated_with"
+  ],
+  "GRN protein, human": [
+   "primekg:associated_with"
+  ],
+  "GSK3B protein, human": [
+   "primekg:associated_with"
+  ],
+  "IMPA2": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "KCNMB3 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "KCNS3 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "KCTD7": [
+   "primekg:associated_with"
+  ],
+  "KPNA5": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "MAPK1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MAPK3 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MFN1": [
+   "primekg:associated_with"
+  ],
+  "MFSD8 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MICU3": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "MTMR7 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "MTMR9 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "NAPG protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "NREP protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "PARP1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPARGC1A protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPT1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PRAG1 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "RPS6KB1": [
+   "primekg:associated_with"
+  ],
+  "SIRT1": [
+   "primekg:associated_with"
+  ],
+  "STX6": [
+   "primekg:associated_with"
+  ],
+  "SYP protein, human": [
+   "primekg:associated_with"
+  ],
+  "TAAR2 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "TFAM protein, human": [
+   "primekg:associated_with"
+  ],
+  "TPP1 protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "disgenet:genetically_associated_with",
+   "primekg:associated_with"
+  ],
+  "TSPYL1": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "TSPYL4": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "VCPIP1 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "sarcoglycan, zeta, human": [
+   "diseases:gene_associated_with_condition"
+  ]
+ },
+ "linked_drugs_chemicals": {},
+ "pathway_genes": 13,
+ "pathway_genes_directly_linked": [
+  "DNAJC5",
+  "PPT1"
+ ],
+ "pathway_genes_not_linked": [
+  "CACNA1G",
+  "CACNA1H",
+  "CACNA1I",
+  "HSPA8",
+  "SLC3A2",
+  "SNAP25",
+  "SNCA",
+  "STUB1",
+  "STXBP1",
+  "ZDHHC17",
+  "ZDHHC3"
+ ]
+}

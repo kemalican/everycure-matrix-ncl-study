@@ -1,0 +1,194 @@
+{
+ "disease": "CLN7",
+ "mondo": "MONDO:0012588",
+ "raw_file": "datasets/everycure/EVERYCURE_2026-11-09_kg-edges_CLN7_MONDO-0012588.json",
+ "n_edges": 432,
+ "share_phenotype_edges": 0.6,
+ "share_gene_edges": 0.194,
+ "share_drug_edges": 0.002,
+ "n_unique_phenotypes": 127,
+ "n_linked_genes": 39,
+ "n_linked_drugs_chemicals": 1,
+ "by_category": {
+  "biolink:PhenotypicFeature": 259,
+  "biolink:Protein": 73,
+  "biolink:Disease": 68,
+  "biolink:NamedThing": 13,
+  "biolink:GenomicEntity": 11,
+  "biolink:BiologicalProcess": 3,
+  "biolink:Drug": 1,
+  "biolink:OrganismTaxon": 1,
+  "biolink:Cohort": 1,
+  "biolink:GrossAnatomicalStructure": 1,
+  "biolink:Procedure": 1
+ },
+ "by_source": {
+  "primekg": 342,
+  "omim": 46,
+  "diseases": 12,
+  "semmeddb": 11,
+  "efo": 7,
+  "disease-ontology": 5,
+  "ordo": 3,
+  "mondo": 2,
+  "ctd": 1,
+  "uniprot": 1,
+  "disgenet": 1,
+  "mesh": 1
+ },
+ "linked_genes": {
+  "ADGRV1 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "ARSG protein, human": [
+   "primekg:associated_with"
+  ],
+  "ATP13A2": [
+   "primekg:associated_with"
+  ],
+  "CLN3": [
+   "primekg:associated_with"
+  ],
+  "CLN5 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CLN6 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CLN8 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CTSD": [
+   "primekg:associated_with"
+  ],
+  "CTSF protein, human": [
+   "primekg:associated_with"
+  ],
+  "DNAJC5": [
+   "primekg:associated_with"
+  ],
+  "FIS1": [
+   "primekg:associated_with"
+  ],
+  "GABRD": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "GABRG2 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "GFAP protein, human": [
+   "primekg:associated_with"
+  ],
+  "GRN protein, human": [
+   "primekg:associated_with"
+  ],
+  "GSK3B protein, human": [
+   "primekg:associated_with"
+  ],
+  "KCTD7": [
+   "primekg:associated_with"
+  ],
+  "MAPK1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MAPK3 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MFN1": [
+   "primekg:associated_with"
+  ],
+  "MFSD8 protein, human": [
+   "ctd:genetically_associated_with",
+   "disgenet:gene_associated_with_condition",
+   "mondo:related_to",
+   "omim:close_match",
+   "primekg:associated_with",
+   "uniprot:causes"
+  ],
+  "NFASC protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "PARP1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPARGC1A protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPT1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PTPRB protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "PTPRZ1 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "RPS6KB1": [
+   "primekg:associated_with"
+  ],
+  "SCN1A protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "SCN1B protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "SCN2A protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "SCN2B protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "SCN3B protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "SIRT1": [
+   "primekg:associated_with"
+  ],
+  "STX6": [
+   "primekg:associated_with"
+  ],
+  "SYP protein, human": [
+   "primekg:associated_with"
+  ],
+  "TBC1D22A": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "TFAM protein, human": [
+   "primekg:associated_with"
+  ],
+  "TPP1 protein, human": [
+   "primekg:associated_with"
+  ]
+ },
+ "linked_drugs_chemicals": {
+  "Tamoxifen": [
+   "semmeddb:treats_or_applied_or_studied_to_treat"
+  ]
+ },
+ "pathway_genes": 21,
+ "pathway_genes_directly_linked": [
+  "CLN5",
+  "CTSD",
+  "MFSD8",
+  "PPT1"
+ ],
+ "pathway_genes_not_linked": [
+  "A4GALT",
+  "AKT1",
+  "AKT2",
+  "AKT3",
+  "GLA",
+  "MCOLN1",
+  "MTOR",
+  "NPC2",
+  "PFKFB3",
+  "PLA2G15",
+  "PPARA",
+  "RHEB",
+  "RXRA",
+  "STING1",
+  "TFEB",
+  "TTYH3",
+  "UGCG"
+ ]
+}

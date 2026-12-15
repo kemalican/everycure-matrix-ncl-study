@@ -1,0 +1,99 @@
+{
+  "disease": "cln13",
+  "extract": "EVERYCURE_2026-11-09_matrix-scores_CLN13_MONDO-0014147.csv",
+  "n_scored": 1748,
+  "n_scored_with_human_gene": 1172,
+  "expected_median_if_random": 874.5,
+  "n_pathway_genes": 5,
+  "n_drug_informed_rows": 0,
+  "n_evidence_rows": 0,
+  "n_evidence_drugs": 0,
+  "everycure_labeled_drugs": [],
+  "views": {
+    "tested_drugs": {
+      "n": 0
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 0
+    },
+    "tested_drugs_patient_level": {
+      "n": 0
+    },
+    "view_a_all": {
+      "n": 5,
+      "median_rank": 807,
+      "best_rank": 402,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 2
+    },
+    "view_b_no_drug_informed": {
+      "n": 5,
+      "median_rank": 807,
+      "best_rank": 402,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 2
+    },
+    "view_c_disease_evidence": {
+      "n": 0
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 5,
+      "median_rank": 807,
+      "best_rank": 402,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 2
+    }
+  },
+  "own_gene_drugs": [],
+  "positive_control_drug_informed_genes": {},
+  "pathway_genes_with_no_scored_drug": [
+    "CTSF",
+    "GBA1",
+    "SCARB2"
+  ],
+  "only_via_drug_informed": 0,
+  "top_tested": [],
+  "top_view_b_untested": [
+    "Bexarotene (402; RXRA)",
+    "Etodolac (498; RXRA)",
+    "Alitretinoin (807; RXRA)",
+    "Acitretin (889; RXRA)",
+    "Repotrectinib (1053; CD74)"
+  ],
+  "evidence_names_not_in_scores": [],
+  "tests": {
+    "tested_drugs": {
+      "n": 0
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 0
+    },
+    "tested_drugs_patient_level": {
+      "n": 0
+    },
+    "view_a_all": {
+      "n": 5,
+      "median": 807,
+      "p_better_or_equal": 0.4239,
+      "p_worse_or_equal": 0.57705
+    },
+    "view_b_no_drug_informed": {
+      "n": 5,
+      "median": 807,
+      "p_better_or_equal": 0.42605,
+      "p_worse_or_equal": 0.5749
+    },
+    "view_c_disease_evidence": {
+      "n": 0
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 5,
+      "median": 807,
+      "p_better_or_equal": 0.4296,
+      "p_worse_or_equal": 0.5714
+    }
+  }
+}

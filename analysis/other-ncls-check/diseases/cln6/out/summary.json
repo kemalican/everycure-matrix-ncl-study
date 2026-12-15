@@ -1,0 +1,164 @@
+{
+  "disease": "cln6",
+  "extract": "EVERYCURE_2026-11-09_matrix-scores_CLN6_MONDO-0011144.csv",
+  "n_scored": 1748,
+  "n_scored_with_human_gene": 1172,
+  "expected_median_if_random": 874.5,
+  "n_pathway_genes": 20,
+  "n_drug_informed_rows": 2,
+  "n_evidence_rows": 10,
+  "n_evidence_drugs": 8,
+  "everycure_labeled_drugs": [],
+  "views": {
+    "tested_drugs": {
+      "n": 5,
+      "median_rank": 425,
+      "best_rank": 66,
+      "in_top_100": 1,
+      "in_top_10pct": 1,
+      "in_bottom_half": 2
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 3,
+      "median_rank": 964,
+      "best_rank": 294,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 2
+    },
+    "tested_drugs_patient_level": {
+      "n": 1,
+      "median_rank": 294,
+      "best_rank": 294,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 0
+    },
+    "view_a_all": {
+      "n": 8,
+      "median_rank": 846.0,
+      "best_rank": 156,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 4
+    },
+    "view_b_no_drug_informed": {
+      "n": 1,
+      "median_rank": 156,
+      "best_rank": 156,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 0
+    },
+    "view_c_disease_evidence": {
+      "n": 3,
+      "median_rank": 294,
+      "best_rank": 156,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 1
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 8,
+      "median_rank": 846.0,
+      "best_rank": 156,
+      "in_top_100": 0,
+      "in_top_10pct": 1,
+      "in_bottom_half": 4
+    }
+  },
+  "own_gene_drugs": [
+    "Lithium carbonate (156)"
+  ],
+  "positive_control_drug_informed_genes": {
+    "UGCG": [
+      "Eliglustat (1151)",
+      "Miglustat (294)"
+    ],
+    "PPARA": [
+      "Bezafibrate (451)",
+      "Ciprofibrate (1590)",
+      "Elafibranor (728)",
+      "Fenofibrate (964)",
+      "Gemfibrozil (1212)"
+    ]
+  },
+  "pathway_genes_with_no_scored_drug": [
+    "ATP6V1H",
+    "CLN5",
+    "CLN6",
+    "CLN8",
+    "CRYAB",
+    "CTSD",
+    "CTSL",
+    "DPYSL2",
+    "GALNS",
+    "NPC1",
+    "PLA2G15",
+    "PPT1",
+    "SLC39A7",
+    "SOD2",
+    "STXBP1",
+    "TPP1",
+    "YKT6"
+  ],
+  "only_via_drug_informed": 7,
+  "top_tested": [
+    "Minocycline (66)",
+    "Miglustat (294)",
+    "Cannabidiol (425)",
+    "Fenofibrate (964)",
+    "Gemfibrozil (1212)"
+  ],
+  "top_view_b_untested": [
+    "Lithium carbonate (156; GSK3B)"
+  ],
+  "evidence_names_not_in_scores": [
+    "flupirtine",
+    "retigabine"
+  ],
+  "tests": {
+    "tested_drugs": {
+      "n": 5,
+      "median": 425,
+      "p_better_or_equal": 0.09375,
+      "p_worse_or_equal": 0.90685
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 3,
+      "median": 964,
+      "p_better_or_equal": 0.5752,
+      "p_worse_or_equal": 0.4261
+    },
+    "tested_drugs_patient_level": {
+      "n": 1,
+      "median": 294,
+      "p_better_or_equal": 0.16575,
+      "p_worse_or_equal": 0.835
+    },
+    "view_a_all": {
+      "n": 8,
+      "median": 846.0,
+      "p_better_or_equal": 0.45995,
+      "p_worse_or_equal": 0.5407
+    },
+    "view_b_no_drug_informed": {
+      "n": 1,
+      "median": 156,
+      "p_better_or_equal": 0.0904,
+      "p_worse_or_equal": 0.91035
+    },
+    "view_c_disease_evidence": {
+      "n": 3,
+      "median": 294,
+      "p_better_or_equal": 0.0733,
+      "p_worse_or_equal": 0.9271
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 8,
+      "median": 846.0,
+      "p_better_or_equal": 0.45805,
+      "p_worse_or_equal": 0.54275
+    }
+  }
+}

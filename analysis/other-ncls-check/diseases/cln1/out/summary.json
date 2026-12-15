@@ -1,0 +1,223 @@
+{
+  "disease": "cln1",
+  "extract": "EVERYCURE_2026-11-09_matrix-scores_CLN1_MONDO-0009744.csv",
+  "n_scored": 1748,
+  "n_scored_with_human_gene": 1172,
+  "expected_median_if_random": 874.5,
+  "n_pathway_genes": 48,
+  "n_drug_informed_rows": 8,
+  "n_evidence_rows": 22,
+  "n_evidence_drugs": 13,
+  "everycure_labeled_drugs": [],
+  "views": {
+    "tested_drugs": {
+      "n": 9,
+      "median_rank": 950,
+      "best_rank": 50,
+      "in_top_100": 1,
+      "in_top_10pct": 1,
+      "in_bottom_half": 7
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 3,
+      "median_rank": 947,
+      "best_rank": 896,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 3
+    },
+    "tested_drugs_patient_level": {
+      "n": 1,
+      "median_rank": 896,
+      "best_rank": 896,
+      "in_top_100": 0,
+      "in_top_10pct": 0,
+      "in_bottom_half": 1
+    },
+    "view_a_all": {
+      "n": 62,
+      "median_rank": 219.5,
+      "best_rank": 7,
+      "in_top_100": 24,
+      "in_top_10pct": 28,
+      "in_bottom_half": 21
+    },
+    "view_b_no_drug_informed": {
+      "n": 48,
+      "median_rank": 115.5,
+      "best_rank": 7,
+      "in_top_100": 24,
+      "in_top_10pct": 28,
+      "in_bottom_half": 8
+    },
+    "view_c_disease_evidence": {
+      "n": 55,
+      "median_rank": 169,
+      "best_rank": 7,
+      "in_top_100": 24,
+      "in_top_10pct": 28,
+      "in_bottom_half": 14
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 62,
+      "median_rank": 219.5,
+      "best_rank": 7,
+      "in_top_100": 24,
+      "in_top_10pct": 28,
+      "in_bottom_half": 21
+    }
+  },
+  "own_gene_drugs": [
+    "Bimekizumab (1150)",
+    "Dasatinib (1301)",
+    "Everolimus (169)",
+    "Ixekizumab (1698)",
+    "Secukinumab (1605)",
+    "Sirolimus (267)",
+    "Temsirolimus (1145)"
+  ],
+  "positive_control_drug_informed_genes": {
+    "AKT1": [
+      "Capivasertib (1189)"
+    ],
+    "AKT2": [
+      "Capivasertib (1189)"
+    ],
+    "AKT3": [
+      "Capivasertib (1189)"
+    ],
+    "GRIN2B": [],
+    "GRIN2A": [
+      "Dextromethorphan (179)"
+    ],
+    "CSF1R": [
+      "Axatilimab (1699)",
+      "Pazopanib (891)",
+      "Pexidartinib (1132)",
+      "Quizartinib (1232)",
+      "Sunitinib (1144)"
+    ],
+    "S1PR1": [
+      "Etrasimod (1227)",
+      "Fingolimod (896)",
+      "Ozanimod (1072)",
+      "Ponesimod (1414)",
+      "Siponimod (1310)"
+    ],
+    "DHODH": [
+      "Leflunomide (1091)",
+      "Teriflunomide (947)"
+    ]
+  },
+  "pathway_genes_with_no_scored_drug": [
+    "AGER",
+    "AKAP5",
+    "ATP6V0A1",
+    "C1QA",
+    "C1QB",
+    "C1QC",
+    "CASP4",
+    "CASP9",
+    "CLN5",
+    "CTSD",
+    "DNAJC5",
+    "GAP43",
+    "GFAP",
+    "GRIA1",
+    "GRIA4",
+    "GRIN2B",
+    "HRAS",
+    "IGF2R",
+    "ITPR1",
+    "LAMTOR1",
+    "LYPLA1",
+    "NPC1",
+    "OSBP",
+    "PLA2G4A",
+    "PPARGC1A",
+    "PPT1",
+    "PRKAA1",
+    "PRKAA2",
+    "PSAP",
+    "RAB7A",
+    "RILP",
+    "RPS6KB1",
+    "S100B",
+    "SIGLEC1",
+    "SIRT1"
+  ],
+  "only_via_drug_informed": 14,
+  "top_tested": [
+    "Memantine (50)",
+    "Cannabidiol (612)",
+    "Fingolimod (896)",
+    "Teriflunomide (947)",
+    "Levacetylleucine (950)",
+    "Gentamicin (1051)",
+    "Ataluren (1064)",
+    "Pexidartinib (1132)",
+    "Cysteamine (1159)"
+  ],
+  "top_view_b_untested": [
+    "Clozapine (7; DRD2)",
+    "Molindone (8; DRD2)",
+    "Risperidone (9; DRD2)",
+    "Paliperidone (10; DRD2)",
+    "Chlorpromazine (11; DRD2;DRD4)",
+    "Bromocriptine (12; DRD2;DRD4)",
+    "Perphenazine (13; DRD2)",
+    "Olanzapine (14; DRD2;DRD4)",
+    "Fluphenazine (22; DRD2)",
+    "Aripiprazole (23; DRD2)"
+  ],
+  "evidence_names_not_in_scores": [
+    "cysteaminebitartrate",
+    "flupirtine",
+    "nacetylcysteinecombination",
+    "retigabine"
+  ],
+  "tests": {
+    "tested_drugs": {
+      "n": 9,
+      "median": 950,
+      "p_better_or_equal": 0.60585,
+      "p_worse_or_equal": 0.3955
+    },
+    "tested_drugs_on_pathway_gene": {
+      "n": 3,
+      "median": 947,
+      "p_better_or_equal": 0.5607,
+      "p_worse_or_equal": 0.44025
+    },
+    "tested_drugs_patient_level": {
+      "n": 1,
+      "median": 896,
+      "p_better_or_equal": 0.5163,
+      "p_worse_or_equal": 0.4842
+    },
+    "view_a_all": {
+      "n": 62,
+      "median": 219.5,
+      "p_better_or_equal": 0.0,
+      "p_worse_or_equal": 1.0
+    },
+    "view_b_no_drug_informed": {
+      "n": 48,
+      "median": 115.5,
+      "p_better_or_equal": 0.0,
+      "p_worse_or_equal": 1.0
+    },
+    "view_c_disease_evidence": {
+      "n": 55,
+      "median": 169,
+      "p_better_or_equal": 0.0,
+      "p_worse_or_equal": 1.0
+    },
+    "view_a_excl_corticosteroids": {
+      "n": 62,
+      "median": 219.5,
+      "p_better_or_equal": 0.0,
+      "p_worse_or_equal": 1.0
+    }
+  }
+}

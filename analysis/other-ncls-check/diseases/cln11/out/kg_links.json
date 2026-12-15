@@ -1,0 +1,173 @@
+{
+ "disease": "CLN11",
+ "mondo": "MONDO:0013866",
+ "raw_file": "datasets/everycure/EVERYCURE_2026-11-09_kg-edges_CLN11_MONDO-0013866.json",
+ "n_edges": 384,
+ "share_phenotype_edges": 0.643,
+ "share_gene_edges": 0.167,
+ "share_drug_edges": 0.0,
+ "n_unique_phenotypes": 123,
+ "n_linked_genes": 27,
+ "n_linked_drugs_chemicals": 0,
+ "by_category": {
+  "biolink:PhenotypicFeature": 247,
+  "biolink:Protein": 63,
+  "biolink:Disease": 58,
+  "biolink:NamedThing": 13,
+  "biolink:GenomicEntity": 1,
+  "biolink:BiologicalProcess": 1,
+  "biolink:Publication": 1
+ },
+ "by_source": {
+  "primekg": 342,
+  "omim": 22,
+  "efo": 7,
+  "ordo": 3,
+  "disease-ontology": 3,
+  "ncit": 2,
+  "monarchinitiative": 1,
+  "disgenet": 1,
+  "mondo": 1,
+  "uniprot": 1,
+  "diseases": 1
+ },
+ "linked_genes": {
+  "ARSG protein, human": [
+   "primekg:associated_with"
+  ],
+  "ATP13A2": [
+   "primekg:associated_with"
+  ],
+  "CLN3": [
+   "diseases:genetically_associated_with",
+   "primekg:associated_with"
+  ],
+  "CLN5 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CLN6 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CLN8 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CTSD": [
+   "primekg:associated_with"
+  ],
+  "CTSF protein, human": [
+   "primekg:associated_with"
+  ],
+  "DNAJC5": [
+   "primekg:associated_with"
+  ],
+  "FIS1": [
+   "primekg:associated_with"
+  ],
+  "GFAP protein, human": [
+   "primekg:associated_with"
+  ],
+  "GRN protein, human": [
+   "disgenet:gene_associated_with_condition",
+   "monarchinitiative:genetically_associated_with",
+   "mondo:related_to",
+   "ncit:affects",
+   "omim:close_match",
+   "primekg:associated_with",
+   "uniprot:causes"
+  ],
+  "GSK3B protein, human": [
+   "primekg:associated_with"
+  ],
+  "KCTD7": [
+   "primekg:associated_with"
+  ],
+  "MAPK1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MAPK3 protein, human": [
+   "primekg:associated_with"
+  ],
+  "MFN1": [
+   "primekg:associated_with"
+  ],
+  "MFSD8 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PARP1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPARGC1A protein, human": [
+   "primekg:associated_with"
+  ],
+  "PPT1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "RPS6KB1": [
+   "primekg:associated_with"
+  ],
+  "SIRT1": [
+   "primekg:associated_with"
+  ],
+  "STX6": [
+   "primekg:associated_with"
+  ],
+  "SYP protein, human": [
+   "primekg:associated_with"
+  ],
+  "TFAM protein, human": [
+   "primekg:associated_with"
+  ],
+  "TPP1 protein, human": [
+   "primekg:associated_with"
+  ]
+ },
+ "linked_drugs_chemicals": {},
+ "pathway_genes": 43,
+ "pathway_genes_directly_linked": [
+  "CTSD",
+  "GRN"
+ ],
+ "pathway_genes_not_linked": [
+  "ABCC9",
+  "ACHE",
+  "ATP6AP1",
+  "AXL",
+  "BCHE",
+  "BRD4",
+  "C1QA",
+  "C3",
+  "CACNA1C",
+  "CACNA1D",
+  "CASP1",
+  "CSNK1D",
+  "CTSB",
+  "CTSL",
+  "GALC",
+  "GBA1",
+  "GPNMB",
+  "HDAC1",
+  "HDAC2",
+  "HDAC3",
+  "HDAC8",
+  "HEXA",
+  "IGF2R",
+  "IL1B",
+  "LAMP1",
+  "MERTK",
+  "MITF",
+  "NLRP3",
+  "PLA2G2A",
+  "PSAP",
+  "SCARB2",
+  "SMPD1",
+  "SMPD3",
+  "SORT1",
+  "TARDBP",
+  "TFE3",
+  "TFEB",
+  "TMEM106B",
+  "TNFRSF1A",
+  "TNFRSF1B",
+  "TREM2"
+ ]
+}

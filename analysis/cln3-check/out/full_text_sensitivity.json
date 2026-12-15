@@ -1,0 +1,85 @@
+{
+  "seed": 20261126,
+  "reps": 20000,
+  "N": 1748,
+  "tests": {
+    "tried_found_by_search": {
+      "n": 30,
+      "median": 347.5,
+      "p_better_or_equal": 0.0,
+      "p_worse_or_equal": 1.0,
+      "drugs": null
+    },
+    "tried_found_in_full_texts": {
+      "n": 10,
+      "median": 395.5,
+      "p_better_or_equal": 0.02145,
+      "p_worse_or_equal": 0.9787,
+      "drugs": [
+        "Apomorphine (187)",
+        "Aripiprazole (23)",
+        "Benztropine (1234)",
+        "Donepezil (41)",
+        "Imatinib (314)",
+        "Itraconazole (868)",
+        "Ketoconazole (240)",
+        "Ospemifene (1530)",
+        "Sirolimus (477)",
+        "Toremifene (1307)"
+      ]
+    },
+    "tried_all": {
+      "n": 40,
+      "median": 347.5,
+      "p_better_or_equal": 0.0,
+      "p_worse_or_equal": 1.0,
+      "drugs": null
+    },
+    "tried_improved_only": {
+      "n": 32,
+      "median": 434.0,
+      "p_better_or_equal": 0.0009,
+      "p_worse_or_equal": 0.9991,
+      "drugs": null
+    },
+    "soldati_2021_screen_hits_scored": {
+      "n": 8,
+      "median": 290.0,
+      "p_better_or_equal": 0.0078,
+      "p_worse_or_equal": 0.99225,
+      "drugs": [
+        "Apomorphine (187)",
+        "Aripiprazole (23)",
+        "Benztropine (1234)",
+        "Donepezil (41)",
+        "Itraconazole (868)",
+        "Ketoconazole (240)",
+        "Tamoxifen (340)",
+        "Toremifene (1307)"
+      ]
+    },
+    "view_b_as_frozen": {
+      "n": 25,
+      "median": 927,
+      "p_better_or_equal": 0.6209,
+      "p_worse_or_equal": 0.3818,
+      "drugs": null
+    },
+    "view_b_if_ABL1_counted_as_drug_informed": {
+      "n": 18,
+      "median": 826.5,
+      "p_better_or_equal": 0.41015,
+      "p_worse_or_equal": 0.5909,
+      "drugs": null
+    },
+    "view_b_drugs_dropped_by_that_change": [
+      "Asciminib (1560)",
+      "Bosutinib (1518)",
+      "Dasatinib (966)",
+      "Imatinib (314)",
+      "Nilotinib (1381)",
+      "Ponatinib (1022)",
+      "Regorafenib (769)"
+    ]
+  }
+}

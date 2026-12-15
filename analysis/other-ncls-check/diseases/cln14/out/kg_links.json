@@ -1,0 +1,157 @@
+{
+ "disease": "CLN14",
+ "mondo": "MONDO:0012721",
+ "raw_file": "datasets/everycure/EVERYCURE_2026-11-09_kg-edges_CLN14_MONDO-0012721.json",
+ "n_edges": 431,
+ "share_phenotype_edges": 0.48,
+ "share_gene_edges": 0.162,
+ "share_drug_edges": 0.0,
+ "n_unique_phenotypes": 98,
+ "n_linked_genes": 33,
+ "n_linked_drugs_chemicals": 0,
+ "by_category": {
+  "biolink:PhenotypicFeature": 207,
+  "biolink:Disease": 136,
+  "biolink:Protein": 70,
+  "biolink:NamedThing": 17,
+  "biolink:BiologicalProcess": 1
+ },
+ "by_source": {
+  "primekg": 362,
+  "omim": 31,
+  "orphanet": 20,
+  "ordo": 5,
+  "disease-ontology": 3,
+  "mondo": 3,
+  "umls-metathesaurus": 2,
+  "uniprot": 2,
+  "mesh": 1,
+  "diseases": 1,
+  "disgenet": 1
+ },
+ "linked_genes": {
+  "AFG3L2": [
+   "primekg:associated_with"
+  ],
+  "ATN1": [
+   "primekg:associated_with"
+  ],
+  "CACNB4 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CASR": [
+   "primekg:associated_with"
+  ],
+  "CERS1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CHD2 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CILK1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CLCN2 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CLN6 protein, human": [
+   "primekg:associated_with"
+  ],
+  "CSTB protein, human": [
+   "primekg:associated_with"
+  ],
+  "EFHC1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "EPM2A protein, human": [
+   "primekg:associated_with"
+  ],
+  "GABRA1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "GABRD": [
+   "primekg:associated_with"
+  ],
+  "GOSR2 protein, human": [
+   "primekg:associated_with"
+  ],
+  "JRK protein, human": [
+   "primekg:associated_with"
+  ],
+  "KCNC1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "KCNQ3 protein, human": [
+   "primekg:associated_with"
+  ],
+  "KCTD7": [
+   "disgenet:gene_associated_with_condition",
+   "primekg:associated_with",
+   "umls-metathesaurus:related_to",
+   "uniprot:causes",
+   "uniprot:genetically_associated_with"
+  ],
+  "LMNB2": [
+   "primekg:associated_with"
+  ],
+  "NEU1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "NHLRC1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PRDM8": [
+   "primekg:associated_with"
+  ],
+  "PRICKLE1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "PRNP protein, human": [
+   "primekg:associated_with"
+  ],
+  "SACS protein, human": [
+   "primekg:associated_with"
+  ],
+  "SCARB2": [
+   "primekg:associated_with"
+  ],
+  "SERPINI1": [
+   "primekg:associated_with"
+  ],
+  "SLC12A5 protein, human": [
+   "primekg:associated_with"
+  ],
+  "SLC25A18 protein, human": [
+   "diseases:gene_associated_with_condition"
+  ],
+  "SLC2A1 protein, human": [
+   "primekg:associated_with"
+  ],
+  "TBC1D24 protein, human": [
+   "primekg:associated_with"
+  ],
+  "TSC1": [
+   "primekg:associated_with"
+  ]
+ },
+ "linked_drugs_chemicals": {},
+ "pathway_genes": 14,
+ "pathway_genes_directly_linked": [
+  "CLN6",
+  "KCTD7"
+ ],
+ "pathway_genes_not_linked": [
+  "CAPN1",
+  "CAPN2",
+  "CASP3",
+  "CLN5",
+  "CLN8",
+  "CTSB",
+  "CTSD",
+  "CUL3",
+  "PPARA",
+  "RBX1",
+  "SLC38A2",
+  "TPP1"
+ ]
+}

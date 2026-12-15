@@ -1,0 +1,6270 @@
+{
+ "about": "Output of check_everycure_files.py: values recomputed from Every Cure's published files.",
+ "run": {
+  "started": "2026-12-14T23:00:26-0800",
+  "seconds": 37.0,
+  "findings_run": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "skip_download": true,
+  "script_sha256": "0c7c90dd3ad39571bec422b5a5954f4a1ce1fa0a605564babcefa801a77a9b80",
+  "python": "3.14.4",
+  "duckdb": "2.0.1",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O"
+ },
+ "files": {
+  "indications-list": {
+   "revision": "ac939696773dfcf2d3dd9801981bff2ca3fc8fcd",
+   "files": [
+    {
+     "path": "data/train-00000-of-00001.parquet",
+     "size": 105673,
+     "sha256": "0c2747a9b8badfeaf47526b1f40abd4a64f6803da21bfd0b611fd60e2668ade2"
+    }
+   ]
+  },
+  "drug-list": {
+   "revision": "dc75f85084baf6f014bb8242cacf14e2b301715d",
+   "files": [
+    {
+     "path": "data/train-00000-of-00001.parquet",
+     "size": 245953,
+     "sha256": "2565c1226371c889c0eaa7dd14481d861e3bd34e093d90535a58de24f5283cc7"
+    }
+   ]
+  },
+  "disease-list": {
+   "revision": "c302a048c4018c94c855635a14849ca4a848e95f",
+   "files": [
+    {
+     "path": "data/train-00000-of-00001.parquet",
+     "size": 6201198,
+     "sha256": "55c20e9f411d0d78cd50800e6f38678d8baf3c63b087badf280a52908260a553"
+    }
+   ]
+  },
+  "matrix-scores": {
+   "revision": "4a53314d0d354844464abd98409a406c42930691",
+   "files": [
+    {
+     "path": "data/scores/train-00000-of-00010.parquet",
+     "size": 362103724,
+     "sha256": "fb413e4c5ab0442af5781cce11ba587eb69d0bea7ade26e9ad39dcbd5a48c193"
+    },
+    {
+     "path": "data/scores/train-00001-of-00010.parquet",
+     "size": 371749087,
+     "sha256": "9a8433666ebe4033776081f937bc1c9d78013094caf043cbb459cb299f279575"
+    },
+    {
+     "path": "data/scores/train-00002-of-00010.parquet",
+     "size": 376267326,
+     "sha256": "cfc1bf5f90fa1032f89a79cbda8ae696c0b233463deac519f7f976acf9b62fab"
+    },
+    {
+     "path": "data/scores/train-00003-of-00010.parquet",
+     "size": 374828034,
+     "sha256": "fce360482436146244cd012e5f25915b5c648570997e2e20dab8fa81e64c0de8"
+    },
+    {
+     "path": "data/scores/train-00004-of-00010.parquet",
+     "size": 369104540,
+     "sha256": "e87b6fb19f007f71f0eb04895dd394b77c4d5af7d957be3230eef73c2ff8edcf"
+    },
+    {
+     "path": "data/scores/train-00005-of-00010.parquet",
+     "size": 370901081,
+     "sha256": "215c64546b3a5021c833731a55fd1d6ece2b8864e5a7db92412829e948e00a71"
+    },
+    {
+     "path": "data/scores/train-00006-of-00010.parquet",
+     "size": 364989958,
+     "sha256": "3b59889008c2203360d639783da40d194b2d55411afbcdfe75b155dc072655ef"
+    },
+    {
+     "path": "data/scores/train-00007-of-00010.parquet",
+     "size": 365158425,
+     "sha256": "f3390fe0d2f0329fd7c6c1d8e15cb4ec7420cf36ba380735d97b5e8e2abdc6ca"
+    },
+    {
+     "path": "data/scores/train-00008-of-00010.parquet",
+     "size": 360511070,
+     "sha256": "fadb70af98278575c669b2497abd7a8835048f396c1f91293c403b11fb4d0650"
+    },
+    {
+     "path": "data/scores/train-00009-of-00010.parquet",
+     "size": 338842794,
+     "sha256": "1afef8cda39e8c72422e45c4af77cb94ffa83bafebc6cf64d4bbfb9f5e406973"
+    }
+   ]
+  },
+  "kg-nodes": {
+   "revision": "cc167d1c1e67aad2d78518c462cd1a72cad242e2",
+   "files": [
+    {
+     "path": "data/nodes/train-00000-of-00011.parquet",
+     "size": 73860393,
+     "sha256": "f89ebf56e3dc68d12d43c38f284c85fd3d1e4efab8964cd4f642905bf05cebd2"
+    },
+    {
+     "path": "data/nodes/train-00001-of-00011.parquet",
+     "size": 72974708,
+     "sha256": "5ad768b423471c2174778c01b58bfce21fca0166c4446a3319a1e0180c0e56a3"
+    },
+    {
+     "path": "data/nodes/train-00002-of-00011.parquet",
+     "size": 73072411,
+     "sha256": "1e6bdb091ce4cb8ac6e7fcb56262ffe702753cddd70544c80629221ebbf885a6"
+    },
+    {
+     "path": "data/nodes/train-00003-of-00011.parquet",
+     "size": 73440882,
+     "sha256": "6a5106417785175d2f073eff8d42f608e37ed31891bd826e70938e7e650d04bb"
+    },
+    {
+     "path": "data/nodes/train-00004-of-00011.parquet",
+     "size": 73136872,
+     "sha256": "842dafae34fd8daf6fd8ca1a1fc0909e68f1bc4b068a15b1f79c4352c228290e"
+    },
+    {
+     "path": "data/nodes/train-00005-of-00011.parquet",
+     "size": 72991814,
+     "sha256": "dd5600a565d77172c4529ff0decd8887bef7b5ce870288591d85d4736cf92726"
+    },
+    {
+     "path": "data/nodes/train-00006-of-00011.parquet",
+     "size": 73002652,
+     "sha256": "5c304c1d5c059d7fc08b7c4b4620af45e49c03962164d4e857bd4720b56383dc"
+    },
+    {
+     "path": "data/nodes/train-00007-of-00011.parquet",
+     "size": 72848846,
+     "sha256": "3d54fe48dd4bbb7e0b72dd4a9b5f401bfc74645e2e9d48ea06385238ee70c936"
+    },
+    {
+     "path": "data/nodes/train-00008-of-00011.parquet",
+     "size": 72900875,
+     "sha256": "83cb969264d1c9688c758eb9626f7efab03afdeae19722c8c63066fcfb8809be"
+    },
+    {
+     "path": "data/nodes/train-00009-of-00011.parquet",
+     "size": 72833770,
+     "sha256": "1f4af95c44d68d81c99bb2da3794dffc7118a120e75d51f1b5f5cc97a0f13828"
+    },
+    {
+     "path": "data/nodes/train-00010-of-00011.parquet",
+     "size": 75514786,
+     "sha256": "511874856b70ee33b775482b09a4d443f114474103eaf261781e7a12066aec84"
+    }
+   ]
+  },
+  "kg-edges": {
+   "revision": "77c5d5e331a19cceee24ceda6c4edc467718dae5",
+   "files": [
+    {
+     "path": "data/edges/train-00000-of-00036.parquet",
+     "size": 55745802,
+     "sha256": "5097070186f3d690642b185119b5d9c75ccea7af0769e05ac6b46c7d2f5f0d54"
+    },
+    {
+     "path": "data/edges/train-00001-of-00036.parquet",
+     "size": 56838485,
+     "sha256": "04d3e560b791e2600e6171760c90d8868fdf5601678abcda575b049aea48e356"
+    },
+    {
+     "path": "data/edges/train-00002-of-00036.parquet",
+     "size": 54930406,
+     "sha256": "66bd3de27b10fae9be9cd9d40b8619b9d847464e6e28cce4a2e87664b981932b"
+    },
+    {
+     "path": "data/edges/train-00003-of-00036.parquet",
+     "size": 54986740,
+     "sha256": "02a3afc10b59531b2124810e9a61b68607eae5b75d3db97547b01e020803dfe7"
+    },
+    {
+     "path": "data/edges/train-00004-of-00036.parquet",
+     "size": 56344226,
+     "sha256": "d0fe505e1f2e83813238eea731e31191dab888bdc04a4d1dc8553cd53c3db414"
+    },
+    {
+     "path": "data/edges/train-00005-of-00036.parquet",
+     "size": 55239926,
+     "sha256": "2a74269bb1043cf073bbc7f423aa60684f858b510e67dd562b3cbc35e7b63be9"
+    },
+    {
+     "path": "data/edges/train-00006-of-00036.parquet",
+     "size": 56871807,
+     "sha256": "0a810febab0fde34943a5a466a6d62b85bbc00b896daf9f9583e86618133bebe"
+    },
+    {
+     "path": "data/edges/train-00007-of-00036.parquet",
+     "size": 54017123,
+     "sha256": "b53928691b05d29c60c68d61447cc9c7f88c076f7b8ac96865d5e7c0fc75f94b"
+    },
+    {
+     "path": "data/edges/train-00008-of-00036.parquet",
+     "size": 55509183,
+     "sha256": "17976314e19574e7436686b45f5178bfc16e0cdd96811c35e276b5474a301f4f"
+    },
+    {
+     "path": "data/edges/train-00009-of-00036.parquet",
+     "size": 55788969,
+     "sha256": "56517557c01c9de649f824f3ca81c16fa3e63adf5d5da295634e45e1e5a8b5b6"
+    },
+    {
+     "path": "data/edges/train-00010-of-00036.parquet",
+     "size": 56757386,
+     "sha256": "5b12332f47679111da8ba6d6484fe07538aefa4c2bc224bb259d25dcb3d7f333"
+    },
+    {
+     "path": "data/edges/train-00011-of-00036.parquet",
+     "size": 55075218,
+     "sha256": "bfcb805e40de7f11229334e2cac2e1b05409dbe32f355ecb23b155c149692c9d"
+    },
+    {
+     "path": "data/edges/train-00012-of-00036.parquet",
+     "size": 54806925,
+     "sha256": "ffa734e734e75df80ce41824466dec7f73f8f7ae16cab172786b98d77d6ed730"
+    },
+    {
+     "path": "data/edges/train-00013-of-00036.parquet",
+     "size": 56316524,
+     "sha256": "d41ca337a91f832b272640cfcf851859241f091666877d948cadbb59ffa25bed"
+    },
+    {
+     "path": "data/edges/train-00014-of-00036.parquet",
+     "size": 55151286,
+     "sha256": "fbbe1c878721b3586ee56e15536e5b7c21144442763ac89ff2e48ef37cc93421"
+    },
+    {
+     "path": "data/edges/train-00015-of-00036.parquet",
+     "size": 57035692,
+     "sha256": "037c30d23b10706f6dbcffcfc5b4696d63137a8cbc7e6e84a123e713aa603a28"
+    },
+    {
+     "path": "data/edges/train-00016-of-00036.parquet",
+     "size": 53908642,
+     "sha256": "0c2bb1807acee86262c31f77d3b42d270afd173c879bb25f460e3923da8436a2"
+    },
+    {
+     "path": "data/edges/train-00017-of-00036.parquet",
+     "size": 55612807,
+     "sha256": "1d16249147af255cc3e959dd2012428c462ff1c95686d0d5decde7534c21b430"
+    },
+    {
+     "path": "data/edges/train-00018-of-00036.parquet",
+     "size": 55807776,
+     "sha256": "a38e5f5b5bf9bf28be4d581552361a88661372fb5d3e3219e1e0ad8dbece5bbd"
+    },
+    {
+     "path": "data/edges/train-00019-of-00036.parquet",
+     "size": 56779673,
+     "sha256": "941120af1bbb17a1f9df7b0083b60df8d20d056829a25fb964ecb39aac348106"
+    },
+    {
+     "path": "data/edges/train-00020-of-00036.parquet",
+     "size": 54963681,
+     "sha256": "d27c00a3c603dcf539f7960681a45f3beac08f96f442b42b0a5c2dc8830c84fc"
+    },
+    {
+     "path": "data/edges/train-00021-of-00036.parquet",
+     "size": 54816310,
+     "sha256": "0f5b60bf891046a4b3e7588de8cb6b8d7fc52768f70dc02c12988edbd8c5dcb6"
+    },
+    {
+     "path": "data/edges/train-00022-of-00036.parquet",
+     "size": 56297704,
+     "sha256": "141cf9396a358b32941a7abce72fd9a29f8502e4412ad6389b4bcd6324a2e519"
+    },
+    {
+     "path": "data/edges/train-00023-of-00036.parquet",
+     "size": 55216507,
+     "sha256": "8f068b8c353b4943e92c5711c7734baaa7f6bd769cfba206494ee881bdb774f3"
+    },
+    {
+     "path": "data/edges/train-00024-of-00036.parquet",
+     "size": 56768269,
+     "sha256": "9ed99541b42499d5ce43bce8a83e2cbf91e670181dabbe36244db999d33c53fb"
+    },
+    {
+     "path": "data/edges/train-00025-of-00036.parquet",
+     "size": 54002202,
+     "sha256": "0c25926f719791f196c4e18c0fb71c5e53ec23234803eb82c936eaf30d6de1c5"
+    },
+    {
+     "path": "data/edges/train-00026-of-00036.parquet",
+     "size": 55479677,
+     "sha256": "ba2e9fc1b6c2c9e911b861a310123446f20ea1403f7813fc9eb0cf12ee9d7016"
+    },
+    {
+     "path": "data/edges/train-00027-of-00036.parquet",
+     "size": 55803931,
+     "sha256": "4eaff97537420346c10803bc7ae061de03b21a99e7764070511b04fa47b90f48"
+    },
+    {
+     "path": "data/edges/train-00028-of-00036.parquet",
+     "size": 56830626,
+     "sha256": "43d28b52b8f1b0136d56bfb85e871ec61d71414caa196a35d8f914ce6567d6c8"
+    },
+    {
+     "path": "data/edges/train-00029-of-00036.parquet",
+     "size": 54944883,
+     "sha256": "4258f2f7ee58a1482b76d9c929a8ca38c267e10b4250e6e9b5ce6f9995ab42f0"
+    },
+    {
+     "path": "data/edges/train-00030-of-00036.parquet",
+     "size": 54800310,
+     "sha256": "ba99b193fdecd17337c450b5621deef386ef3fa8a9afb1acd38e052ae08e8b92"
+    },
+    {
+     "path": "data/edges/train-00031-of-00036.parquet",
+     "size": 56218917,
+     "sha256": "71b93cd5c047aae2a951d1e9566a093fae828531d5f30366f14c831701d18b84"
+    },
+    {
+     "path": "data/edges/train-00032-of-00036.parquet",
+     "size": 55272308,
+     "sha256": "4d84ed42411286f4d1985b60a6a6064fd5452d2bff9f3117c235ff5bab5baeb9"
+    },
+    {
+     "path": "data/edges/train-00033-of-00036.parquet",
+     "size": 56813331,
+     "sha256": "b60972184e614cc663f27e10212f6a9a7311776d866930e29e21cde68fcba970"
+    },
+    {
+     "path": "data/edges/train-00034-of-00036.parquet",
+     "size": 53915059,
+     "sha256": "b61145c58db2b2d2f2ab835546ffcfa6b900e68e095e9bc750d88f710191425f"
+    },
+    {
+     "path": "data/edges/train-00035-of-00036.parquet",
+     "size": 55576369,
+     "sha256": "ffbffe2947d95a4af40a88cd82f0f6105db07ba1a1fe3144f4d054c10794b18f"
+    }
+   ]
+  }
+ },
+ "summary": {
+  "match": 149,
+  "differs": 0,
+  "new": 156,
+  "reported_but_not_computed": 0,
+  "files_checked": 60,
+  "files_with_recorded_sha256": 60
+ },
+ "differs": [],
+ "reported_but_not_computed": [],
+ "comparison": {
+  "1.file.rows": {
+   "found": 39508102,
+   "reported": 39508102,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.file.training_examples": {
+   "found": 63454,
+   "reported": 63454,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.file.known_positives": {
+   "found": 25046,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.known_negatives": {
+   "found": 38408,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.both_flags": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.ranked_rows": {
+   "found": 39444648,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.training_examples_with_rank": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02): 'A flagged row carries no rank'"
+  },
+  "1.file.rows_neither_ranked_nor_training": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.training_examples_with_ec_drug_id": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.training_examples_with_score": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.training_examples_with_indications_flag": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.diseases": {
+   "found": 24371,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.diseases_with_ranked_rows": {
+   "found": 22581,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.drug_ids": {
+   "found": 3432,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.file.ranked_drugs": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN1.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN1.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN1.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN1.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN1.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN2.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN2.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN2.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN2.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN2.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN3.rows": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02): 'all 1,748 rows have every flag false'"
+  },
+  "1.CLN3.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN3.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN3.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN3.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN4.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN4.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN4.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN4.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN4.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN5.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN5.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN5.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN5.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN5.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN6.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN6.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN6.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN6.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN6.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN7.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN7.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN7.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN7.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN7.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN8.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN8.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN8.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN8.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN8.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN10.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN10.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN10.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN10.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN10.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN11.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN11.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN11.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN11.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN11.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN12.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN12.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN12.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN12.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN12.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN13.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN13.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN13.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN13.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN13.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN14.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.CLN14.ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "1.CLN14.known_positives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN14.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.CLN14.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.NCL_group.rows": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.NCL_group.ranked": {
+   "found": 1748,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.NCL_group.known_positives": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.NCL_group.known_negatives": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.NCL_group.training_examples": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02): 21 of the 22 scored NCL terms have no training example; the one that has is the northern epilepsy subtype"
+  },
+  "1.NCL8_northern_epilepsy.rows": {
+   "found": 1749,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.NCL8_northern_epilepsy.ranked": {
+   "found": 1744,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.NCL8_northern_epilepsy.known_positives": {
+   "found": 1,
+   "reported": 1,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.NCL8_northern_epilepsy.known_negatives": {
+   "found": 4,
+   "reported": 4,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.NCL8_northern_epilepsy.training_examples": {
+   "found": 5,
+   "reported": 5,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02): 1 known positive and 4 known negatives"
+  },
+  "1.type_2_diabetes.rows": {
+   "found": 1808,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.type_2_diabetes.ranked": {
+   "found": 1698,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.type_2_diabetes.known_positives": {
+   "found": 89,
+   "reported": 89,
+   "status": "MATCH",
+   "reported_in": "FINDINGS.md, EC-02"
+  },
+  "1.type_2_diabetes.known_negatives": {
+   "found": 21,
+   "reported": 21,
+   "status": "MATCH",
+   "reported_in": "FINDINGS.md, EC-02"
+  },
+  "1.type_2_diabetes.training_examples": {
+   "found": 110,
+   "reported": 110,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.epilepsy.rows": {
+   "found": 1864,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.epilepsy.ranked": {
+   "found": 1561,
+   "reported": 1561,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1: '1,561 for epilepsy'"
+  },
+  "1.epilepsy.known_positives": {
+   "found": 27,
+   "reported": 27,
+   "status": "MATCH",
+   "reported_in": "FINDINGS.md, EC-02"
+  },
+  "1.epilepsy.known_negatives": {
+   "found": 276,
+   "reported": 276,
+   "status": "MATCH",
+   "reported_in": "FINDINGS.md, EC-02"
+  },
+  "1.epilepsy.training_examples": {
+   "found": 303,
+   "reported": 303,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.Gaucher_type_1.rows": {
+   "found": 1749,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.Gaucher_type_1.ranked": {
+   "found": 1745,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.Gaucher_type_1.known_positives": {
+   "found": 4,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.Gaucher_type_1.known_negatives": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.Gaucher_type_1.training_examples": {
+   "found": 4,
+   "reported": 4,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02); PROPOSED-CHANGES.md, A2"
+  },
+  "1.Fabry.rows": {
+   "found": 1749,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.Fabry.ranked": {
+   "found": 1747,
+   "reported": null,
+   "status": "NEW"
+  },
+  "1.Fabry.known_positives": {
+   "found": 2,
+   "reported": 2,
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, B2: eliglustat tartrate and migalastat are its two training examples, both known positives"
+  },
+  "1.Fabry.known_negatives": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, B2"
+  },
+  "1.Fabry.training_examples": {
+   "found": 2,
+   "reported": 2,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02); PROPOSED-CHANGES.md, B2"
+  },
+  "1.ncl13.with_a_training_example": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.NCL8_northern_epilepsy.known_positive_drugs": {
+   "found": [
+    "primidone"
+   ],
+   "reported": [
+    "primidone"
+   ],
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "1.NCL8_northern_epilepsy.known_negative_drugs": {
+   "found": [
+    "bethanechol",
+    "clozapine",
+    "mefloquine",
+    "metoclopramide"
+   ],
+   "reported": [
+    "bethanechol",
+    "clozapine",
+    "mefloquine",
+    "metoclopramide"
+   ],
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.2 (EC-02)"
+  },
+  "2a.CLN2.cerliponase_alfa.rank_drug": {
+   "found": 1335,
+   "reported": 1335,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2a.CLN2.drugs_ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2a.CLN2.cerliponase_alfa.treat_score": {
+   "found": 8.398255886277184e-06,
+   "reported": 8.4e-06,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3: 'treats' score 0.0000084"
+  },
+  "2a.CLN2.cerliponase_alfa.not_treat_score": {
+   "found": 6.444990958698327e-07,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2a.CLN2.cerliponase_alfa.unknown_score": {
+   "found": 0.9999909400939941,
+   "reported": 0.99999,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3: 'unknown' score 0.99999"
+  },
+  "2a.CLN2.cerliponase_alfa.ec_indications_list_on_label": {
+   "found": true,
+   "reported": true,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2a.CLN2.cerliponase_alfa.ec_indications_list": {
+   "found": true,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2a.CLN2.cerliponase_alfa.is_known_positive": {
+   "found": false,
+   "reported": false,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2a.CLN2.cerliponase_alfa.is_known_negative": {
+   "found": false,
+   "reported": false,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2a.CLN2.cerliponase_alfa.other_flags_set": {
+   "found": [],
+   "reported": null,
+   "status": "NEW"
+  },
+  "2a.CLN2.cerliponase_alfa.training_rows_for_pair": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): 'the pair is not a training example'"
+  },
+  "2a.CLN3.cerliponase_alfa.rank_drug": {
+   "found": 812,
+   "reported": 812,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3"
+  },
+  "2a.CLN3.drugs_ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 1,748 drugs ranked for each NCL"
+  },
+  "2a.indications_list.rows_for_any_of_the_13_ncls": {
+   "found": 1,
+   "reported": 1,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3: 'the only row for any NCL'"
+  },
+  "2a.indications_list.rows_naming_ceroid_lipofuscinosis": {
+   "found": 1,
+   "reported": 1,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3: 'the only row for any NCL'"
+  },
+  "2a.indications_list.rows_for_CLN3": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3: 'The indications list has no CLN3 row for any drug'"
+  },
+  "2b.Niemann_Pick_C.levacetylleucine.rank_drug": {
+   "found": 915,
+   "reported": 915,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2b.Niemann_Pick_C.levacetylleucine.on_label_flag": {
+   "found": true,
+   "reported": true,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): 'on-label in the indications list'"
+  },
+  "2b.Niemann_Pick_C.levacetylleucine.training_rows_for_pair": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): 'not a training example'"
+  },
+  "2b.Niemann_Pick_C1.levacetylleucine.rank_drug": {
+   "found": 1312,
+   "reported": 1312,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2b.Niemann_Pick_C1.levacetylleucine.on_label_flag": {
+   "found": false,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2b.Niemann_Pick_C1.levacetylleucine.training_rows_for_pair": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2b.Niemann_Pick_C.arimoclomol.rank_drug": {
+   "found": 811,
+   "reported": 811,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-12): '915 and 811' for the type C term"
+  },
+  "2b.Niemann_Pick_C1.arimoclomol.rank_drug": {
+   "found": 1512,
+   "reported": 1512,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-12)"
+  },
+  "2b.Niemann_Pick_C.miglustat.rank_drug": {
+   "found": null,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2b.Niemann_Pick_C1.miglustat.rank_drug": {
+   "found": 424,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2b.Niemann_Pick_C.drugs_ranked": {
+   "found": 1744,
+   "reported": 1744,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): '915 of 1,744' for the type C term"
+  },
+  "2b.Niemann_Pick_C1.drugs_ranked": {
+   "found": 1748,
+   "reported": 1748,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): '1,312 of 1,748' for type C1"
+  },
+  "2c.scores.on_label_flag": {
+   "found": 1132,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.scores.off_label_flag": {
+   "found": 493,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.scores.either_flag": {
+   "found": 1625,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.scores.both_flags": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.scores.on_label_flag_and_known_positive": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.scores.on_label_flag_and_known_negative": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.scores.off_label_flag_and_known_positive": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.scores.off_label_flag_and_known_negative": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.list.rows": {
+   "found": 2780,
+   "reported": 2780,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1, Table 1: 'About 2,780' pairs"
+  },
+  "2c.list.distinct_rows": {
+   "found": 2780,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.list.on_label_rows": {
+   "found": 2034,
+   "reported": 2034,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3: '2,034 on-label pairs'"
+  },
+  "2c.list.off_label_rows": {
+   "found": 746,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.list.marked_both": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.list.marked_neither": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.list.both_ranked_and_training_example": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.list.on_label_ranked_without_the_flag": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.list.off_label_ranked_without_the_flag": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.list.conflicting_labels": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.list.flagged_rows_with_no_list_row": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label.known_positive": {
+   "found": 833,
+   "reported": 833,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3"
+  },
+  "2c.on_label.known_negative": {
+   "found": 6,
+   "reported": 6,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-13); PROPOSED-CHANGES.md, B1"
+  },
+  "2c.on_label.ranked_not_training_example": {
+   "found": 1132,
+   "reported": 1132,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2c.on_label.absent_drug_not_scored": {
+   "found": 56,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label.absent_pair_not_in_file": {
+   "found": 7,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.off_label.known_positive": {
+   "found": 219,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.off_label.known_negative": {
+   "found": 3,
+   "reported": 3,
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, B1 (FINDINGS.md, EC-13): three off-label pairs are known negatives"
+  },
+  "2c.off_label.ranked_not_training_example": {
+   "found": 493,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.off_label.absent_drug_not_scored": {
+   "found": 27,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.off_label.absent_pair_not_in_file": {
+   "found": 4,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.rank.pairs": {
+   "found": 1132,
+   "reported": 1132,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2c.on_label_not_taught.rank.best": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.rank.quartile_1": {
+   "found": 45.75,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.rank.median": {
+   "found": 230.0,
+   "reported": 230,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): middle rank 230"
+  },
+  "2c.on_label_not_taught.rank.quartile_3": {
+   "found": 606.0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.rank.worst": {
+   "found": 1716,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.rank.in_top_100": {
+   "found": 392,
+   "reported": 392,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2c.on_label_not_taught.rank.in_bottom_half": {
+   "found": 165,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.rank_histogram.pairs_in_all_bins": {
+   "found": 1132,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.rank_histogram.pairs_in_first_bin": {
+   "found": 392,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.cerliponase_alfa_CLN2.rank_drug": {
+   "found": 1335,
+   "reported": 1335,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.cerliponase_alfa_CLN2.is_itself_one_of_the_pairs": {
+   "found": true,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.cerliponase_alfa_CLN2.pairs_at_this_rank_or_worse": {
+   "found": 44,
+   "reported": 44,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.cerliponase_alfa_CLN2.share": {
+   "found": 0.038869257950530034,
+   "reported": 0.04,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): '44 (4%)'"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.levacetylleucine_Niemann_Pick_C.rank_drug": {
+   "found": 915,
+   "reported": 915,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.levacetylleucine_Niemann_Pick_C.is_itself_one_of_the_pairs": {
+   "found": true,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.levacetylleucine_Niemann_Pick_C.pairs_at_this_rank_or_worse": {
+   "found": 153,
+   "reported": 153,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03)"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.levacetylleucine_Niemann_Pick_C.share": {
+   "found": 0.1351590106007067,
+   "reported": 0.14,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): '153 (14%)'"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.levacetylleucine_Niemann_Pick_C1.rank_drug": {
+   "found": 1312,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.levacetylleucine_Niemann_Pick_C1.is_itself_one_of_the_pairs": {
+   "found": false,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.levacetylleucine_Niemann_Pick_C1.pairs_at_this_rank_or_worse": {
+   "found": 48,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.on_label_not_taught.at_or_worse_than.levacetylleucine_Niemann_Pick_C1.share": {
+   "found": 0.04240282685512368,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.lysosomal_terms.terms": {
+   "found": 185,
+   "reported": 185,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 2.1: the 185 MONDO terms under 'lysosomal storage disease'"
+  },
+  "2c.lysosomal_terms.in_disease_list": {
+   "found": 185,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.lysosomal_terms.with_ranked_rows": {
+   "found": 165,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.lysosomal_terms.with_a_known_positive": {
+   "found": 16,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.lysosomal_terms.with_a_training_example": {
+   "found": 16,
+   "reported": null,
+   "status": "NEW"
+  },
+  "2c.lysosomal.on_label_pairs": {
+   "found": 25,
+   "reported": 25,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3; PROPOSED-CHANGES.md, B3"
+  },
+  "2c.lysosomal.on_label_pairs_known_positive": {
+   "found": 6,
+   "reported": 6,
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, B3: '6 that are training examples'"
+  },
+  "2c.lysosomal.on_label_pairs_not_known_positive": {
+   "found": 19,
+   "reported": 19,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03); PROPOSED-CHANGES.md, B3"
+  },
+  "3.tied_ranks_within_a_disease": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl.pairs": {
+   "found": 78,
+   "reported": 78,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1 (EC-01)"
+  },
+  "3.ncl.min": {
+   "found": 0.7139917139006667,
+   "reported": 0.71,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl.median": {
+   "found": 0.7861424975610896,
+   "reported": 0.79,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl.max": {
+   "found": 0.8540946691260414,
+   "reported": 0.85,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl.min_pair": {
+   "found": "CLN2|CLN13",
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl.max_pair": {
+   "found": "CLN7|CLN11",
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl.largest_gap_between_the_two_rules": {
+   "found": 0.0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.Dravet.median_spearman": {
+   "found": 0.7758737885781978,
+   "reported": 0.78,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl_vs.Dravet.median_report_rule": {
+   "found": 0.7758888268640908,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.Niemann_Pick_C1.median_spearman": {
+   "found": 0.7298118538664453,
+   "reported": 0.73,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl_vs.Niemann_Pick_C1.median_report_rule": {
+   "found": 0.7298118538664453,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.Pompe.median_spearman": {
+   "found": 0.5551704100918605,
+   "reported": 0.56,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl_vs.Pompe.median_report_rule": {
+   "found": 0.5551704100918605,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.Fabry.median_spearman": {
+   "found": 0.5027956603621279,
+   "reported": 0.5,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl_vs.Fabry.median_report_rule": {
+   "found": 0.5028023030116655,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.asthma.median_spearman": {
+   "found": 0.36990558766710263,
+   "reported": 0.37,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl_vs.asthma.median_report_rule": {
+   "found": 0.36985656474607465,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.Gaucher_type_1.median_spearman": {
+   "found": 0.21600748685786755,
+   "reported": 0.22,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl_vs.Gaucher_type_1.median_report_rule": {
+   "found": 0.21600963371126838,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.epilepsy.median_spearman": {
+   "found": 0.15832171365551023,
+   "reported": 0.16,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.1, Table 3 (EC-01)"
+  },
+  "3.ncl_vs.epilepsy.median_report_rule": {
+   "found": 0.15499334073764867,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.NCL_group.median_spearman": {
+   "found": 0.7528272496896473,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.NCL_group.median_report_rule": {
+   "found": 0.7528272496896473,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.Niemann_Pick_C.median_spearman": {
+   "found": 0.6478591628264473,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.Niemann_Pick_C.median_report_rule": {
+   "found": 0.6478823868955581,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.type_2_diabetes.median_spearman": {
+   "found": 0.36282392718642703,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.ncl_vs.type_2_diabetes.median_report_rule": {
+   "found": 0.3628307767672666,
+   "reported": null,
+   "status": "NEW"
+  },
+  "3.cln3.first_15": {
+   "found": [
+    "Valproic acid",
+    "Bromocriptine",
+    "Prednisone",
+    "Selegiline",
+    "Carbamazepine",
+    "Riluzole",
+    "Thalidomide",
+    "Lorazepam",
+    "Risperidone",
+    "Clonidine",
+    "Lamotrigine",
+    "Clozapine",
+    "Acetazolamide",
+    "Hydrocortisone",
+    "Dexamethasone"
+   ],
+   "reported": null,
+   "status": "NEW"
+  },
+  "4a.cerliponase_alfa.nodes": {
+   "found": 3,
+   "reported": 3,
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A1: 'The drug has three nodes in the graph'"
+  },
+  "4a.cerliponase_alfa.links_to_CLN3": {
+   "found": 2,
+   "reported": 2,
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A1 (FINDINGS.md, EC-13): a 'treats' link in both directions"
+  },
+  "4a.cerliponase_alfa.links_to_CLN3.sources": {
+   "found": [
+    "infores:primekg"
+   ],
+   "reported": [
+    "infores:primekg"
+   ],
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A1 (FINDINGS.md, EC-13)"
+  },
+  "4a.cerliponase_alfa.links_to_CLN2": {
+   "found": 4,
+   "reported": null,
+   "status": "NEW"
+  },
+  "4a.cerliponase_alfa.links_to_CLN2.sources": {
+   "found": [
+    "infores:drugcentral",
+    "infores:primekg",
+    "infores:semmeddb"
+   ],
+   "reported": null,
+   "status": "NEW"
+  },
+  "4a.cerliponase_alfa.links_to_CLN3.predicates": {
+   "found": [
+    "biolink:treats"
+   ],
+   "reported": [
+    "biolink:treats"
+   ],
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A1 (FINDINGS.md, EC-13)"
+  },
+  "4a.cerliponase_alfa.links_to_CLN3.on_the_node_scored": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A1: the scored node has 'no link to CLN3'"
+  },
+  "4a.cerliponase_alfa.drugcentral_applied_to_treat_CLN2": {
+   "found": 1,
+   "reported": 1,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3: an 'applied to treat' link from DrugCentral"
+  },
+  "4a.cerliponase_alfa.diseases_with_a_treats_link": {
+   "found": 19,
+   "reported": 19,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.8 (EC-13); PROPOSED-CHANGES.md, A1"
+  },
+  "4a.cerliponase_alfa.of_the_13_ncls_with_a_treats_link": {
+   "found": [
+    "CLN1",
+    "CLN2",
+    "CLN3",
+    "CLN4",
+    "CLN5",
+    "CLN6",
+    "CLN7",
+    "CLN8",
+    "CLN10",
+    "CLN11",
+    "CLN13"
+   ],
+   "reported": [
+    "CLN1",
+    "CLN2",
+    "CLN3",
+    "CLN4",
+    "CLN5",
+    "CLN6",
+    "CLN7",
+    "CLN8",
+    "CLN10",
+    "CLN11",
+    "CLN13"
+   ],
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A1"
+  },
+  "4b.cycloserine.known_positive_for_gaucher_terms": {
+   "found": 6,
+   "reported": 6,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.8 (EC-13); PROPOSED-CHANGES.md, A2"
+  },
+  "4b.cycloserine.gaucher_terms": {
+   "found": [
+    "MONDO:0009265",
+    "MONDO:0009266",
+    "MONDO:0009267",
+    "MONDO:0011945",
+    "MONDO:0012517",
+    "MONDO:0018150"
+   ],
+   "reported": [
+    "MONDO:0009265",
+    "MONDO:0009266",
+    "MONDO:0009267",
+    "MONDO:0011945",
+    "MONDO:0012517",
+    "MONDO:0018150"
+   ],
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A2"
+  },
+  "4b.cycloserine.known_positive_for_gaucher_type_1": {
+   "found": true,
+   "reported": true,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.8 (EC-13); PROPOSED-CHANGES.md, A2"
+  },
+  "4b.gaucher_terms_in_disease_list": {
+   "found": 8,
+   "reported": null,
+   "status": "NEW"
+  },
+  "4c.drug_list.entries_mentioning_agalsidase": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "4c.drug_list.entries_named_agalsidase_beta": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.8 (EC-13); PROPOSED-CHANGES.md, A3: no drug-list entry of its own"
+  },
+  "4c.drug_list.entry_with_both.id": {
+   "found": "EC:00033",
+   "reported": "EC:00033",
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.8 (EC-13); PROPOSED-CHANGES.md, A3"
+  },
+  "4c.drug_list.entry_with_both.name": {
+   "found": "Agalsidase alfa",
+   "reported": "Agalsidase alfa",
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A3"
+  },
+  "4c.drug_list.entry_with_both.synonyms": {
+   "found": [
+    "Recombinant human alpha-galactosidase a",
+    "Alpha galactosidase",
+    "Agalsidase beta"
+   ],
+   "reported": null,
+   "status": "NEW"
+  },
+  "4c.drug_list.entry_with_both.aggregated_with": {
+   "found": [],
+   "reported": [],
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A3: 'an empty aggregated_with field'"
+  },
+  "4c.drug_list.entry_with_both.approved_usa": {
+   "found": "NOT_APPROVED",
+   "reported": "NOT_APPROVED",
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A3"
+  },
+  "4c.indications_list.drug_names_for_that_entry": {
+   "found": [
+    "Agalsidase beta"
+   ],
+   "reported": [
+    "Agalsidase beta"
+   ],
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A3"
+  },
+  "4d.olipudase_alfa.indications_rows": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "4d.olipudase_alfa.listed_diseases": {
+   "found": [
+    "achondroplasia"
+   ],
+   "reported": [
+    "achondroplasia"
+   ],
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.8 (EC-13); PROPOSED-CHANGES.md, A4, Table A4"
+  },
+  "4d.olipudase_alfa.rows_whose_disease_the_graph_does_not_say_it_treats": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "4d.olipudase_alfa.graph_says_it_treats": {
+   "found": [
+    "Niemann-pick disease type a",
+    "Niemann-pick disease type b"
+   ],
+   "reported": [
+    "Niemann-pick disease type a",
+    "Niemann-pick disease type b"
+   ],
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A4: the graph's DrugCentral links use types A and B"
+  },
+  "4d.pegunigalsidase_alfa.indications_rows": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "4d.pegunigalsidase_alfa.listed_diseases": {
+   "found": [
+    "factor XIII, A subunit, deficiency of"
+   ],
+   "reported": [
+    "factor XIII, A subunit, deficiency of"
+   ],
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.8 (EC-13); PROPOSED-CHANGES.md, A4, Table A4"
+  },
+  "4d.pegunigalsidase_alfa.rows_whose_disease_the_graph_does_not_say_it_treats": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "4d.pegunigalsidase_alfa.graph_says_it_treats": {
+   "found": [
+    "Fabry disease"
+   ],
+   "reported": [
+    "Fabry disease"
+   ],
+   "status": "MATCH",
+   "reported_in": "PROPOSED-CHANGES.md, A4: the graph's DrugCentral links have the right disease"
+  },
+  "4d.rows_sharing_the_suspect_diseases": {
+   "found": 6,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.levacetylleucine.nodes": {
+   "found": 2,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.levacetylleucine.scored_node.links": {
+   "found": 18,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.levacetylleucine.scored_node.links_to_Niemann_Pick_C": {
+   "found": 1,
+   "reported": 1,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): one text-mined 'associated with' link"
+  },
+  "5.levacetylleucine.scored_node.links_to_Niemann_Pick_C1": {
+   "found": 0,
+   "reported": 0,
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.3 (EC-03): 'no link from it to type C1'"
+  },
+  "5.levacetylleucine.other_node.CHEBI:17786.links": {
+   "found": 19,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.levacetylleucine.other_node.CHEBI:17786.links_to_Niemann_Pick_C": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.levacetylleucine.other_node.CHEBI:17786.links_to_Niemann_Pick_C1": {
+   "found": 0,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.arimoclomol.nodes": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.arimoclomol.scored_node.links": {
+   "found": 108,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.arimoclomol.scored_node.links_to_Niemann_Pick_C": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.arimoclomol.scored_node.links_to_Niemann_Pick_C1": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.miglustat.nodes": {
+   "found": 1,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.miglustat.scored_node.links": {
+   "found": 755,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.miglustat.scored_node.links_to_Niemann_Pick_C": {
+   "found": 6,
+   "reported": null,
+   "status": "NEW"
+  },
+  "5.miglustat.scored_node.links_to_Niemann_Pick_C1": {
+   "found": 3,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN1.links": {
+   "found": 450,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN1.highest_pmid": {
+   "found": 29950674,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN2.links": {
+   "found": 524,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN2.highest_pmid": {
+   "found": 37922835,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN3.links": {
+   "found": 753,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN3.highest_pmid": {
+   "found": 37433263,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN4.links": {
+   "found": 431,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN4.highest_pmid": {
+   "found": 31919451,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN5.links": {
+   "found": 428,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN5.highest_pmid": {
+   "found": 38261932,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN6.links": {
+   "found": 437,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN6.highest_pmid": {
+   "found": 34469751,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN7.links": {
+   "found": 432,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN7.highest_pmid": {
+   "found": 36972931,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN8.links": {
+   "found": 416,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN8.highest_pmid": {
+   "found": 33694307,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN10.links": {
+   "found": 431,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN10.highest_pmid": {
+   "found": 34077633,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN11.links": {
+   "found": 384,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN11.highest_pmid": {
+   "found": 23338682,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN12.links": {
+   "found": 105,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN12.highest_pmid": {
+   "found": null,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN13.links": {
+   "found": 413,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN13.highest_pmid": {
+   "found": 36387050,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN14.links": {
+   "found": 431,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN14.highest_pmid": {
+   "found": 33767136,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN3_gene.links": {
+   "found": 2166,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.CLN3_gene.highest_pmid": {
+   "found": 38895469,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.highest_pmid_over_the_14_nodes": {
+   "found": 38895469,
+   "reported": null,
+   "status": "NEW"
+  },
+  "6.node_with_the_highest_pmid": {
+   "found": "CLN3_gene",
+   "reported": "CLN3_gene",
+   "status": "MATCH",
+   "reported_in": "REPORT.md, section 3.6 (EC-16): the newest cited paper is on the CLN3 gene node"
+  }
+ },
+ "records": {
+  "1.per_disease": [
+   {
+    "label": "CLN1",
+    "disease_id": "MONDO:0009744",
+    "disease_name": "Neuronal ceroid lipofuscinosis 1",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN2",
+    "disease_id": "MONDO:0008769",
+    "disease_name": "Neuronal ceroid lipofuscinosis 2",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN3",
+    "disease_id": "MONDO:0008767",
+    "disease_name": "Neuronal ceroid lipofuscinosis 3",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN4",
+    "disease_id": "MONDO:0008083",
+    "disease_name": "Ceroid lipofuscinosis, neuronal, 4 (kufs type)",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN5",
+    "disease_id": "MONDO:0009745",
+    "disease_name": "Neuronal ceroid lipofuscinosis 5",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN6",
+    "disease_id": "MONDO:0011144",
+    "disease_name": "Ceroid lipofuscinosis, neuronal, 6a",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN7",
+    "disease_id": "MONDO:0012588",
+    "disease_name": "Neuronal ceroid lipofuscinosis 7",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN8",
+    "disease_id": "MONDO:0010830",
+    "disease_name": "Neuronal ceroid lipofuscinosis 8",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN10",
+    "disease_id": "MONDO:0012414",
+    "disease_name": "Neuronal ceroid lipofuscinosis 10",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN11",
+    "disease_id": "MONDO:0013866",
+    "disease_name": "Neuronal ceroid lipofuscinosis 11",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN12",
+    "disease_id": "MONDO:0017809",
+    "disease_name": "Parkinsonism due to atp13a2 deficiency",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN13",
+    "disease_id": "MONDO:0014147",
+    "disease_name": "Neuronal ceroid lipofuscinosis 13",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "CLN14",
+    "disease_id": "MONDO:0012721",
+    "disease_name": "Progressive myoclonic epilepsy type 3",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "NCL_group",
+    "disease_id": "MONDO:0016295",
+    "disease_name": "Neuronal ceroid lipofuscinosis",
+    "rows": 1748,
+    "ranked": 1748,
+    "known_positives": 0,
+    "known_negatives": 0,
+    "training_examples": 0
+   },
+   {
+    "label": "NCL8_northern_epilepsy",
+    "disease_id": "MONDO:0012391",
+    "disease_name": "Neuronal ceroid lipofuscinosis 8 northern epilepsy variant",
+    "rows": 1749,
+    "ranked": 1744,
+    "known_positives": 1,
+    "known_negatives": 4,
+    "training_examples": 5
+   },
+   {
+    "label": "type_2_diabetes",
+    "disease_id": "MONDO:0005148",
+    "disease_name": "Type 2 diabetes mellitus",
+    "rows": 1808,
+    "ranked": 1698,
+    "known_positives": 89,
+    "known_negatives": 21,
+    "training_examples": 110
+   },
+   {
+    "label": "epilepsy",
+    "disease_id": "MONDO:0005027",
+    "disease_name": "Epilepsy",
+    "rows": 1864,
+    "ranked": 1561,
+    "known_positives": 27,
+    "known_negatives": 276,
+    "training_examples": 303
+   },
+   {
+    "label": "Gaucher_type_1",
+    "disease_id": "MONDO:0009265",
+    "disease_name": "Gaucher disease type i",
+    "rows": 1749,
+    "ranked": 1745,
+    "known_positives": 4,
+    "known_negatives": 0,
+    "training_examples": 4
+   },
+   {
+    "label": "Fabry",
+    "disease_id": "MONDO:0010526",
+    "disease_name": "Fabry disease",
+    "rows": 1749,
+    "ranked": 1747,
+    "known_positives": 2,
+    "known_negatives": 0,
+    "training_examples": 2
+   }
+  ],
+  "1.training_rows_listed": [
+   {
+    "label": "Fabry",
+    "disease_id": "MONDO:0010526",
+    "drug_id": "CHEBI:83353",
+    "drug_name": "Eliglustat Tartrate",
+    "label_given": "known positive"
+   },
+   {
+    "label": "Fabry",
+    "disease_id": "MONDO:0010526",
+    "drug_id": "CHEBI:135923",
+    "drug_name": "Migalastat",
+    "label_given": "known positive"
+   },
+   {
+    "label": "Gaucher_type_1",
+    "disease_id": "MONDO:0009265",
+    "drug_id": "UNII:27T56C7KK0",
+    "drug_name": "ALGLUCERASE",
+    "label_given": "known positive"
+   },
+   {
+    "label": "Gaucher_type_1",
+    "disease_id": "MONDO:0009265",
+    "drug_id": "CHEBI:40009",
+    "drug_name": "Cycloserine",
+    "label_given": "known positive"
+   },
+   {
+    "label": "Gaucher_type_1",
+    "disease_id": "MONDO:0009265",
+    "drug_id": "UNII:0R4NLX88O4",
+    "drug_name": "Taliglucerase alfa",
+    "label_given": "known positive"
+   },
+   {
+    "label": "Gaucher_type_1",
+    "disease_id": "MONDO:0009265",
+    "drug_id": "UNII:23HYE36B0I",
+    "drug_name": "Velaglucerase alfa",
+    "label_given": "known positive"
+   },
+   {
+    "label": "NCL8_northern_epilepsy",
+    "disease_id": "MONDO:0012391",
+    "drug_id": "CHEBI:8412",
+    "drug_name": "Primidone",
+    "label_given": "known positive"
+   },
+   {
+    "label": "NCL8_northern_epilepsy",
+    "disease_id": "MONDO:0012391",
+    "drug_id": "CHEBI:3084",
+    "drug_name": "Bethanechol",
+    "label_given": "known negative"
+   },
+   {
+    "label": "NCL8_northern_epilepsy",
+    "disease_id": "MONDO:0012391",
+    "drug_id": "CHEBI:3766",
+    "drug_name": "Clozapine",
+    "label_given": "known negative"
+   },
+   {
+    "label": "NCL8_northern_epilepsy",
+    "disease_id": "MONDO:0012391",
+    "drug_id": "CHEBI:107736",
+    "drug_name": "Metoclopramide",
+    "label_given": "known negative"
+   },
+   {
+    "label": "NCL8_northern_epilepsy",
+    "disease_id": "MONDO:0012391",
+    "drug_id": "CHEBI:63609",
+    "drug_name": "mefloquine",
+    "label_given": "known negative"
+   }
+  ],
+  "2a.cerliponase_alfa.CLN2.row": {
+   "label": "CLN2",
+   "source": "UNII:X8R2D92QP1",
+   "target": "MONDO:0008769",
+   "source_ec_id": "EC:00316",
+   "is_known_positive": false,
+   "is_known_negative": false,
+   "trial_sig_better": false,
+   "trial_non_sig_better": false,
+   "trial_sig_worse": false,
+   "trial_non_sig_worse": false,
+   "off_label": false,
+   "ec_indications_list_off_label": false,
+   "ec_indications_list_on_label": true,
+   "ec_indications_list": true,
+   "not treat score": 6.444990958698327e-07,
+   "untransformed_treat_score": 8.398255886277184e-06,
+   "unknown score": 0.9999909400939941,
+   "untransformed_rank": 18079382,
+   "quantile_rank": 0.5038589265646382,
+   "rank_drug": 1335,
+   "quantile_drug": 0.7637299771167048,
+   "rank_disease": 6568,
+   "quantile_disease": 0.2908640007085603,
+   "transformed_treat_score": 3.1170363595269985,
+   "rank": 19874538,
+   "y": null
+  },
+  "2a.cerliponase_alfa.CLN3.row": {
+   "label": "CLN3",
+   "source": "UNII:X8R2D92QP1",
+   "target": "MONDO:0008767",
+   "source_ec_id": "EC:00316",
+   "is_known_positive": false,
+   "is_known_negative": false,
+   "trial_sig_better": false,
+   "trial_non_sig_better": false,
+   "trial_sig_worse": false,
+   "trial_non_sig_worse": false,
+   "off_label": false,
+   "ec_indications_list_off_label": false,
+   "ec_indications_list_on_label": false,
+   "ec_indications_list": false,
+   "not treat score": 5.010099357605213e-06,
+   "untransformed_treat_score": 0.00028057536110281944,
+   "unknown score": 0.9997143745422363,
+   "untransformed_rank": 7257508,
+   "quantile_rank": 0.1530575960520677,
+   "rank_drug": 812,
+   "quantile_drug": 0.4645308924485126,
+   "rank_disease": 1359,
+   "quantile_disease": 0.06018333997608609,
+   "transformed_treat_score": 3.2782790233721864,
+   "rank": 6037303,
+   "y": null
+  },
+  "2a.cerliponase_alfa.indications_rows": [
+   {
+    "ec_id": "EC:00316",
+    "translator_id": "UNII:X8R2D92QP1",
+    "drugbank_id": "DB13173",
+    "drug_name": "Recombinant human cerliponase alfa",
+    "target": "MONDO:0008769",
+    "disease_name": "neuronal ceroid lipofuscinosis 2",
+    "on_label": true,
+    "off_label": false,
+    "__index_level_0__": 3090
+   }
+  ],
+  "2b.niemann_pick_rows": [
+   {
+    "drug": "Levacetylleucine",
+    "ec_id": "EC:00905",
+    "scores_id": "UMLS:C4547971",
+    "disease": "Niemann_Pick_C",
+    "rank_drug": 915,
+    "of": 1744,
+    "treat_score": 0.00033450740738771856,
+    "on_label_flag": true,
+    "indications_list": "on-label",
+    "training_example": "no"
+   },
+   {
+    "drug": "Levacetylleucine",
+    "ec_id": "EC:00905",
+    "scores_id": "UMLS:C4547971",
+    "disease": "Niemann_Pick_C1",
+    "rank_drug": 1312,
+    "of": 1748,
+    "treat_score": 7.76533215685049e-06,
+    "on_label_flag": false,
+    "indications_list": "no row",
+    "training_example": "no"
+   },
+   {
+    "drug": "Arimoclomol",
+    "ec_id": "EC:00107",
+    "scores_id": "UNII:EUT3557RT5",
+    "disease": "Niemann_Pick_C",
+    "rank_drug": 811,
+    "of": 1744,
+    "treat_score": 0.00046870202641002834,
+    "on_label_flag": true,
+    "indications_list": "on-label",
+    "training_example": "no"
+   },
+   {
+    "drug": "Arimoclomol",
+    "ec_id": "EC:00107",
+    "scores_id": "UNII:EUT3557RT5",
+    "disease": "Niemann_Pick_C1",
+    "rank_drug": 1512,
+    "of": 1748,
+    "treat_score": 2.783383024507202e-06,
+    "on_label_flag": false,
+    "indications_list": "no row",
+    "training_example": "no"
+   },
+   {
+    "drug": "Miglustat",
+    "ec_id": "EC:01055",
+    "scores_id": "CHEBI:50381",
+    "disease": "Niemann_Pick_C",
+    "rank_drug": null,
+    "of": 1744,
+    "treat_score": null,
+    "on_label_flag": null,
+    "indications_list": "off-label",
+    "training_example": "known positive"
+   },
+   {
+    "drug": "Miglustat",
+    "ec_id": "EC:01055",
+    "scores_id": "CHEBI:50381",
+    "disease": "Niemann_Pick_C1",
+    "rank_drug": 424,
+    "of": 1748,
+    "treat_score": 0.0005818703211843967,
+    "on_label_flag": false,
+    "indications_list": "no row",
+    "training_example": "no"
+   }
+  ],
+  "2b.niemann_pick_training_rows": [
+   {
+    "disease_id": "MONDO:0018982",
+    "drug_id": "CHEBI:50381",
+    "drug_name": "Miglustat",
+    "label_given": "known positive"
+   },
+   {
+    "disease_id": "MONDO:0018982",
+    "drug_id": "UNII:3A189DH42V",
+    "drug_name": "Alemtuzumab",
+    "label_given": "known negative"
+   },
+   {
+    "disease_id": "MONDO:0018982",
+    "drug_id": "CHEBI:28901",
+    "drug_name": "Busulfan",
+    "label_given": "known negative"
+   },
+   {
+    "disease_id": "MONDO:0018982",
+    "drug_id": "CHEBI:4027",
+    "drug_name": "Cyclophosphamide",
+    "label_given": "known negative"
+   }
+  ],
+  "2c.list_by_status": [
+   {
+    "marked": "on-label",
+    "status": "ranked, not a training example",
+    "pairs": 1132
+   },
+   {
+    "marked": "on-label",
+    "status": "known positive",
+    "pairs": 833
+   },
+   {
+    "marked": "on-label",
+    "status": "absent: the drug has no row in the scores file",
+    "pairs": 56
+   },
+   {
+    "marked": "on-label",
+    "status": "absent: the drug is scored, this pair is not in the file",
+    "pairs": 7
+   },
+   {
+    "marked": "on-label",
+    "status": "known negative",
+    "pairs": 6
+   },
+   {
+    "marked": "off-label",
+    "status": "ranked, not a training example",
+    "pairs": 493
+   },
+   {
+    "marked": "off-label",
+    "status": "known positive",
+    "pairs": 219
+   },
+   {
+    "marked": "off-label",
+    "status": "absent: the drug has no row in the scores file",
+    "pairs": 27
+   },
+   {
+    "marked": "off-label",
+    "status": "absent: the drug is scored, this pair is not in the file",
+    "pairs": 4
+   },
+   {
+    "marked": "off-label",
+    "status": "known negative",
+    "pairs": 3
+   }
+  ],
+  "2c.on_label_not_taught.rank_histogram": [
+   {
+    "from": 1,
+    "to": 100,
+    "pairs": 392
+   },
+   {
+    "from": 101,
+    "to": 200,
+    "pairs": 143
+   },
+   {
+    "from": 201,
+    "to": 300,
+    "pairs": 113
+   },
+   {
+    "from": 301,
+    "to": 400,
+    "pairs": 83
+   },
+   {
+    "from": 401,
+    "to": 500,
+    "pairs": 67
+   },
+   {
+    "from": 501,
+    "to": 600,
+    "pairs": 46
+   },
+   {
+    "from": 601,
+    "to": 700,
+    "pairs": 56
+   },
+   {
+    "from": 701,
+    "to": 800,
+    "pairs": 40
+   },
+   {
+    "from": 801,
+    "to": 900,
+    "pairs": 34
+   },
+   {
+    "from": 901,
+    "to": 1000,
+    "pairs": 42
+   },
+   {
+    "from": 1001,
+    "to": 1100,
+    "pairs": 30
+   },
+   {
+    "from": 1101,
+    "to": 1200,
+    "pairs": 19
+   },
+   {
+    "from": 1201,
+    "to": 1300,
+    "pairs": 16
+   },
+   {
+    "from": 1301,
+    "to": 1400,
+    "pairs": 12
+   },
+   {
+    "from": 1401,
+    "to": 1500,
+    "pairs": 23
+   },
+   {
+    "from": 1501,
+    "to": 1600,
+    "pairs": 5
+   },
+   {
+    "from": 1601,
+    "to": 1700,
+    "pairs": 7
+   },
+   {
+    "from": 1701,
+    "to": 1748,
+    "pairs": 4
+   }
+  ],
+  "2c.on_label_not_taught.reference_ranks": [
+   {
+    "drug": "Cerliponase alfa",
+    "disease": "CLN2",
+    "disease_id": "MONDO:0008769",
+    "rank_drug": 1335,
+    "is_itself_one_of_the_pairs": true,
+    "pairs_at_this_rank_or_worse": 44,
+    "of_pairs": 1132,
+    "share": 0.038869257950530034
+   },
+   {
+    "drug": "Levacetylleucine",
+    "disease": "Niemann_Pick_C",
+    "disease_id": "MONDO:0018982",
+    "rank_drug": 915,
+    "is_itself_one_of_the_pairs": true,
+    "pairs_at_this_rank_or_worse": 153,
+    "of_pairs": 1132,
+    "share": 0.1351590106007067
+   },
+   {
+    "drug": "Levacetylleucine",
+    "disease": "Niemann_Pick_C1",
+    "disease_id": "MONDO:0009757",
+    "rank_drug": 1312,
+    "is_itself_one_of_the_pairs": false,
+    "pairs_at_this_rank_or_worse": 48,
+    "of_pairs": 1132,
+    "share": 0.04240282685512368
+   }
+  ],
+  "2c.what_the_dataset_cards_say": {
+   "quotes": [
+    {
+     "where": "matrix-scores card, under the heading 'Ground Truth Labels'",
+     "quote": "These flags indicate whether a drug-disease pair appears in curated reference datasets used during model training and evaluation."
+    },
+    {
+     "where": "matrix-scores card, column is_known_positive",
+     "quote": "`true` if this pair is a confirmed drug-disease treatment association in the training data"
+    },
+    {
+     "where": "matrix-scores card, column ec_indications_list_on_label",
+     "quote": "`true` if the pair appears as an on-label indication in the Every Cure indications list"
+    },
+    {
+     "where": "indications-list card, summary",
+     "quote": "The Every Cure Indications List is a manually curated list of on-label and off-label indications used by the MATRIX project for drug repurposing predictions."
+    }
+   ],
+   "summary": "Neither card says whether the listed pairs are meant to be training examples, or are held out from training on purpose, for evaluation. The cards say nothing either way."
+  },
+  "2c.listed_pairs_labeled_known_negative": [
+   {
+    "list_row": 412,
+    "ec_id": "EC:00172",
+    "drug_name": "Bendamustine",
+    "scores_id": "CHEBI:135515",
+    "target": "MONDO:0100280",
+    "disease_name": "Waldenstrom macroglobulinemia",
+    "marked": "on-label",
+    "status": "known negative"
+   },
+   {
+    "list_row": 1343,
+    "ec_id": "EC:00601",
+    "drug_name": "Epinephrine",
+    "scores_id": "CHEBI:28918",
+    "target": "MONDO:0004979",
+    "disease_name": "asthma",
+    "marked": "on-label",
+    "status": "known negative"
+   },
+   {
+    "list_row": 2387,
+    "ec_id": "EC:00933",
+    "drug_name": "Liothyronine",
+    "scores_id": "CHEBI:18258",
+    "target": "MONDO:0004425",
+    "disease_name": "hyperthyroidism",
+    "marked": "on-label",
+    "status": "known negative"
+   },
+   {
+    "list_row": 2191,
+    "ec_id": "EC:00959",
+    "drug_name": "Lubiprostone",
+    "scores_id": "UNII:7662KG2R6K",
+    "target": "MONDO:0005052",
+    "disease_name": "irritable bowel syndrome",
+    "marked": "on-label",
+    "status": "known negative"
+   },
+   {
+    "list_row": 2327,
+    "ec_id": "EC:01027",
+    "drug_name": "Methscopolamine",
+    "scores_id": "CHEBI:135361",
+    "target": "MONDO:0004247",
+    "disease_name": "Peptic Ulcer Disease",
+    "marked": "on-label",
+    "status": "known negative"
+   },
+   {
+    "list_row": 2463,
+    "ec_id": "EC:01109",
+    "drug_name": "Natalizumab",
+    "scores_id": "UNII:3JB47N2Q2P",
+    "target": "MONDO:0005314",
+    "disease_name": "relapsing-remitting multiple sclerosis",
+    "marked": "on-label",
+    "status": "known negative"
+   },
+   {
+    "list_row": 75,
+    "ec_id": "EC:00041",
+    "drug_name": "Alemtuzumab",
+    "scores_id": "UNII:3A189DH42V",
+    "target": "MONDO:0015909",
+    "disease_name": "aplastic anemia",
+    "marked": "off-label",
+    "status": "known negative"
+   },
+   {
+    "list_row": 1765,
+    "ec_id": "EC:00785",
+    "drug_name": "Hydrochlorothiazide",
+    "scores_id": "CHEBI:5778",
+    "target": "MONDO:0957318",
+    "disease_name": "nephrolithiasis, calcium oxalate",
+    "marked": "off-label",
+    "status": "known negative"
+   },
+   {
+    "list_row": 2146,
+    "ec_id": "EC:00938",
+    "drug_name": "Lithium",
+    "scores_id": "CHEBI:6504",
+    "target": "MONDO:0002009",
+    "disease_name": "major depressive disorder",
+    "marked": "off-label",
+    "status": "known negative"
+   }
+  ],
+  "2c.lysosomal_on_label_pairs": [
+   {
+    "list_row": 70,
+    "ec_id": "EC:00033",
+    "drug_name": "Agalsidase beta",
+    "target": "MONDO:0010526",
+    "disease_name": "Fabry disease",
+    "status": "ranked, not a training example",
+    "rank_drug": 358
+   },
+   {
+    "list_row": 1851,
+    "ec_id": "EC:00818",
+    "drug_name": "Imiglucerase",
+    "target": "MONDO:0018150",
+    "disease_name": "Gaucher disease",
+    "status": "ranked, not a training example",
+    "rank_drug": 516
+   },
+   {
+    "list_row": 3533,
+    "ec_id": "EC:01558",
+    "drug_name": "Taliglucerase alfa",
+    "target": "MONDO:0018150",
+    "disease_name": "Gaucher disease",
+    "status": "ranked, not a training example",
+    "rank_drug": 574
+   },
+   {
+    "list_row": 3992,
+    "ec_id": "EC:01729",
+    "drug_name": "Velaglucerase alfa",
+    "target": "MONDO:0018150",
+    "disease_name": "Gaucher disease",
+    "status": "ranked, not a training example",
+    "rank_drug": 894
+   },
+   {
+    "list_row": 2379,
+    "ec_id": "EC:01055",
+    "drug_name": "Miglustat",
+    "target": "MONDO:0009265",
+    "disease_name": "Gaucher disease type I",
+    "status": "ranked, not a training example",
+    "rank_drug": 58
+   },
+   {
+    "list_row": 2023,
+    "ec_id": "EC:00884",
+    "drug_name": "Laronidase",
+    "target": "MONDO:0011758",
+    "disease_name": "Hurler syndrome",
+    "status": "ranked, not a training example",
+    "rank_drug": 947
+   },
+   {
+    "list_row": 2024,
+    "ec_id": "EC:00884",
+    "drug_name": "Laronidase",
+    "target": "MONDO:0011759",
+    "disease_name": "Hurler-Scheie syndrome",
+    "status": "ranked, not a training example",
+    "rank_drug": 651
+   },
+   {
+    "list_row": 216,
+    "ec_id": "EC:00107",
+    "drug_name": "Arimoclomol",
+    "target": "MONDO:0018982",
+    "disease_name": "Niemann-Pick disease type C",
+    "status": "ranked, not a training example",
+    "rank_drug": 811
+   },
+   {
+    "list_row": 2080,
+    "ec_id": "EC:00905",
+    "drug_name": "Levacetylleucine",
+    "target": "MONDO:0018982",
+    "disease_name": "Niemann-Pick disease type C",
+    "status": "ranked, not a training example",
+    "rank_drug": 915
+   },
+   {
+    "list_row": 2025,
+    "ec_id": "EC:00884",
+    "drug_name": "Laronidase",
+    "target": "MONDO:0011760",
+    "disease_name": "Scheie syndrome",
+    "status": "ranked, not a training example",
+    "rank_drug": 932
+   },
+   {
+    "list_row": 3995,
+    "ec_id": "EC:01730",
+    "drug_name": "Velmanase alfa",
+    "target": "MONDO:0009561",
+    "disease_name": "alpha-mannosidosis",
+    "status": "ranked, not a training example",
+    "rank_drug": 934
+   },
+   {
+    "list_row": 812,
+    "ec_id": "EC:00322",
+    "drug_name": "Chenodeoxycholic acid",
+    "target": "MONDO:0008948",
+    "disease_name": "cerebrotendinous xanthomatosis",
+    "status": "ranked, not a training example",
+    "rank_drug": 715
+   },
+   {
+    "list_row": 321,
+    "ec_id": "EC:00136",
+    "drug_name": "Avalglucosidase alfa",
+    "target": "MONDO:0009290",
+    "disease_name": "glycogen storage disease II",
+    "status": "ranked, not a training example",
+    "rank_drug": 1433
+   },
+   {
+    "list_row": 2381,
+    "ec_id": "EC:01055",
+    "drug_name": "Miglustat",
+    "target": "MONDO:0009290",
+    "disease_name": "glycogen storage disease II",
+    "status": "ranked, not a training example",
+    "rank_drug": 264
+   },
+   {
+    "list_row": 875,
+    "ec_id": "EC:00347",
+    "drug_name": "Cipaglucosidase alfa",
+    "target": "MONDO:0018485",
+    "disease_name": "glycogen storage disease due to acid maltase deficiency, late-onset",
+    "status": "ranked, not a training example",
+    "rank_drug": 959
+   },
+   {
+    "list_row": 3295,
+    "ec_id": "EC:01465",
+    "drug_name": "Sebelipase alfa",
+    "target": "MONDO:0800449",
+    "disease_name": "lysosomal acid lipase deficiency",
+    "status": "ranked, not a training example",
+    "rank_drug": 472
+   },
+   {
+    "list_row": 4034,
+    "ec_id": "EC:01738",
+    "drug_name": "Vestronidase alfa",
+    "target": "MONDO:0009662",
+    "disease_name": "mucopolysaccharidosis type 7",
+    "status": "ranked, not a training example",
+    "rank_drug": 1447
+   },
+   {
+    "list_row": 3090,
+    "ec_id": "EC:00316",
+    "drug_name": "Recombinant human cerliponase alfa",
+    "target": "MONDO:0008769",
+    "disease_name": "neuronal ceroid lipofuscinosis 2",
+    "status": "ranked, not a training example",
+    "rank_drug": 1335
+   },
+   {
+    "list_row": 1034,
+    "ec_id": "EC:00417",
+    "drug_name": "Cysteamine",
+    "target": "MONDO:0009064",
+    "disease_name": "ocular cystinosis",
+    "status": "ranked, not a training example",
+    "rank_drug": 372
+   },
+   {
+    "list_row": 1287,
+    "ec_id": "EC:00572",
+    "drug_name": "Eliglustat",
+    "target": "MONDO:0018150",
+    "disease_name": "Gaucher disease",
+    "status": "known positive",
+    "rank_drug": null
+   },
+   {
+    "list_row": 3535,
+    "ec_id": "EC:01558",
+    "drug_name": "Taliglucerase alfa",
+    "target": "MONDO:0009265",
+    "disease_name": "Gaucher disease type I",
+    "status": "known positive",
+    "rank_drug": null
+   },
+   {
+    "list_row": 1832,
+    "ec_id": "EC:00811",
+    "drug_name": "Idursulfase",
+    "target": "MONDO:0010674",
+    "disease_name": "Hunter Syndrome",
+    "status": "known positive",
+    "rank_drug": null
+   },
+   {
+    "list_row": 1289,
+    "ec_id": "EC:00574",
+    "drug_name": "Elosulfase alfa",
+    "target": "MONDO:0009659",
+    "disease_name": "mucopolysaccharidosis type 4A",
+    "status": "known positive",
+    "rank_drug": null
+   },
+   {
+    "list_row": 1634,
+    "ec_id": "EC:00735",
+    "drug_name": "Galsulfase",
+    "target": "MONDO:0009661",
+    "disease_name": "mucopolysaccharidosis type 6",
+    "status": "known positive",
+    "rank_drug": null
+   },
+   {
+    "list_row": 1033,
+    "ec_id": "EC:00417",
+    "drug_name": "Cysteamine",
+    "target": "MONDO:0100151",
+    "disease_name": "nephropathic cystinosis",
+    "status": "known positive",
+    "rank_drug": null
+   }
+  ],
+  "3.ncl_pairs": [
+   {
+    "a": "CLN1",
+    "b": "CLN2",
+    "shared_drugs": 1748,
+    "spearman": 0.7719221466261398,
+    "report_rule": 0.7719221466261398
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN3",
+    "shared_drugs": 1748,
+    "spearman": 0.769141290890282,
+    "report_rule": 0.769141290890282
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN4",
+    "shared_drugs": 1748,
+    "spearman": 0.7593656578856554,
+    "report_rule": 0.7593656578856554
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN5",
+    "shared_drugs": 1748,
+    "spearman": 0.802415903821072,
+    "report_rule": 0.802415903821072
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN6",
+    "shared_drugs": 1748,
+    "spearman": 0.7616904478616393,
+    "report_rule": 0.7616904478616393
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN7",
+    "shared_drugs": 1748,
+    "spearman": 0.8070673193777405,
+    "report_rule": 0.8070673193777405
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN8",
+    "shared_drugs": 1748,
+    "spearman": 0.8266470967989638,
+    "report_rule": 0.8266470967989638
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN10",
+    "shared_drugs": 1748,
+    "spearman": 0.7437067388330867,
+    "report_rule": 0.7437067388330867
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN11",
+    "shared_drugs": 1748,
+    "spearman": 0.7914475187013579,
+    "report_rule": 0.7914475187013579
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.7610832918391935,
+    "report_rule": 0.7610832918391935
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.7660482497973197,
+    "report_rule": 0.7660482497973197
+   },
+   {
+    "a": "CLN1",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.783773742942912,
+    "report_rule": 0.783773742942912
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN3",
+    "shared_drugs": 1748,
+    "spearman": 0.8030241495231725,
+    "report_rule": 0.8030241495231725
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN4",
+    "shared_drugs": 1748,
+    "spearman": 0.7608820628319761,
+    "report_rule": 0.7608820628319761
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN5",
+    "shared_drugs": 1748,
+    "spearman": 0.7454922407315708,
+    "report_rule": 0.7454922407315708
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN6",
+    "shared_drugs": 1748,
+    "spearman": 0.7543490536054699,
+    "report_rule": 0.7543490536054699
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN7",
+    "shared_drugs": 1748,
+    "spearman": 0.7832643682569755,
+    "report_rule": 0.7832643682569755
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN8",
+    "shared_drugs": 1748,
+    "spearman": 0.8166999279959899,
+    "report_rule": 0.8166999279959899
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN10",
+    "shared_drugs": 1748,
+    "spearman": 0.7552384568790741,
+    "report_rule": 0.7552384568790741
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN11",
+    "shared_drugs": 1748,
+    "spearman": 0.775733028233215,
+    "report_rule": 0.775733028233215
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.7540779682687845,
+    "report_rule": 0.7540779682687845
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.7139917139006667,
+    "report_rule": 0.7139917139006667
+   },
+   {
+    "a": "CLN2",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.7437433048874438,
+    "report_rule": 0.7437433048874438
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN4",
+    "shared_drugs": 1748,
+    "spearman": 0.7685491432391476,
+    "report_rule": 0.7685491432391476
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN5",
+    "shared_drugs": 1748,
+    "spearman": 0.771127974613978,
+    "report_rule": 0.771127974613978
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN6",
+    "shared_drugs": 1748,
+    "spearman": 0.7691018984091117,
+    "report_rule": 0.7691018984091117
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN7",
+    "shared_drugs": 1748,
+    "spearman": 0.8184997911982813,
+    "report_rule": 0.8184997911982813
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN8",
+    "shared_drugs": 1748,
+    "spearman": 0.8152964722776054,
+    "report_rule": 0.8152964722776054
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN10",
+    "shared_drugs": 1748,
+    "spearman": 0.7822521951579778,
+    "report_rule": 0.7822521951579778
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN11",
+    "shared_drugs": 1748,
+    "spearman": 0.8058307980887699,
+    "report_rule": 0.8058307980887699
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.7838242097148302,
+    "report_rule": 0.7838242097148302
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.759178516077258,
+    "report_rule": 0.759178516077258
+   },
+   {
+    "a": "CLN3",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.770990205404322,
+    "report_rule": 0.770990205404322
+   },
+   {
+    "a": "CLN4",
+    "b": "CLN5",
+    "shared_drugs": 1748,
+    "spearman": 0.7884683143073884,
+    "report_rule": 0.7884683143073884
+   },
+   {
+    "a": "CLN4",
+    "b": "CLN6",
+    "shared_drugs": 1748,
+    "spearman": 0.8043062666036704,
+    "report_rule": 0.8043062666036704
+   },
+   {
+    "a": "CLN4",
+    "b": "CLN7",
+    "shared_drugs": 1748,
+    "spearman": 0.783333617960654,
+    "report_rule": 0.783333617960654
+   },
+   {
+    "a": "CLN4",
+    "b": "CLN8",
+    "shared_drugs": 1748,
+    "spearman": 0.8165429332424242,
+    "report_rule": 0.8165429332424242
+   },
+   {
+    "a": "CLN4",
+    "b": "CLN10",
+    "shared_drugs": 1748,
+    "spearman": 0.772130976429787,
+    "report_rule": 0.772130976429787
+   },
+   {
+    "a": "CLN4",
+    "b": "CLN11",
+    "shared_drugs": 1748,
+    "spearman": 0.8016005223740019,
+    "report_rule": 0.8016005223740019
+   },
+   {
+    "a": "CLN4",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.7340886083502757,
+    "report_rule": 0.7340886083502757
+   },
+   {
+    "a": "CLN4",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.8054685189222656,
+    "report_rule": 0.8054685189222656
+   },
+   {
+    "a": "CLN4",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.8106268422200046,
+    "report_rule": 0.8106268422200046
+   },
+   {
+    "a": "CLN5",
+    "b": "CLN6",
+    "shared_drugs": 1748,
+    "spearman": 0.7747293613758041,
+    "report_rule": 0.7747293613758041
+   },
+   {
+    "a": "CLN5",
+    "b": "CLN7",
+    "shared_drugs": 1748,
+    "spearman": 0.7850435724810877,
+    "report_rule": 0.7850435724810877
+   },
+   {
+    "a": "CLN5",
+    "b": "CLN8",
+    "shared_drugs": 1748,
+    "spearman": 0.8152572932388401,
+    "report_rule": 0.8152572932388401
+   },
+   {
+    "a": "CLN5",
+    "b": "CLN10",
+    "shared_drugs": 1748,
+    "spearman": 0.7735973100343307,
+    "report_rule": 0.7735973100343307
+   },
+   {
+    "a": "CLN5",
+    "b": "CLN11",
+    "shared_drugs": 1748,
+    "spearman": 0.7903392470907197,
+    "report_rule": 0.7903392470907197
+   },
+   {
+    "a": "CLN5",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.7961333254465996,
+    "report_rule": 0.7961333254465996
+   },
+   {
+    "a": "CLN5",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.8045725730772149,
+    "report_rule": 0.8045725730772149
+   },
+   {
+    "a": "CLN5",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.7988654781188418,
+    "report_rule": 0.7988654781188418
+   },
+   {
+    "a": "CLN6",
+    "b": "CLN7",
+    "shared_drugs": 1748,
+    "spearman": 0.7412877061710129,
+    "report_rule": 0.7412877061710129
+   },
+   {
+    "a": "CLN6",
+    "b": "CLN8",
+    "shared_drugs": 1748,
+    "spearman": 0.7981114242920323,
+    "report_rule": 0.7981114242920323
+   },
+   {
+    "a": "CLN6",
+    "b": "CLN10",
+    "shared_drugs": 1748,
+    "spearman": 0.7563196684861071,
+    "report_rule": 0.7563196684861071
+   },
+   {
+    "a": "CLN6",
+    "b": "CLN11",
+    "shared_drugs": 1748,
+    "spearman": 0.7675614418737341,
+    "report_rule": 0.7675614418737341
+   },
+   {
+    "a": "CLN6",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.7204143262210647,
+    "report_rule": 0.7204143262210647
+   },
+   {
+    "a": "CLN6",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.7401755117136216,
+    "report_rule": 0.7401755117136216
+   },
+   {
+    "a": "CLN6",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.7676071342760359,
+    "report_rule": 0.7676071342760359
+   },
+   {
+    "a": "CLN7",
+    "b": "CLN8",
+    "shared_drugs": 1748,
+    "spearman": 0.829186198678298,
+    "report_rule": 0.829186198678298
+   },
+   {
+    "a": "CLN7",
+    "b": "CLN10",
+    "shared_drugs": 1748,
+    "spearman": 0.7871965952422241,
+    "report_rule": 0.7871965952422241
+   },
+   {
+    "a": "CLN7",
+    "b": "CLN11",
+    "shared_drugs": 1748,
+    "spearman": 0.8540946691260414,
+    "report_rule": 0.8540946691260414
+   },
+   {
+    "a": "CLN7",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.8232549914399835,
+    "report_rule": 0.8232549914399835
+   },
+   {
+    "a": "CLN7",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.805874151611651,
+    "report_rule": 0.805874151611651
+   },
+   {
+    "a": "CLN7",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.8110792255366757,
+    "report_rule": 0.8110792255366757
+   },
+   {
+    "a": "CLN8",
+    "b": "CLN10",
+    "shared_drugs": 1748,
+    "spearman": 0.7866098959893594,
+    "report_rule": 0.7866098959893594
+   },
+   {
+    "a": "CLN8",
+    "b": "CLN11",
+    "shared_drugs": 1748,
+    "spearman": 0.8168905343116564,
+    "report_rule": 0.8168905343116564
+   },
+   {
+    "a": "CLN8",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.7894198135939158,
+    "report_rule": 0.7894198135939158
+   },
+   {
+    "a": "CLN8",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.794860220129175,
+    "report_rule": 0.794860220129175
+   },
+   {
+    "a": "CLN8",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.8027487728707385,
+    "report_rule": 0.8027487728707385
+   },
+   {
+    "a": "CLN10",
+    "b": "CLN11",
+    "shared_drugs": 1748,
+    "spearman": 0.8010280091774931,
+    "report_rule": 0.8010280091774931
+   },
+   {
+    "a": "CLN10",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.7626074323876745,
+    "report_rule": 0.7626074323876745
+   },
+   {
+    "a": "CLN10",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.7907230794467442,
+    "report_rule": 0.7907230794467442
+   },
+   {
+    "a": "CLN10",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.8006358480740942,
+    "report_rule": 0.8006358480740942
+   },
+   {
+    "a": "CLN11",
+    "b": "CLN12",
+    "shared_drugs": 1748,
+    "spearman": 0.8007169292273757,
+    "report_rule": 0.8007169292273757
+   },
+   {
+    "a": "CLN11",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.8253092937180202,
+    "report_rule": 0.8253092937180202
+   },
+   {
+    "a": "CLN11",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.8204883150201957,
+    "report_rule": 0.8204883150201957
+   },
+   {
+    "a": "CLN12",
+    "b": "CLN13",
+    "shared_drugs": 1748,
+    "spearman": 0.7856750991328199,
+    "report_rule": 0.7856750991328199
+   },
+   {
+    "a": "CLN12",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.783343108284072,
+    "report_rule": 0.783343108284072
+   },
+   {
+    "a": "CLN13",
+    "b": "CLN14",
+    "shared_drugs": 1748,
+    "spearman": 0.8233543073150557,
+    "report_rule": 0.8233543073150557
+   }
+  ],
+  "3.ncl_vs_other": [
+   {
+    "compared_with": "Dravet",
+    "disease_id": "MONDO:0100135",
+    "shared_drugs": "1747 to 1747",
+    "median_spearman": 0.7758737885781978,
+    "lowest": 0.702336369958853,
+    "highest": 0.833890697766778,
+    "median_report_rule": 0.7758888268640908
+   },
+   {
+    "compared_with": "Niemann_Pick_C1",
+    "disease_id": "MONDO:0009757",
+    "shared_drugs": "1748 to 1748",
+    "median_spearman": 0.7298118538664453,
+    "lowest": 0.6898351695959556,
+    "highest": 0.7611673611861638,
+    "median_report_rule": 0.7298118538664453
+   },
+   {
+    "compared_with": "Pompe",
+    "disease_id": "MONDO:0009290",
+    "shared_drugs": "1748 to 1748",
+    "median_spearman": 0.5551704100918605,
+    "lowest": 0.4743929179521975,
+    "highest": 0.6605091782739885,
+    "median_report_rule": 0.5551704100918605
+   },
+   {
+    "compared_with": "Fabry",
+    "disease_id": "MONDO:0010526",
+    "shared_drugs": "1747 to 1747",
+    "median_spearman": 0.5027956603621279,
+    "lowest": 0.4349583575629733,
+    "highest": 0.6398164961174123,
+    "median_report_rule": 0.5028023030116655
+   },
+   {
+    "compared_with": "asthma",
+    "disease_id": "MONDO:0004979",
+    "shared_drugs": "1660 to 1660",
+    "median_spearman": 0.36990558766710263,
+    "lowest": 0.2896592273071783,
+    "highest": 0.4239457078750203,
+    "median_report_rule": 0.36985656474607465
+   },
+   {
+    "compared_with": "Gaucher_type_1",
+    "disease_id": "MONDO:0009265",
+    "shared_drugs": "1745 to 1745",
+    "median_spearman": 0.21600748685786755,
+    "lowest": 0.11790682796487165,
+    "highest": 0.4006810814809961,
+    "median_report_rule": 0.21600963371126838
+   },
+   {
+    "compared_with": "epilepsy",
+    "disease_id": "MONDO:0005027",
+    "shared_drugs": "1561 to 1561",
+    "median_spearman": 0.15832171365551023,
+    "lowest": 0.1154959674317976,
+    "highest": 0.25066865490979695,
+    "median_report_rule": 0.15499334073764867
+   },
+   {
+    "compared_with": "NCL_group",
+    "disease_id": "MONDO:0016295",
+    "shared_drugs": "1748 to 1748",
+    "median_spearman": 0.7528272496896473,
+    "lowest": 0.7267450392283217,
+    "highest": 0.8067731755208785,
+    "median_report_rule": 0.7528272496896473
+   },
+   {
+    "compared_with": "Niemann_Pick_C",
+    "disease_id": "MONDO:0018982",
+    "shared_drugs": "1744 to 1744",
+    "median_spearman": 0.6478591628264473,
+    "lowest": 0.6127327834208779,
+    "highest": 0.7233563492347538,
+    "median_report_rule": 0.6478823868955581
+   },
+   {
+    "compared_with": "type_2_diabetes",
+    "disease_id": "MONDO:0005148",
+    "shared_drugs": "1698 to 1698",
+    "median_spearman": 0.36282392718642703,
+    "lowest": 0.26039695283973263,
+    "highest": 0.4688072599235007,
+    "median_report_rule": 0.3628307767672666
+   }
+  ],
+  "3.cln3_first_15": [
+   {
+    "rank_drug": 1,
+    "drug_name": "Valproic acid",
+    "ec_id": "EC:01717",
+    "treat_score": 0.7901437878608704
+   },
+   {
+    "rank_drug": 2,
+    "drug_name": "Bromocriptine",
+    "ec_id": "EC:00235",
+    "treat_score": 0.7503976225852966
+   },
+   {
+    "rank_drug": 3,
+    "drug_name": "Prednisone",
+    "ec_id": "EC:01336",
+    "treat_score": 0.7117735743522644
+   },
+   {
+    "rank_drug": 4,
+    "drug_name": "Selegiline",
+    "ec_id": "EC:01470",
+    "treat_score": 0.7070792317390442
+   },
+   {
+    "rank_drug": 5,
+    "drug_name": "Carbamazepine",
+    "ec_id": "EC:00274",
+    "treat_score": 0.566067636013031
+   },
+   {
+    "rank_drug": 6,
+    "drug_name": "Riluzole",
+    "ec_id": "EC:01416",
+    "treat_score": 0.47547993063926697
+   },
+   {
+    "rank_drug": 7,
+    "drug_name": "Thalidomide",
+    "ec_id": "EC:01611",
+    "treat_score": 0.45309510827064514
+   },
+   {
+    "rank_drug": 8,
+    "drug_name": "Lorazepam",
+    "ec_id": "EC:00951",
+    "treat_score": 0.45282673835754395
+   },
+   {
+    "rank_drug": 9,
+    "drug_name": "Risperidone",
+    "ec_id": "EC:01425",
+    "treat_score": 0.440367728471756
+   },
+   {
+    "rank_drug": 10,
+    "drug_name": "Clonidine",
+    "ec_id": "EC:00374",
+    "treat_score": 0.4198795258998871
+   },
+   {
+    "rank_drug": 11,
+    "drug_name": "Lamotrigine",
+    "ec_id": "EC:00877",
+    "treat_score": 0.4101337194442749
+   },
+   {
+    "rank_drug": 12,
+    "drug_name": "Clozapine",
+    "ec_id": "EC:00379",
+    "treat_score": 0.4092278480529785
+   },
+   {
+    "rank_drug": 13,
+    "drug_name": "Acetazolamide",
+    "ec_id": "EC:00014",
+    "treat_score": 0.40421438217163086
+   },
+   {
+    "rank_drug": 14,
+    "drug_name": "Hydrocortisone",
+    "ec_id": "EC:00787",
+    "treat_score": 0.4025668799877167
+   },
+   {
+    "rank_drug": 15,
+    "drug_name": "Dexamethasone",
+    "ec_id": "EC:00478",
+    "treat_score": 0.3944106101989746
+   }
+  ],
+  "4a.cerliponase_alfa.nodes": [
+   {
+    "id": "UNII:X8R2D92QP1",
+    "name": "Cerliponase alfa",
+    "category": "biolink:Drug",
+    "upstream_data_source": [
+     "rtxkg2",
+     "robokop"
+    ],
+    "equivalent_ids": 65,
+    "the_node_scored": true,
+    "has_the_drugbank_id": true,
+    "listed_as_equivalent_by_scored_node": true
+   },
+   {
+    "id": "ATC:A16AB17",
+    "name": "cerliponase alfa",
+    "category": "biolink:Drug",
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "equivalent_ids": 5,
+    "the_node_scored": false,
+    "has_the_drugbank_id": false,
+    "listed_as_equivalent_by_scored_node": false
+   },
+   {
+    "id": "UMLS:C4475875",
+    "name": "Cerliponase alfa",
+    "category": "biolink:Protein",
+    "upstream_data_source": [
+     "primekg"
+    ],
+    "equivalent_ids": 0,
+    "the_node_scored": false,
+    "has_the_drugbank_id": false,
+    "listed_as_equivalent_by_scored_node": true
+   }
+  ],
+  "4a.cerliponase_alfa.links_to_CLN3": [
+   {
+    "primary_knowledge_sources": [
+     "infores:primekg"
+    ],
+    "subject": "MONDO:0008767",
+    "predicate": "biolink:treats",
+    "object": "UMLS:C4475875",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "not_provided",
+    "primary_knowledge_source": "infores:primekg",
+    "aggregator_knowledge_source": [],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "primekg"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Neuronal ceroid lipofuscinosis 3",
+    "object_name": "Cerliponase alfa"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:primekg"
+    ],
+    "subject": "UMLS:C4475875",
+    "predicate": "biolink:treats",
+    "object": "MONDO:0008767",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "not_provided",
+    "primary_knowledge_source": "infores:primekg",
+    "aggregator_knowledge_source": [],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "primekg"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Cerliponase alfa",
+    "object_name": "Neuronal ceroid lipofuscinosis 3"
+   }
+  ],
+  "4a.cerliponase_alfa.links_to_CLN2": [
+   {
+    "primary_knowledge_sources": [
+     "infores:primekg"
+    ],
+    "subject": "MONDO:0008769",
+    "predicate": "biolink:treats",
+    "object": "UMLS:C4475875",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "not_provided",
+    "primary_knowledge_source": "infores:primekg",
+    "aggregator_knowledge_source": [],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "primekg"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Neuronal ceroid lipofuscinosis 2",
+    "object_name": "Cerliponase alfa"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:primekg"
+    ],
+    "subject": "UMLS:C4475875",
+    "predicate": "biolink:treats",
+    "object": "MONDO:0008769",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "not_provided",
+    "primary_knowledge_source": "infores:primekg",
+    "aggregator_knowledge_source": [],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "primekg"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Cerliponase alfa",
+    "object_name": "Neuronal ceroid lipofuscinosis 2"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugcentral"
+    ],
+    "subject": "UNII:X8R2D92QP1",
+    "predicate": "biolink:applied_to_treat",
+    "object": "MONDO:0008769",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugcentral",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Cerliponase alfa",
+    "object_name": "Neuronal ceroid lipofuscinosis 2"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:text-mining-provider-targeted",
+     "infores:semmeddb"
+    ],
+    "subject": "UNII:X8R2D92QP1",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "MONDO:0008769",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2",
+     "infores:robokop-kg"
+    ],
+    "publications": [
+     "PMC:8504808",
+     "PMC:8120778",
+     "PMC:8503617",
+     "PMC:9283362",
+     "PMC:7602164",
+     "PMID:31884868",
+     "PMID:33202105",
+     "PMID:33956290",
+     "PMID:33990214"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2",
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Cerliponase alfa",
+    "object_name": "Neuronal ceroid lipofuscinosis 2"
+   }
+  ],
+  "4a.cerliponase_alfa.treats_links_by_disease": [
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0008083",
+    "disease_name": "Ceroid lipofuscinosis, neuronal, 4 (kufs type)",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN4"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0008767",
+    "disease_name": "Neuronal ceroid lipofuscinosis 3",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN3"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0008768",
+    "disease_name": "Ceroid lipofuscinosis, neuronal, 6b (kufs type)",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": ""
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0008769",
+    "disease_name": "Neuronal ceroid lipofuscinosis 2",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN2"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0008956",
+    "disease_name": "obsolete congenital neuronal ceroid lipofuscinosis",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": ""
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0009744",
+    "disease_name": "Neuronal ceroid lipofuscinosis 1",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN1"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0009745",
+    "disease_name": "Neuronal ceroid lipofuscinosis 5",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN5"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0010830",
+    "disease_name": "Neuronal ceroid lipofuscinosis 8",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN8"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0011144",
+    "disease_name": "Ceroid lipofuscinosis, neuronal, 6a",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN6"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0012188",
+    "disease_name": "Neuronal ceroid lipofuscinosis 9",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": ""
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0012414",
+    "disease_name": "Neuronal ceroid lipofuscinosis 10",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN10"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0012588",
+    "disease_name": "Neuronal ceroid lipofuscinosis 7",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN7"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0013866",
+    "disease_name": "Neuronal ceroid lipofuscinosis 11",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN11"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0014147",
+    "disease_name": "Neuronal ceroid lipofuscinosis 13",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "CLN13"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0015674",
+    "disease_name": "Late infantile neuronal ceroid lipofuscinosis",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": ""
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0016295",
+    "disease_name": "Neuronal ceroid lipofuscinosis",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": "NCL_group"
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0019260",
+    "disease_name": "Adult neuronal ceroid lipofuscinosis",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": ""
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0019261",
+    "disease_name": "Infantile neuronal ceroid lipofuscinosis",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": ""
+   },
+   {
+    "drug_node": "UMLS:C4475875",
+    "disease_id": "MONDO:0019262",
+    "disease_name": "Batten disease",
+    "links": 2,
+    "sources": [
+     "infores:primekg"
+    ],
+    "our_label": ""
+   },
+   {
+    "drug_node": "UNII:X8R2D92QP1",
+    "disease_id": "MONDO:0015674",
+    "disease_name": "Late infantile neuronal ceroid lipofuscinosis",
+    "links": 1,
+    "sources": [
+     "infores:drugcentral"
+    ],
+    "our_label": ""
+   }
+  ],
+  "4b.cycloserine.known_positives": [
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0009265",
+    "disease_name": "Gaucher disease type i",
+    "y": 1,
+    "is_a_gaucher_term": true
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0009266",
+    "disease_name": "Gaucher disease type ii",
+    "y": 1,
+    "is_a_gaucher_term": true
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0009267",
+    "disease_name": "Gaucher disease type iii",
+    "y": 1,
+    "is_a_gaucher_term": true
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0011945",
+    "disease_name": "Gaucher disease perinatal lethal",
+    "y": 1,
+    "is_a_gaucher_term": true
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0012517",
+    "disease_name": "Gaucher disease due to saposin c deficiency",
+    "y": 1,
+    "is_a_gaucher_term": true
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0018150",
+    "disease_name": "Gaucher disease",
+    "y": 1,
+    "is_a_gaucher_term": true
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "DOID:12739",
+    "disease_name": "obsolete bronchial tuberculosis",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "DOID:2005",
+    "disease_name": "obsolete tracheal tuberculosis",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "DOID:280",
+    "disease_name": "obsolete ear tuberculosis",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "DOID:587",
+    "disease_name": "obsolete tuberculous lung cavity",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0000369",
+    "disease_name": "Abdominal tuberculosis",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0000813",
+    "disease_name": "Cardiac tuberculosis",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0005861",
+    "disease_name": "Multidrug-resistant tuberculosis",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0006052",
+    "disease_name": "Pulmonary tuberculosis",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "MONDO:0018076",
+    "disease_name": "Tuberculosis",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "UMLS:C0275962",
+    "disease_name": "Chronic tuberculosis",
+    "y": 1,
+    "is_a_gaucher_term": false
+   },
+   {
+    "drug_id": "CHEBI:40009",
+    "disease_id": "UMLS:C0577708",
+    "disease_name": "Urinary tract infection caused by Escherichia coli",
+    "y": 1,
+    "is_a_gaucher_term": false
+   }
+  ],
+  "4c.agalsidase.drug_list_entries": [
+   {
+    "id": "EC:00033",
+    "name": "Agalsidase alfa",
+    "translator_id": "UNII:2HLC17MX9G",
+    "drugbank_id": "DB15874",
+    "synonyms": [
+     "Recombinant human alpha-galactosidase a",
+     "Alpha galactosidase",
+     "Agalsidase beta"
+    ],
+    "aggregated_with": [],
+    "approved_usa": "NOT_APPROVED",
+    "deleted": false,
+    "deleted_reason": null,
+    "new_id": null,
+    "scores_id": "UNII:2HLC17MX9G"
+   }
+  ],
+  "4c.agalsidase.indications_rows": [
+   {
+    "ec_id": "EC:00033",
+    "translator_id": "UNII:2HLC17MX9G",
+    "drugbank_id": "DB15874",
+    "drug_name": "Agalsidase beta",
+    "target": "MONDO:0010526",
+    "disease_name": "Fabry disease",
+    "on_label": true,
+    "off_label": false,
+    "__index_level_0__": 70
+   }
+  ],
+  "4d.olipudase_alfa.indications_rows": [
+   {
+    "ec_id": "EC:01177",
+    "translator_id": "UNII:6D5766Q4OP",
+    "drugbank_id": "DB12835",
+    "drug_name": "Olipudase alfa",
+    "target": "MONDO:0007037",
+    "disease_name": "achondroplasia",
+    "on_label": true,
+    "off_label": false,
+    "__index_level_0__": 2614,
+    "graph_drugcentral_treats": [
+     "MONDO:0009756 Niemann-pick disease type a",
+     "MONDO:0011871 Niemann-pick disease type b"
+    ],
+    "disease_is_one_the_graph_says_it_treats": false
+   }
+  ],
+  "4d.olipudase_alfa.graph_drugcentral_treatment_links": [
+   {
+    "primary_knowledge_sources": [
+     "infores:drugcentral"
+    ],
+    "subject": "UNII:6D5766Q4OP",
+    "predicate": "biolink:treats",
+    "object": "MONDO:0009756",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugcentral",
+    "aggregator_knowledge_source": [
+     "infores:robokop-kg"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Olipudase alfa",
+    "object_name": "Niemann-pick disease type a"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugcentral"
+    ],
+    "subject": "UNII:6D5766Q4OP",
+    "predicate": "biolink:treats",
+    "object": "MONDO:0011871",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugcentral",
+    "aggregator_knowledge_source": [
+     "infores:robokop-kg"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Olipudase alfa",
+    "object_name": "Niemann-pick disease type b"
+   }
+  ],
+  "4d.olipudase_alfa.scores_rows": [
+   {
+    "disease_id": "MONDO:0011871",
+    "disease_name": "Niemann-pick disease type b",
+    "rank_drug": 1050,
+    "on_label_flag": false
+   },
+   {
+    "disease_id": "MONDO:0009756",
+    "disease_name": "Niemann-pick disease type a",
+    "rank_drug": 1220,
+    "on_label_flag": false
+   },
+   {
+    "disease_id": "MONDO:0007037",
+    "disease_name": "Achondroplasia",
+    "rank_drug": 1422,
+    "on_label_flag": true
+   }
+  ],
+  "4d.pegunigalsidase_alfa.indications_rows": [
+   {
+    "ec_id": "EC:01247",
+    "translator_id": "UNII:8M7V7Q6537",
+    "drugbank_id": "DB14992",
+    "drug_name": "Pegunigalsidase alfa",
+    "target": "MONDO:0013187",
+    "disease_name": "factor XIII, A subunit, deficiency of",
+    "on_label": true,
+    "off_label": false,
+    "__index_level_0__": 2756,
+    "graph_drugcentral_treats": [
+     "MONDO:0010526 Fabry disease"
+    ],
+    "disease_is_one_the_graph_says_it_treats": false
+   }
+  ],
+  "4d.pegunigalsidase_alfa.graph_drugcentral_treatment_links": [
+   {
+    "primary_knowledge_sources": [
+     "infores:drugcentral"
+    ],
+    "subject": "UNII:8M7V7Q6537",
+    "predicate": "biolink:treats",
+    "object": "MONDO:0010526",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugcentral",
+    "aggregator_knowledge_source": [
+     "infores:robokop-kg"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Pegunigalsidase alfa",
+    "object_name": "Fabry disease"
+   }
+  ],
+  "4d.pegunigalsidase_alfa.scores_rows": [
+   {
+    "disease_id": "MONDO:0010526",
+    "disease_name": "Fabry disease",
+    "rank_drug": 876,
+    "on_label_flag": false
+   },
+   {
+    "disease_id": "MONDO:0013187",
+    "disease_name": "Factor xiii, a subunit, deficiency of",
+    "rank_drug": 1180,
+    "on_label_flag": true
+   }
+  ],
+  "4d.rows_sharing_the_suspect_diseases": [
+   {
+    "ec_id": "EC:01177",
+    "translator_id": "UNII:6D5766Q4OP",
+    "drugbank_id": "DB12835",
+    "drug_name": "Olipudase alfa",
+    "target": "MONDO:0007037",
+    "disease_name": "achondroplasia",
+    "on_label": true,
+    "off_label": false,
+    "__index_level_0__": 2614
+   },
+   {
+    "ec_id": "EC:01762",
+    "translator_id": "UNII:7SE5582Q2P",
+    "drugbank_id": "DB11928",
+    "drug_name": "Vosoritide",
+    "target": "MONDO:0007037",
+    "disease_name": "achondroplasia",
+    "on_label": true,
+    "off_label": false,
+    "__index_level_0__": 4141
+   },
+   {
+    "ec_id": "EC:00384",
+    "translator_id": "UniProtKB:A0A8D0SF31",
+    "drugbank_id": "DB12909",
+    "drug_name": "Factor XIII A-subunit",
+    "target": "MONDO:0013187",
+    "disease_name": "factor XIII, A subunit, deficiency of",
+    "on_label": true,
+    "off_label": false,
+    "__index_level_0__": 1473
+   },
+   {
+    "ec_id": "EC:00824",
+    "translator_id": "CHEBI:176399",
+    "drugbank_id": "DB14901",
+    "drug_name": "Inclisiran",
+    "target": "MONDO:0013187",
+    "disease_name": "factor XIII, A subunit, deficiency of",
+    "on_label": false,
+    "off_label": true,
+    "__index_level_0__": 1876
+   },
+   {
+    "ec_id": "EC:01053",
+    "translator_id": "CHEBI:135923",
+    "drugbank_id": "DB05018",
+    "drug_name": "Migalastat",
+    "target": "MONDO:0013187",
+    "disease_name": "factor XIII, A subunit, deficiency of",
+    "on_label": true,
+    "off_label": false,
+    "__index_level_0__": 2377
+   },
+   {
+    "ec_id": "EC:01247",
+    "translator_id": "UNII:8M7V7Q6537",
+    "drugbank_id": "DB14992",
+    "drug_name": "Pegunigalsidase alfa",
+    "target": "MONDO:0013187",
+    "disease_name": "factor XIII, A subunit, deficiency of",
+    "on_label": true,
+    "off_label": false,
+    "__index_level_0__": 2756
+   }
+  ],
+  "5.levacetylleucine.nodes": [
+   {
+    "id": "UMLS:C4547971",
+    "name": "Levacetylleucine",
+    "category": "biolink:Drug",
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "equivalent_ids": 2,
+    "the_node_scored": true,
+    "has_the_drugbank_id": false,
+    "listed_as_equivalent_by_scored_node": true
+   },
+   {
+    "id": "CHEBI:17786",
+    "name": "L-Acetylleucine",
+    "category": "biolink:Drug",
+    "upstream_data_source": [
+     "rtxkg2",
+     "robokop"
+    ],
+    "equivalent_ids": 22,
+    "the_node_scored": false,
+    "has_the_drugbank_id": true,
+    "listed_as_equivalent_by_scored_node": false
+   }
+  ],
+  "5.levacetylleucine.UMLS:C4547971.links_to_Niemann_Pick_C": [
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:associated_with",
+    "object": "MONDO:0018982",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:34387740"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Niemann-pick disease type c"
+   }
+  ],
+  "5.levacetylleucine.UMLS:C4547971.links_to_Niemann_Pick_C1": [],
+  "5.levacetylleucine.UMLS:C4547971.all_links": [
+   {
+    "primary_knowledge_sources": [
+     "infores:mesh"
+    ],
+    "subject": "CHEBI:166830",
+    "predicate": "biolink:close_match",
+    "object": "UMLS:C4547971",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:mesh",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "N-acetyl-leucine",
+    "object_name": "Levacetylleucine"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugbank"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:close_match",
+    "object": "UMLS:C4547971",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugbank",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "Levacetylleucine"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:medrt-umls"
+    ],
+    "subject": "UMLS:C2267094",
+    "predicate": "biolink:subclass_of",
+    "object": "UMLS:C4547971",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:medrt-umls",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L [Preparations]",
+    "object_name": "Levacetylleucine"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:affects",
+    "object": "UMLS:C2348693",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:33927281"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Flux"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:associated_with",
+    "object": "MONDO:0018982",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:34387740"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Niemann-pick disease type c"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:coexists_with",
+    "object": "UMLS:C0162326",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:33482890"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "DNA Sequence"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:interacts_with",
+    "object": "UMLS:C0002520",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:36456200"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Amino Acids"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:mesh"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:subclass_of",
+    "object": "CHEBI:166830",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:mesh",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "N-acetyl-leucine"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:medrt-umls"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:subclass_of",
+    "object": "UMLS:C2267094",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:medrt-umls",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "L [Preparations]"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "HP:0033429",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:33927281"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Neuroinflammation"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "MONDO:0017720",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:36456200"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Gm2 gangliosidosis"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "MONDO:0043512",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:33927281"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Traumatic encephalopathy"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "NCIT:C3137",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:36482027"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Inflammation"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "UBERON:0007023",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:36456200"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "adult organism"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "UMLS:C0008059",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:36456200"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Child"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "UMLS:C0030705",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:36456200"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Patients"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "UMLS:C0599766",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:33927281"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Recovery of Function"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "UMLS:C4547971",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "UMLS:C0920627",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:33482890"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Levacetylleucine",
+    "object_name": "Orphan Diseases"
+   }
+  ],
+  "5.levacetylleucine.CHEBI:17786.links_to_Niemann_Pick_C": [],
+  "5.levacetylleucine.CHEBI:17786.links_to_Niemann_Pick_C1": [],
+  "5.levacetylleucine.CHEBI:17786.all_links": [
+   {
+    "primary_knowledge_sources": [
+     "infores:chebi"
+    ],
+    "subject": "CHEBI:146296",
+    "predicate": "biolink:close_match",
+    "object": "CHEBI:17786",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:chebi",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "N-acetyl-D-leucine",
+    "object_name": "L-Acetylleucine"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugcentral"
+    ],
+    "subject": "CHEBI:166830",
+    "predicate": "biolink:same_as",
+    "object": "CHEBI:17786",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugcentral",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "N-acetyl-leucine",
+    "object_name": "L-Acetylleucine"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:chebi"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:close_match",
+    "object": "CHEBI:146296",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:chebi",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "N-acetyl-D-leucine"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugbank"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:close_match",
+    "object": "UMLS:C4547971",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugbank",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "Levacetylleucine"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:hmdb"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:correlated_with",
+    "object": "MONDO:0005575",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:hmdb",
+    "aggregator_knowledge_source": [
+     "infores:robokop-kg"
+    ],
+    "publications": [
+     "PMID:7482520",
+     "PMID:19006102",
+     "PMID:23940645",
+     "PMID:24424155",
+     "PMID:20156336",
+     "PMID:19678709",
+     "PMID:22148915",
+     "PMID:25105552",
+     "PMID:21773981",
+     "PMID:25037050",
+     "PMID:27015276",
+     "PMID:27107423",
+     "PMID:27275383",
+     "PMID:28587349"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "Colorectal cancer"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:chebi"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:has_part",
+    "object": "CHEBI:194223",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:chebi",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "N-terminal N-acetyl-L-leucyl residue"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:hmdb"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:located_in",
+    "object": "UBERON:0001836",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:hmdb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "saliva"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:hmdb"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:located_in",
+    "object": "UBERON:0001988",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:hmdb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "feces"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:chebi"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:related_to",
+    "object": "CHEBI:58270",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:chebi",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "N-acetyl-L-leucinate"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugbank"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:related_to",
+    "object": "MI:2148",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugbank",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "investigational drug"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:hmdb"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:related_to",
+    "object": "MONDO:0005575",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:hmdb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "Colorectal cancer"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:go-plus",
+     "infores:chebi",
+     "infores:ubergraph"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:subclass_of",
+    "object": "CHEBI:21545",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:chebi",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2",
+     "infores:robokop-kg"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2",
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "N-acetyl-L-amino acid"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:efo"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:subclass_of",
+    "object": "CHEBI:24431",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_validation_of_automated_agent",
+    "primary_knowledge_source": "infores:efo",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "chemical entity"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:go-plus",
+     "infores:chebi",
+     "infores:ubergraph"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:subclass_of",
+    "object": "CHEBI:25018",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:go-plus",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2",
+     "infores:robokop-kg"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2",
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "L-leucine derivative"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugbank"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:subclass_of",
+    "object": "CHEBI:33709",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugbank",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "amino acid"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugbank"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:subclass_of",
+    "object": "MESH:D000602",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugbank",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "Amino Acids, Peptides, and Proteins"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugbank"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:subclass_of",
+    "object": "PUBCHEM.COMPOUND:9907842",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugbank",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "BranchAmin"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugbank"
+    ],
+    "subject": "CHEBI:17786",
+    "predicate": "biolink:subclass_of",
+    "object": "UMLS:C0002525",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugbank",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "L-Acetylleucine",
+    "object_name": "Amino Acids, Essential"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:chebi"
+    ],
+    "subject": "CHEBI:58270",
+    "predicate": "biolink:related_to",
+    "object": "CHEBI:17786",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:chebi",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "N-acetyl-L-leucinate",
+    "object_name": "L-Acetylleucine"
+   }
+  ],
+  "5.arimoclomol.nodes": [
+   {
+    "id": "UNII:EUT3557RT5",
+    "name": "Arimoclomol",
+    "category": "biolink:Drug",
+    "upstream_data_source": [
+     "primekg",
+     "rtxkg2",
+     "robokop"
+    ],
+    "equivalent_ids": 16,
+    "the_node_scored": true,
+    "has_the_drugbank_id": true,
+    "listed_as_equivalent_by_scored_node": true
+   }
+  ],
+  "5.arimoclomol.UNII:EUT3557RT5.links_to_Niemann_Pick_C": [
+   {
+    "primary_knowledge_sources": [
+     "infores:text-mining-provider-targeted",
+     "infores:semmeddb"
+    ],
+    "subject": "UNII:EUT3557RT5",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "MONDO:0018982",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2",
+     "infores:robokop-kg"
+    ],
+    "publications": [
+     "PMC:8611877",
+     "PMC:6821533",
+     "PMC:8834315",
+     "PMC:6306395",
+     "PMC:6306393",
+     "PMID:34418116"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2",
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Arimoclomol",
+    "object_name": "Niemann-pick disease type c"
+   }
+  ],
+  "5.arimoclomol.UNII:EUT3557RT5.links_to_Niemann_Pick_C1": [
+   {
+    "primary_knowledge_sources": [
+     "infores:text-mining-provider-targeted"
+    ],
+    "subject": "UNII:EUT3557RT5",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "MONDO:0009757",
+    "knowledge_level": "not_provided",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:text-mining-provider-targeted",
+    "aggregator_knowledge_source": [
+     "infores:robokop-kg"
+    ],
+    "publications": [
+     "PMC:8900058"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Arimoclomol",
+    "object_name": "Niemann-pick disease, type c1"
+   }
+  ],
+  "5.miglustat.nodes": [
+   {
+    "id": "CHEBI:50381",
+    "name": "Miglustat",
+    "category": "biolink:Drug",
+    "upstream_data_source": [
+     "primekg",
+     "rtxkg2",
+     "robokop"
+    ],
+    "equivalent_ids": 93,
+    "the_node_scored": true,
+    "has_the_drugbank_id": true,
+    "listed_as_equivalent_by_scored_node": true
+   }
+  ],
+  "5.miglustat.CHEBI:50381.links_to_Niemann_Pick_C": [
+   {
+    "primary_knowledge_sources": [
+     "infores:semmeddb"
+    ],
+    "subject": "CHEBI:50381",
+    "predicate": "biolink:affects",
+    "object": "MONDO:0018982",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [
+     "PMID:29074317"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Miglustat",
+    "object_name": "Niemann-pick disease type c"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugcentral"
+    ],
+    "subject": "CHEBI:50381",
+    "predicate": "biolink:applied_to_treat",
+    "object": "MONDO:0018982",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugcentral",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Miglustat",
+    "object_name": "Niemann-pick disease type c"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:repodb"
+    ],
+    "subject": "CHEBI:50381",
+    "predicate": "biolink:drug_regulatory_status_world_wide",
+    "object": "MONDO:0018982",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "automated_agent",
+    "primary_knowledge_source": "infores:repodb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Miglustat",
+    "object_name": "Niemann-pick disease type c"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:drugcentral",
+     "infores:primekg"
+    ],
+    "subject": "CHEBI:50381",
+    "predicate": "biolink:treats",
+    "object": "MONDO:0018982",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "manual_agent",
+    "primary_knowledge_source": "infores:drugcentral",
+    "aggregator_knowledge_source": [
+     "infores:robokop-kg"
+    ],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "primekg",
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Miglustat",
+    "object_name": "Niemann-pick disease type c"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:text-mining-provider-targeted",
+     "infores:semmeddb"
+    ],
+    "subject": "CHEBI:50381",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "MONDO:0018982",
+    "knowledge_level": "prediction",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:semmeddb",
+    "aggregator_knowledge_source": [
+     "infores:rtx-kg2",
+     "infores:robokop-kg"
+    ],
+    "publications": [
+     "PMC:4501118",
+     "PMC:7821839",
+     "PMC:6094874",
+     "PMC:8611877",
+     "PMC:3857996",
+     "PMID:15895716",
+     "PMID:17603755",
+     "PMID:17973331",
+     "PMID:19013089",
+     "PMID:19656703",
+     "PMID:20045366",
+     "PMID:22476655",
+     "PMID:22487861",
+     "PMID:23146215",
+     "PMID:25888393",
+     "PMID:26168015",
+     "PMID:26984608",
+     "PMID:30111334",
+     "PMID:31156935",
+     "PMID:32324281",
+     "PMID:32562141"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "rtxkg2",
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Miglustat",
+    "object_name": "Niemann-pick disease type c"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:primekg"
+    ],
+    "subject": "MONDO:0018982",
+    "predicate": "biolink:treats",
+    "object": "CHEBI:50381",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "not_provided",
+    "primary_knowledge_source": "infores:primekg",
+    "aggregator_knowledge_source": [],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "primekg"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Niemann-pick disease type c",
+    "object_name": "Miglustat"
+   }
+  ],
+  "5.miglustat.CHEBI:50381.links_to_Niemann_Pick_C1": [
+   {
+    "primary_knowledge_sources": [
+     "infores:primekg"
+    ],
+    "subject": "CHEBI:50381",
+    "predicate": "biolink:treats",
+    "object": "MONDO:0009757",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "not_provided",
+    "primary_knowledge_source": "infores:primekg",
+    "aggregator_knowledge_source": [],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "primekg"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Miglustat",
+    "object_name": "Niemann-pick disease, type c1"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:text-mining-provider-targeted"
+    ],
+    "subject": "CHEBI:50381",
+    "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+    "object": "MONDO:0009757",
+    "knowledge_level": "not_provided",
+    "agent_type": "text_mining_agent",
+    "primary_knowledge_source": "infores:text-mining-provider-targeted",
+    "aggregator_knowledge_source": [
+     "infores:robokop-kg"
+    ],
+    "publications": [
+     "PMC:7962008",
+     "PMC:7962008",
+     "PMC:7962008",
+     "PMC:7962008",
+     "PMC:3483225"
+    ],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "robokop"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Miglustat",
+    "object_name": "Niemann-pick disease, type c1"
+   },
+   {
+    "primary_knowledge_sources": [
+     "infores:primekg"
+    ],
+    "subject": "MONDO:0009757",
+    "predicate": "biolink:treats",
+    "object": "CHEBI:50381",
+    "knowledge_level": "knowledge_assertion",
+    "agent_type": "not_provided",
+    "primary_knowledge_source": "infores:primekg",
+    "aggregator_knowledge_source": [],
+    "publications": [],
+    "subject_aspect_qualifier": null,
+    "subject_direction_qualifier": null,
+    "object_aspect_qualifier": null,
+    "object_direction_qualifier": null,
+    "upstream_data_source": [
+     "primekg"
+    ],
+    "num_references": null,
+    "num_sentences": null,
+    "subject_name": "Niemann-pick disease, type c1",
+    "object_name": "Miglustat"
+   }
+  ],
+  "5.summary": [
+   {
+    "drug": "Levacetylleucine",
+    "node": "UMLS:C4547971",
+    "node_name": "Levacetylleucine",
+    "the_node_scored": true,
+    "links": 18,
+    "links_to_Niemann_Pick_C": 1,
+    "how_Niemann_Pick_C": [
+     "associated_with (semmeddb)"
+    ],
+    "links_to_Niemann_Pick_C1": 0,
+    "how_Niemann_Pick_C1": []
+   },
+   {
+    "drug": "Levacetylleucine",
+    "node": "CHEBI:17786",
+    "node_name": "L-Acetylleucine",
+    "the_node_scored": false,
+    "links": 19,
+    "links_to_Niemann_Pick_C": 0,
+    "how_Niemann_Pick_C": [],
+    "links_to_Niemann_Pick_C1": 0,
+    "how_Niemann_Pick_C1": []
+   },
+   {
+    "drug": "Arimoclomol",
+    "node": "UNII:EUT3557RT5",
+    "node_name": "Arimoclomol",
+    "the_node_scored": true,
+    "links": 108,
+    "links_to_Niemann_Pick_C": 1,
+    "how_Niemann_Pick_C": [
+     "treats_or_applied_or_studied_to_treat (semmeddb)"
+    ],
+    "links_to_Niemann_Pick_C1": 1,
+    "how_Niemann_Pick_C1": [
+     "treats_or_applied_or_studied_to_treat (text-mining-provider-targeted)"
+    ]
+   },
+   {
+    "drug": "Miglustat",
+    "node": "CHEBI:50381",
+    "node_name": "Miglustat",
+    "the_node_scored": true,
+    "links": 755,
+    "links_to_Niemann_Pick_C": 6,
+    "how_Niemann_Pick_C": [
+     "affects (semmeddb)",
+     "applied_to_treat (drugcentral)",
+     "drug_regulatory_status_world_wide (repodb)",
+     "treats (drugcentral)",
+     "treats (primekg)",
+     "treats_or_applied_or_studied_to_treat (semmeddb)"
+    ],
+    "links_to_Niemann_Pick_C1": 3,
+    "how_Niemann_Pick_C1": [
+     "treats (primekg)",
+     "treats_or_applied_or_studied_to_treat (text-mining-provider-targeted)"
+    ]
+   }
+  ],
+  "6.per_node": [
+   {
+    "label": "CLN1",
+    "node": "MONDO:0009744",
+    "links": 450,
+    "links_citing_a_paper": 15,
+    "distinct_pmids": 10,
+    "highest_pmid": 29950674,
+    "highest_pmc_number": 9253004,
+    "on_the_link": "NCBIGene:10564 gene_associated_with_condition MONDO:0009744 (diseases)",
+    "links_with_it": 7
+   },
+   {
+    "label": "CLN2",
+    "node": "MONDO:0008769",
+    "links": 524,
+    "links_citing_a_paper": 119,
+    "distinct_pmids": 184,
+    "highest_pmid": 37922835,
+    "highest_pmc_number": 9283362,
+    "on_the_link": "MONDO:0008769 has_phenotype HP:6000571 (omim)",
+    "links_with_it": 1
+   },
+   {
+    "label": "CLN3",
+    "node": "MONDO:0008767",
+    "links": 753,
+    "links_citing_a_paper": 328,
+    "distinct_pmids": 421,
+    "highest_pmid": 37433263,
+    "highest_pmc_number": 8961688,
+    "on_the_link": "NCBIGene:23262 gene_associated_with_condition MONDO:0008767 (diseases)",
+    "links_with_it": 1
+   },
+   {
+    "label": "CLN4",
+    "node": "MONDO:0008083",
+    "links": 431,
+    "links_citing_a_paper": 31,
+    "distinct_pmids": 10,
+    "highest_pmid": 31919451,
+    "highest_pmc_number": null,
+    "on_the_link": "MONDO:0008083 occurs_in UMLS:C0015576 (semmeddb)",
+    "links_with_it": 1
+   },
+   {
+    "label": "CLN5",
+    "node": "MONDO:0009745",
+    "links": 428,
+    "links_citing_a_paper": 17,
+    "distinct_pmids": 15,
+    "highest_pmid": 38261932,
+    "highest_pmc_number": null,
+    "on_the_link": "NCBIGene:219771 gene_associated_with_condition MONDO:0009745 (diseases)",
+    "links_with_it": 2
+   },
+   {
+    "label": "CLN6",
+    "node": "MONDO:0011144",
+    "links": 437,
+    "links_citing_a_paper": 22,
+    "distinct_pmids": 10,
+    "highest_pmid": 34469751,
+    "highest_pmc_number": 7104323,
+    "on_the_link": "NCBIGene:400746 gene_associated_with_condition MONDO:0011144 (diseases)",
+    "links_with_it": 2
+   },
+   {
+    "label": "CLN7",
+    "node": "MONDO:0012588",
+    "links": 432,
+    "links_citing_a_paper": 26,
+    "distinct_pmids": 25,
+    "highest_pmid": 36972931,
+    "highest_pmc_number": 9363479,
+    "on_the_link": "MONDO:0012588 occurs_in UMLS:C0030705 (semmeddb)",
+    "links_with_it": 1
+   },
+   {
+    "label": "CLN8",
+    "node": "MONDO:0010830",
+    "links": 416,
+    "links_citing_a_paper": 11,
+    "distinct_pmids": 9,
+    "highest_pmid": 33694307,
+    "highest_pmc_number": null,
+    "on_the_link": "MONDO:0019165 coexists_with MONDO:0010830 (semmeddb)",
+    "links_with_it": 1
+   },
+   {
+    "label": "CLN10",
+    "node": "MONDO:0012414",
+    "links": 431,
+    "links_citing_a_paper": 23,
+    "distinct_pmids": 7,
+    "highest_pmid": 34077633,
+    "highest_pmc_number": null,
+    "on_the_link": "NCBIGene:378807 gene_associated_with_condition MONDO:0012414 (diseases)",
+    "links_with_it": 1
+   },
+   {
+    "label": "CLN11",
+    "node": "MONDO:0013866",
+    "links": 384,
+    "links_citing_a_paper": 11,
+    "distinct_pmids": 2,
+    "highest_pmid": 23338682,
+    "highest_pmc_number": null,
+    "on_the_link": "NCBIGene:2896 gene_associated_with_condition MONDO:0013866 (disgenet)",
+    "links_with_it": 1
+   },
+   {
+    "label": "CLN12",
+    "node": "MONDO:0017809",
+    "links": 105,
+    "links_citing_a_paper": 0,
+    "distinct_pmids": 0,
+    "highest_pmid": null,
+    "highest_pmc_number": null
+   },
+   {
+    "label": "CLN13",
+    "node": "MONDO:0014147",
+    "links": 413,
+    "links_citing_a_paper": 22,
+    "distinct_pmids": 4,
+    "highest_pmid": 36387050,
+    "highest_pmc_number": null,
+    "on_the_link": "NCBIGene:64398 gene_associated_with_condition MONDO:0014147 (diseases)",
+    "links_with_it": 1
+   },
+   {
+    "label": "CLN14",
+    "node": "MONDO:0012721",
+    "links": 431,
+    "links_citing_a_paper": 15,
+    "distinct_pmids": 6,
+    "highest_pmid": 33767136,
+    "highest_pmc_number": null,
+    "on_the_link": "NCBIGene:83733 gene_associated_with_condition MONDO:0012721 (diseases)",
+    "links_with_it": 1
+   },
+   {
+    "label": "CLN3_gene",
+    "node": "NCBIGene:1201",
+    "links": 2166,
+    "links_citing_a_paper": 1074,
+    "distinct_pmids": 843,
+    "highest_pmid": 38895469,
+    "highest_pmc_number": 9098683,
+    "on_the_link": "NCBIGene:1201 gene_associated_with_condition DOID:7420 (diseases)",
+    "links_with_it": 1
+   }
+  ]
+ }
+}
